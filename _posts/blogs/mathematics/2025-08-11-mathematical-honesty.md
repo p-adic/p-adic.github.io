@@ -5,7 +5,7 @@ date: 2025-08-11
 excerpt: "数学をアウトプットする時の心構えについて書いていきます。"
 parent: mathematics-blog
 prev-child: categorical-error
-next-child: 
+next-child: mathematical-authorship
 blog: true
 tags: [数学]
 ---
