@@ -182,8 +182,8 @@ tags: [数学]
 
 ## 出典
 
-* [1] ↑<sup><a href="#footnote_1_0_location" id="footnote_1_0" class="tag">1.0</a> <a href="#footnote_1_1_location" id="footnote_1_1" class="tag">1.1</a></sup> 日本学術振興会, [「科学の健全な発展のために－誠実な科学者の心得－【テキスト版】」](https://www.mext.go.jp/a_menu/jinzai/fusei/1353972.htm) (2026/12/11参照) 
-* [2] ↑<sup><a href="#footnote_2_0_location" id="footnote_2_0" class="tag">2.0</a> <a href="#footnote_2_1_location" id="footnote_2_1" class="tag">2.1</a></sup> 文部科学省, [熊本大学准教授による研究活動上の不正行為（先行研究の不適切な扱い）の認定について](https://www.mext.go.jp/a_menu/jinzai/fusei/1360847_00039.html) (2026/12/11参照) 
+* [1] $\uparrow$<sup><a href="#footnote_1_0_location" id="footnote_1_0" class="tag">1.0</a> <a href="#footnote_1_1_location" id="footnote_1_1" class="tag">1.1</a></sup> 日本学術振興会, [「科学の健全な発展のために－誠実な科学者の心得－【テキスト版】」](https://www.mext.go.jp/a_menu/jinzai/fusei/1353972.htm) (2026/12/11参照) 
+* [2] $\uparrow$<sup><a href="#footnote_2_0_location" id="footnote_2_0" class="tag">2.0</a> <a href="#footnote_2_1_location" id="footnote_2_1" class="tag">2.1</a></sup> 文部科学省, [熊本大学准教授による研究活動上の不正行為（先行研究の不適切な扱い）の認定について](https://www.mext.go.jp/a_menu/jinzai/fusei/1360847_00039.html) (2026/12/11参照) 
 
 
 ## 自分用覚え書き
