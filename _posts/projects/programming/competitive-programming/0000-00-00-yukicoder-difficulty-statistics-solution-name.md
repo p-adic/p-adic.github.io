@@ -2,7 +2,7 @@
 url: https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/
 layout: project
 title: yukicoder過去問解法別難易度統計の解法名ラベル解説
-date: 2026-11-28
+date: 2026-12-12
 excerpt: "yukicoderの過去問の解法別難易度統計ページに記載した解法名ラベルの解説です。"
 project: true
 parent: competitive-programming-project
@@ -499,10 +499,12 @@ $2$乗オーダーで処理できることが多く、括弧列を構文木に�
 - [No.2565 はじめてのおつかい](https://yukicoder.me/problems/no/2565)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#幅優先探索">幅優先探索</a>が想定解
 - [No.2679 MODice](https://yukicoder.me/problems/no/2679)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#素数を法とする逆元計算">素数を法とする逆元計算</a>が想定解
 - [No.2693 Sword](https://yukicoder.me/problems/no/2693)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#動的計画法">動的計画法</a>が想定解
+- [No.2924 <===Super Spaceship String===>](https://yukicoder.me/problems/no/2924)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#配列の構築後のランダム削除・挿入をスタックの構築で処理">配列の構築後のランダム削除・挿入をスタックの構築で処理</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#スタック">スタック</a>が想定解
 - [No.2946 Puyo](https://yukicoder.me/problems/no/2946)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#多点BFS">多点BFS</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#素集合データ構造">素集合データ構造</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#連結成分取得">連結成分取得</a>が想定解
 - [No.3178 free sort](https://yukicoder.me/problems/no/3178)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#素数を法とする二項係数計算">素数を法とする二項係数計算</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#階乗による多項係数計算">階乗による多項係数計算</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#階乗による二項係数計算">階乗による二項係数計算</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#階乗逆元計算">階乗逆元計算</a>が想定解
 - [No.3584 Camouflage Mole](https://yukicoder.me/problems/no/3178)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#素数を法とする二項係数計算">素数を法とする二項係数計算</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#階乗による二項係数計算">階乗による二項係数計算</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#階乗逆元計算">階乗逆元計算</a>が想定解（ただし1年より前まで遡ると★1.5の[No.3178 free sort](https://yukicoder.me/problems/no/3178)で出題済み）
 - [No.3656 Game Scores and Costs](https://yukicoder.me/problems/no/3656)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#優先度付きキュー">優先度付きキュー</a>が想定解
+- [No.3847 Triple Balls Removal](https://yukicoder.me/problems/no/3847)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#配列の構築後のランダム削除・挿入をスタックの構築で処理">配列の構築後のランダム削除・挿入をスタックの構築で処理</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#スタック">スタック</a>が想定解（ただし1年より前まで遡ると★1.5の[No.2924 <===Super Spaceship String===>](https://yukicoder.me/problems/no/2924)で出題済み）
 
 ##### ★★
 
@@ -534,11 +536,13 @@ $2$乗オーダーで処理できることが多く、括弧列を構文木に�
 - [No.2697 Range LIS Query](https://yukicoder.me/problems/no/2697)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#遅延セグメント木">遅延セグメント木</a>が想定解
 - [No.2713 Just Solitaire](https://yukicoder.me/problems/no/2713)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#最大流計算">最大流計算</a>が想定解
 - [No.2903 A Round-the-World Trip with the Tent](https://yukicoder.me/problems/no/2903)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#約数ゼータ変換">約数ゼータ変換</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#約数メビウス変換">約数メビウス変換</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#メビウスの反転公式">メビウスの反転公式</a>が想定解（ただし1年より前まで遡ると★2.5の[No.2211 Frequency Table of GCD](https://yukicoder.me/problems/no/2211)、★3の[No.2075 GCD Subsequence](https://yukicoder.me/problems/no/2075)で出題済み）
+- [No.3270 No Coprime Cycles](https://yukicoder.me/problems/no/3270)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#辺彩色を二部マッチングに翻訳">辺彩色を二部マッチングに翻訳</a>が想定解
 - [No.3442 Good Vertex Connectivity](https://yukicoder.me/problems/no/3442)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#オイラーツアーによる最近共通祖先計算">オイラーツアーによる最近共通祖先計算</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#木の部分集合の連結包計算">木の部分集合の連結包計算</a>が想定解（ただしコンテスト終了後に★3.5に上方修正済み）
 - [No.3443 Sum of (Tree Distances)^K 1](https://yukicoder.me/problems/no/3443)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#木の数え上げ">木の数え上げ</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#プリューファーコード">プリューファーコード</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#ケイリーの公式">ケイリーの公式</a>が想定解（ただしコンテスト終了後に★3.5に上方修正済み）
 - [No.3746 Swap and LIS](https://yukicoder.me/problems/no/3746)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#Greeneの定理">Greeneの定理</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#ロビンソン・シェンステッド・クヌース対応">ロビンソン・シェンステッド・クヌース対応</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#ロビンソン・シェンステッド対応">ロビンソン・シェンステッド対応</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#最長排他的単調増加部分列長計算">最長排他的単調増加部分列長計算</a>が想定解（ただしコンテスト終了後に★3.5に上方修正済み）
 - [No.3781 Erase One, Gain from the Other](https://yukicoder.me/problems/no/3781)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#最大有向部分森計算">最大有向部分森計算</a>が想定解
 - [No.3825 Jump](https://yukicoder.me/problems/no/3825)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#最近共通祖先計算">最近共通祖先計算</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#ダブリング">ダブリング</a>が想定解
 - [No.3826 PRiSM Net](https://yukicoder.me/problems/no/3826)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#双対グラフ">双対グラフ</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#積の和典型">積の和典型</a>が想定解
+- [No.3868 [Cherry Anniversary 6] 30本の並木道を彩る五色の櫻](https://yukicoder.me/problems/no/3868)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#辺彩色を二部マッチングに翻訳">辺彩色を二部マッチングに翻訳</a>が想定解（ただし1年より前まで遡ると★3の[No.3270 No Coprime Cycles](https://yukicoder.me/problems/no/3270)で出題済み）
 
 
