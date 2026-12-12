@@ -3,7 +3,7 @@ url: https://p-adic.github.io/competitive-programming-tester-log/
 layout: project
 title: 競技プログラミングtester問題一覧
 excerpt: "競技プログラミングでtesterを担当した問題の一覧です。"
-date: 2026-11-26
+date: 2026-12-12
 project: true
 parent: competitive-programming-project
 prev-child: yukicoder-difficulty-statistics-solution-name
@@ -12,11 +12,21 @@ class-name: 競技プログラミング
 tags: [競技プログラミング,プログラミング,数学]
 ---
 
-競技プログラミングでtesterを担当した問題リンクをまとめてみました。{{ page.date | date: '%Y/%m/%d' }}現在でtesterを引き受けた問題数は250問で、うち出題済みの問題は223問です。
+競技プログラミングでtesterを担当した問題リンクをまとめてみました。{{ page.date | date: '%Y/%m/%d' }}現在でtesterを引き受けた問題数は256問で、うち出題済みの問題は233問です。
 
 writerを担当した問題リンクは[こちら]({{ site.url }}/competitive-programming-problems/)です。
 
-## yukicoder通常問題（公開済み204問＋未公開31問）
+## yukicoder通常問題（公開済み214問＋未公開22問＝236問）
+- No.3878	[Game on Centipede-like Graph](https://yukicoder.me/problems/no/3878)
+- No.3877	[World Dai Happy](https://yukicoder.me/problems/no/3877)
+- No.3876	[Top Pop and Insert](https://yukicoder.me/problems/no/3876)
+- No.3875	[Top Reverse](https://yukicoder.me/problems/no/3875)
+- No.3874	[Top Swap](https://yukicoder.me/problems/no/3874)
+- No.3873	[Simplified Sokoban](https://yukicoder.me/problems/no/3873)
+- No.3872	[Reservoir](https://yukicoder.me/problems/no/3872)
+- No.3871	[Antonyms](https://yukicoder.me/problems/no/3871)
+- No.3842 [マス目分割](https://yukicoder.me/problems/no/3842)
+- No.3841 [8月の時空を歪める](https://yukicoder.me/problems/no/3841)
 - No.3777	[Train Seats](https://yukicoder.me/problems/no/3777)
 - No.3776	[Magic Square of Product](https://yukicoder.me/problems/no/3776)
 - No.3775	[Distant Swap](https://yukicoder.me/problems/no/3775)
