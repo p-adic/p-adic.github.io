@@ -2,7 +2,7 @@
 url: https://p-adic.github.io/yukicoder-writer-statistics
 layout: project
 title: yukicoder過去問writer別統計
-date: 2026-12-12
+date: 2026-12-19
 excerpt: "yukicoderの過去問のwriter別の難易度に関する統計データです。"
 parent: competitive-programming-project
 prev-child: yukicoder-difficulty-statistics-solution-name
@@ -71,6 +71,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [bool値の充足可能性判定](https://p-adic.github.io/yukicoder-difficulty-statistics/#bool値の充足可能性判定) × 1問
 - [max・min・絶対値の場合分けによる一次式への翻訳](https://p-adic.github.io/yukicoder-difficulty-statistics/#max・min・絶対値の場合分けによる一次式への翻訳) × 1問
 - [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
+- [★1.5以下の幅優先探索要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の幅優先探索要求) × 1問
 - [★2.5以下の優先度付きキュー要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★2.5以下の優先度付きキュー要求) × 1問
 - [コストなしナップサック最適化](https://p-adic.github.io/yukicoder-difficulty-statistics/#コストなしナップサック最適化) × 1問
 - [ソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#ソート) × 1問
@@ -351,9 +352,9 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 
 ### 過去問の解法頻度
 
-- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 5問
 - [実装](https://p-adic.github.io/yukicoder-difficulty-statistics/#実装) × 4問
 - [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 3問
+- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 3問
 - [全探索](https://p-adic.github.io/yukicoder-difficulty-statistics/#全探索) × 3問
 - [二分探索](https://p-adic.github.io/yukicoder-difficulty-statistics/#二分探索) × 3問
 - [非自明な全探索](https://p-adic.github.io/yukicoder-difficulty-statistics/#非自明な全探索) × 3問
@@ -375,6 +376,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [DAG上の経路数え上げ](https://p-adic.github.io/yukicoder-difficulty-statistics/#DAG上の経路数え上げ) × 1問
 - [kth取得](https://p-adic.github.io/yukicoder-difficulty-statistics/#kth取得) × 1問
 - [lower_bound・upper_bound取得](https://p-adic.github.io/yukicoder-difficulty-statistics/#lower_bound・upper_bound取得) × 1問
+- [★1.5以下の動的計画法要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の動的計画法要求) × 1問
 - [★1の64bit整数要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1の64bit整数要求) × 1問
 - [★2.5以下の優先度付きキュー要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★2.5以下の優先度付きキュー要求) × 1問
 - [４重以上のループ](https://p-adic.github.io/yukicoder-difficulty-statistics/#４重以上のループ) × 1問
@@ -664,6 +666,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [★3.5／diff <font color="red">3117</font>](https://yukicoder.me/problems/no/2192)
 - [★3.5／diff <font color="darkgoldenrod ">3217</font>](https://yukicoder.me/problems/no/2540)
 - [★4／diffデータなし](https://yukicoder.me/problems/no/3524)
+- [★4／diffデータなし](https://yukicoder.me/problems/no/3884)
 - [★4／diff <font color="yellowgreen">2362</font>](https://yukicoder.me/problems/no/3583)
 - [★4／diff <font color="orange">2609</font>](https://yukicoder.me/problems/no/2446)
 - [★4／diff <font color="orange">2610</font>](https://yukicoder.me/problems/no/3495)
@@ -696,8 +699,8 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [再帰](https://p-adic.github.io/yukicoder-difficulty-statistics/#再帰) × 11問
 - [01列と非負整数の対応](https://p-adic.github.io/yukicoder-difficulty-statistics/#01列と非負整数の対応) × 10問
 - [小数計算を整数に帰着](https://p-adic.github.io/yukicoder-difficulty-statistics/#小数計算を整数に帰着) × 10問
+- [動的計画法](https://p-adic.github.io/yukicoder-difficulty-statistics/#動的計画法) × 10問
 - [テイラー展開](https://p-adic.github.io/yukicoder-difficulty-statistics/#テイラー展開) × 9問
-- [動的計画法](https://p-adic.github.io/yukicoder-difficulty-statistics/#動的計画法) × 9問
 - [付値計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#付値計算) × 9問
 - [逆元の再帰計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#逆元の再帰計算) × 8問
 - [繰り返し二乗法](https://p-adic.github.io/yukicoder-difficulty-statistics/#繰り返し二乗法) × 8問
@@ -759,8 +762,10 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [平方分割](https://p-adic.github.io/yukicoder-difficulty-statistics/#平方分割) × 4問
 - [法で打ち切るforループ](https://p-adic.github.io/yukicoder-difficulty-statistics/#法で打ち切るforループ) × 4問
 - [有理数型](https://p-adic.github.io/yukicoder-difficulty-statistics/#有理数型) × 4問
+- [連想配列](https://p-adic.github.io/yukicoder-difficulty-statistics/#連想配列) × 4問
 - [B進法位取り記法と法Bベクトルの対応](https://p-adic.github.io/yukicoder-difficulty-statistics/#B進法位取り記法と法Bベクトルの対応) × 3問
 - [Garnerのアルゴリズム](https://p-adic.github.io/yukicoder-difficulty-statistics/#Garnerのアルゴリズム) × 3問
+- [next DP](https://p-adic.github.io/yukicoder-difficulty-statistics/#next DP) × 3問
 - [４重以上のループ](https://p-adic.github.io/yukicoder-difficulty-statistics/#４重以上のループ) × 3問
 - [クエリ先読み](https://p-adic.github.io/yukicoder-difficulty-statistics/#クエリ先読み) × 3問
 - [グロタンディーク化](https://p-adic.github.io/yukicoder-difficulty-statistics/#グロタンディーク化) × 3問
@@ -797,10 +802,8 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [法B係数連立一次方程式の解の存在判定](https://p-adic.github.io/yukicoder-difficulty-statistics/#法B係数連立一次方程式の解の存在判定) × 3問
 - [累積積](https://p-adic.github.io/yukicoder-difficulty-statistics/#累積積) × 3問
 - [累積積による二項係数計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#累積積による二項係数計算) × 3問
-- [連想配列](https://p-adic.github.io/yukicoder-difficulty-statistics/#連想配列) × 3問
 - [bit演算による$64$並列](https://p-adic.github.io/yukicoder-difficulty-statistics/#bit演算による$64$並列) × 2問
 - [bool値の充足可能性判定](https://p-adic.github.io/yukicoder-difficulty-statistics/#bool値の充足可能性判定) × 2問
-- [next DP](https://p-adic.github.io/yukicoder-difficulty-statistics/#next DP) × 2問
 - [オイラーの規準](https://p-adic.github.io/yukicoder-difficulty-statistics/#オイラーの規準) × 2問
 - [オイラーの定理](https://p-adic.github.io/yukicoder-difficulty-statistics/#オイラーの定理) × 2問
 - [カントール標準形](https://p-adic.github.io/yukicoder-difficulty-statistics/#カントール標準形) × 2問
@@ -829,6 +832,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [区間作用更新](https://p-adic.github.io/yukicoder-difficulty-statistics/#区間作用更新) × 2問
 - [区間積取得](https://p-adic.github.io/yukicoder-difficulty-statistics/#区間積取得) × 2問
 - [区間要素数取得](https://p-adic.github.io/yukicoder-difficulty-statistics/#区間要素数取得) × 2問
+- [桁DP](https://p-adic.github.io/yukicoder-difficulty-statistics/#桁DP) × 2問
 - [行列の階段化](https://p-adic.github.io/yukicoder-difficulty-statistics/#行列の階段化) × 2問
 - [行列の簡約階段化](https://p-adic.github.io/yukicoder-difficulty-statistics/#行列の簡約階段化) × 2問
 - [行列式と面積・体積の関係](https://p-adic.github.io/yukicoder-difficulty-statistics/#行列式と面積・体積の関係) × 2問
@@ -965,7 +969,6 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [区分求積法](https://p-adic.github.io/yukicoder-difficulty-statistics/#区分求積法) × 1問
 - [繰り上がり・繰り下がり計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#繰り上がり・繰り下がり計算) × 1問
 - [形式冪級数の逆関数計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#形式冪級数の逆関数計算) × 1問
-- [桁DP](https://p-adic.github.io/yukicoder-difficulty-statistics/#桁DP) × 1問
 - [限量子除去](https://p-adic.github.io/yukicoder-difficulty-statistics/#限量子除去) × 1問
 - [互換表示](https://p-adic.github.io/yukicoder-difficulty-statistics/#互換表示) × 1問
 - [高階差分](https://p-adic.github.io/yukicoder-difficulty-statistics/#高階差分) × 1問
@@ -1052,6 +1055,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [連結リスト](https://p-adic.github.io/yukicoder-difficulty-statistics/#連結リスト) × 1問
 - [連分数展開](https://p-adic.github.io/yukicoder-difficulty-statistics/#連分数展開) × 1問
 - [連立一次不等式の充足可能性判定](https://p-adic.github.io/yukicoder-difficulty-statistics/#連立一次不等式の充足可能性判定) × 1問
+- [連立一次方程式の解の数え上げに関する桁DP](https://p-adic.github.io/yukicoder-difficulty-statistics/#連立一次方程式の解の数え上げに関する桁DP) × 1問
 - [和・積への分解によるオーバーフロー回避](https://p-adic.github.io/yukicoder-difficulty-statistics/#和・積への分解によるオーバーフロー回避) × 1問
 - [冪乗との最大公約数の収束](https://p-adic.github.io/yukicoder-difficulty-statistics/#冪乗との最大公約数の収束) × 1問
 - [冪乗タワー計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#冪乗タワー計算) × 1問
@@ -1135,6 +1139,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 
 ### 過去問のレベル（星の数）とdifficulty（実際の解け具合）の組み合わせ
 
+- [★4.5／diffデータなし](https://yukicoder.me/problems/no/3887)
 - [★5／diff <font color="darkgoldenrod ">3503</font>](https://yukicoder.me/problems/no/2594)
 
 ### 過去問の解法頻度
@@ -1349,6 +1354,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [★3／diff <font color="darkgoldenrod ">3217</font>](https://yukicoder.me/problems/no/3060)
 - [★3.5／diff <font color="orange">2758</font>](https://yukicoder.me/problems/no/2171)
 - [★3.5／diff <font color="darkgoldenrod ">3414</font>](https://yukicoder.me/problems/no/3063)
+- [★4／diffデータなし](https://yukicoder.me/problems/no/3880)
 - [★4／diff <font color="red">3026</font>](https://yukicoder.me/problems/no/2588)
 
 ### 過去問の解法頻度
@@ -1477,6 +1483,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [行列の総和制約による次元削減](https://p-adic.github.io/yukicoder-difficulty-statistics/#行列の総和制約による次元削減) × 1問
 - [実装](https://p-adic.github.io/yukicoder-difficulty-statistics/#実装) × 1問
 - [動的計画法](https://p-adic.github.io/yukicoder-difficulty-statistics/#動的計画法) × 1問
+- [連立一次方程式の解の数え上げに関する桁DP](https://p-adic.github.io/yukicoder-difficulty-statistics/#連立一次方程式の解の数え上げに関する桁DP) × 1問
 
 
 ## [zer0-starさん](https://yukicoder.me/users/9206)
@@ -1513,7 +1520,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 ### 過去問の解法頻度
 
 - [modint型](https://p-adic.github.io/yukicoder-difficulty-statistics/#modint型) × 1問
-- [★1.5以下の素数を法とする逆元計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の素数を法とする逆元計算) × 1問
+- [★1.5以下の素数を法とする逆元計算要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の素数を法とする逆元計算要求) × 1問
 - [ギャグ](https://p-adic.github.io/yukicoder-difficulty-statistics/#ギャグ) × 1問
 - [サンプルに帰着](https://p-adic.github.io/yukicoder-difficulty-statistics/#サンプルに帰着) × 1問
 - [シミュレーション](https://p-adic.github.io/yukicoder-difficulty-statistics/#シミュレーション) × 1問
@@ -1655,7 +1662,6 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [データ構造をマージする一般的なテク](https://p-adic.github.io/yukicoder-difficulty-statistics/#データ構造をマージする一般的なテク) × 2問
 - [ド・モルガンの法則](https://p-adic.github.io/yukicoder-difficulty-statistics/#ド・モルガンの法則) × 2問
 - [フェニック木](https://p-adic.github.io/yukicoder-difficulty-statistics/#フェニック木) × 2問
-- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 2問
 - [マージ](https://p-adic.github.io/yukicoder-difficulty-statistics/#マージ) × 2問
 - [演算の反復の分割統治](https://p-adic.github.io/yukicoder-difficulty-statistics/#演算の反復の分割統治) × 2問
 - [区間和取得](https://p-adic.github.io/yukicoder-difficulty-statistics/#区間和取得) × 2問
@@ -2257,6 +2263,8 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [★4.5／diff <font color="darkgoldenrod ">3556</font>](https://yukicoder.me/problems/no/2256)
 - [★5／diff <font color="darkgoldenrod ">3285</font>](https://yukicoder.me/problems/no/3621)
 - [★5／diff <font color="darkgoldenrod ">3556</font>](https://yukicoder.me/problems/no/2257)
+- [★5.5／diffデータなし](https://yukicoder.me/problems/no/3886)
+- [★6／diffデータなし](https://yukicoder.me/problems/no/3885)
 
 ### 過去問の解法頻度
 
@@ -3016,6 +3024,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [★1／diff <font color="gray">357</font>](https://yukicoder.me/problems/no/3203)
 - [★2／diff <font color="green">1133</font>](https://yukicoder.me/problems/no/3204)
 - [★2／diff <font color="deepskyblue">1535</font>](https://yukicoder.me/problems/no/2928)
+- [★2.5／diffデータなし](https://yukicoder.me/problems/no/3882)
 - [★2.5／diff <font color="green">1133</font>](https://yukicoder.me/problems/no/3205)
 - [★3.5／diff <font color="blue">1774</font>](https://yukicoder.me/problems/no/3206)
 - [★3.5／diff <font color="orange">2562</font>](https://yukicoder.me/problems/no/3207)
@@ -3023,6 +3032,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 
 ### 過去問の解法頻度
 
+- [ソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#ソート) × 2問
 - [深さ優先探索](https://p-adic.github.io/yukicoder-difficulty-statistics/#深さ優先探索) × 2問
 - [全探索](https://p-adic.github.io/yukicoder-difficulty-statistics/#全探索) × 2問
 - [同じ値の纏め上げ](https://p-adic.github.io/yukicoder-difficulty-statistics/#同じ値の纏め上げ) × 2問
@@ -3031,9 +3041,9 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [bitごとに計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#bitごとに計算) × 1問
 - [★1.5以下の高校２年生以上の数学知識要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の高校２年生以上の数学知識要求) × 1問
 - [★1の高校以上の数学知識要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1の高校以上の数学知識要求) × 1問
+- [イベントソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#イベントソート) × 1問
 - [ギャグ](https://p-adic.github.io/yukicoder-difficulty-statistics/#ギャグ) × 1問
 - [グリッド上の経路数え上げ](https://p-adic.github.io/yukicoder-difficulty-statistics/#グリッド上の経路数え上げ) × 1問
-- [ソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#ソート) × 1問
 - [データを不変量別に分割](https://p-adic.github.io/yukicoder-difficulty-statistics/#データを不変量別に分割) × 1問
 - [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
 - [円周率の無理数性](https://p-adic.github.io/yukicoder-difficulty-statistics/#円周率の無理数性) × 1問
@@ -3041,14 +3051,21 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [経路数え上げ](https://p-adic.github.io/yukicoder-difficulty-statistics/#経路数え上げ) × 1問
 - [経路全探索](https://p-adic.github.io/yukicoder-difficulty-statistics/#経路全探索) × 1問
 - [桁ごとに計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#桁ごとに計算) × 1問
+- [差分計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#差分計算) × 1問
 - [実装](https://p-adic.github.io/yukicoder-difficulty-statistics/#実装) × 1問
 - [写像・配列を逆像・逆像上限・逆像下限で管理](https://p-adic.github.io/yukicoder-difficulty-statistics/#写像・配列を逆像・逆像上限・逆像下限で管理) × 1問
 - [写像・配列を像・頻度表で管理](https://p-adic.github.io/yukicoder-difficulty-statistics/#写像・配列を像・頻度表で管理) × 1問
+- [集合の変化イベント走査による差分計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#集合の変化イベント走査による差分計算) × 1問
+- [集合管理](https://p-adic.github.io/yukicoder-difficulty-statistics/#集合管理) × 1問
+- [小数型](https://p-adic.github.io/yukicoder-difficulty-statistics/#小数型) × 1問
+- [小数計算を整数に帰着](https://p-adic.github.io/yukicoder-difficulty-statistics/#小数計算を整数に帰着) × 1問
 - [全方位木DP](https://p-adic.github.io/yukicoder-difficulty-statistics/#全方位木DP) × 1問
 - [端から確定](https://p-adic.github.io/yukicoder-difficulty-statistics/#端から確定) × 1問
 - [動的計画法](https://p-adic.github.io/yukicoder-difficulty-statistics/#動的計画法) × 1問
+- [二次無理数の大小比較](https://p-adic.github.io/yukicoder-difficulty-statistics/#二次無理数の大小比較) × 1問
 - [頻度表](https://p-adic.github.io/yukicoder-difficulty-statistics/#頻度表) × 1問
 - [平方数判定](https://p-adic.github.io/yukicoder-difficulty-statistics/#平方数判定) × 1問
+- [平面走査](https://p-adic.github.io/yukicoder-difficulty-statistics/#平面走査) × 1問
 - [変数決め打ち](https://p-adic.github.io/yukicoder-difficulty-statistics/#変数決め打ち) × 1問
 - [無向木の有向化](https://p-adic.github.io/yukicoder-difficulty-statistics/#無向木の有向化) × 1問
 - [木DP](https://p-adic.github.io/yukicoder-difficulty-statistics/#木DP) × 1問
@@ -4352,6 +4369,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [★3／diff <font color="orange">2453</font>](https://yukicoder.me/problems/no/3567)
 - [★3.5／diff <font color="darkgoldenrod ">3264</font>](https://yukicoder.me/problems/no/3568)
 - [★4／diffデータなし](https://yukicoder.me/problems/no/3570)
+- [★4／diffデータなし](https://yukicoder.me/problems/no/3883)
 - [★4／diff <font color="darkgoldenrod ">3264</font>](https://yukicoder.me/problems/no/3569)
 
 ### 過去問の解法頻度
@@ -4820,7 +4838,6 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [シミュレーション](https://p-adic.github.io/yukicoder-difficulty-statistics/#シミュレーション) × 4問
 - [ナップサック最適化](https://p-adic.github.io/yukicoder-difficulty-statistics/#ナップサック最適化) × 4問
 - [フェニック木](https://p-adic.github.io/yukicoder-difficulty-statistics/#フェニック木) × 4問
-- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 4問
 - [区間和取得](https://p-adic.github.io/yukicoder-difficulty-statistics/#区間和取得) × 4問
 - [実装](https://p-adic.github.io/yukicoder-difficulty-statistics/#実装) × 4問
 - [数え上げを総和計算に帰着](https://p-adic.github.io/yukicoder-difficulty-statistics/#数え上げを総和計算に帰着) × 4問
@@ -4879,6 +4896,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [グラフの圧縮による次元削減](https://p-adic.github.io/yukicoder-difficulty-statistics/#グラフの圧縮による次元削減) × 1問
 - [グリッド上の価値最大化](https://p-adic.github.io/yukicoder-difficulty-statistics/#グリッド上の価値最大化) × 1問
 - [ゲルファント変換](https://p-adic.github.io/yukicoder-difficulty-statistics/#ゲルファント変換) × 1問
+- [コスト・価値の種類数が少ないナップサック最適化](https://p-adic.github.io/yukicoder-difficulty-statistics/#コスト・価値の種類数が少ないナップサック最適化) × 1問
 - [コストなしナップサック最適化](https://p-adic.github.io/yukicoder-difficulty-statistics/#コストなしナップサック最適化) × 1問
 - [コスト上限以内の達成可能性判定をコスト最小値計算に帰着](https://p-adic.github.io/yukicoder-difficulty-statistics/#コスト上限以内の達成可能性判定をコスト最小値計算に帰着) × 1問
 - [スライド最大・最小化](https://p-adic.github.io/yukicoder-difficulty-statistics/#スライド最大・最小化) × 1問
@@ -4887,6 +4905,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [ダブリング](https://p-adic.github.io/yukicoder-difficulty-statistics/#ダブリング) × 1問
 - [ナップサックDP](https://p-adic.github.io/yukicoder-difficulty-statistics/#ナップサックDP) × 1問
 - [バケットソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#バケットソート) × 1問
+- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
 - [マージ](https://p-adic.github.io/yukicoder-difficulty-statistics/#マージ) × 1問
 - [リアクティブによる特定](https://p-adic.github.io/yukicoder-difficulty-statistics/#リアクティブによる特定) × 1問
 - [ローリングハッシュ](https://p-adic.github.io/yukicoder-difficulty-statistics/#ローリングハッシュ) × 1問
@@ -4897,7 +4916,6 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [価値・コストが価値・コスト総和に依存するナップサック問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#価値・コストが価値・コスト総和に依存するナップサック問題) × 1問
 - [価値・コストの急増するナップサック問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#価値・コストの急増するナップサック問題) × 1問
 - [価値１ナップサック最適化](https://p-adic.github.io/yukicoder-difficulty-statistics/#価値１ナップサック最適化) × 1問
-- [価値の種類数が少ないナップサック最適化](https://p-adic.github.io/yukicoder-difficulty-statistics/#価値の種類数が少ないナップサック最適化) × 1問
 - [加算と乗算の組み合わせの最大化](https://p-adic.github.io/yukicoder-difficulty-statistics/#加算と乗算の組み合わせの最大化) × 1問
 - [回文判定](https://p-adic.github.io/yukicoder-difficulty-statistics/#回文判定) × 1問
 - [区間max・min更新](https://p-adic.github.io/yukicoder-difficulty-statistics/#区間max・min更新) × 1問
@@ -5289,7 +5307,6 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 
 - [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
 - [１変数連立一次不等式の充足可能性判定](https://p-adic.github.io/yukicoder-difficulty-statistics/#１変数連立一次不等式の充足可能性判定) × 1問
-- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
 - [位取り記法表示・桁和を用いた倍数判定](https://p-adic.github.io/yukicoder-difficulty-statistics/#位取り記法表示・桁和を用いた倍数判定) × 1問
 - [実装](https://p-adic.github.io/yukicoder-difficulty-statistics/#実装) × 1問
 - [充足可能性判定](https://p-adic.github.io/yukicoder-difficulty-statistics/#充足可能性判定) × 1問
@@ -5959,7 +5976,6 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [シミュレーション](https://p-adic.github.io/yukicoder-difficulty-statistics/#シミュレーション) × 1問
 - [フェニック木](https://p-adic.github.io/yukicoder-difficulty-statistics/#フェニック木) × 1問
 - [フェルマーの小定理](https://p-adic.github.io/yukicoder-difficulty-statistics/#フェルマーの小定理) × 1問
-- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
 - [ルジャンドルの公式](https://p-adic.github.io/yukicoder-difficulty-statistics/#ルジャンドルの公式) × 1問
 - [位取り記法表示](https://p-adic.github.io/yukicoder-difficulty-statistics/#位取り記法表示) × 1問
 - [一種の操作・遷移の反復纏め上げ・打ち切り](https://p-adic.github.io/yukicoder-difficulty-statistics/#一種の操作・遷移の反復纏め上げ・打ち切り) × 1問
@@ -6220,6 +6236,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [64bit整数](https://p-adic.github.io/yukicoder-difficulty-statistics/#64bit整数) × 1問
 - [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
 - [★1.5以下の高速化要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の高速化要求) × 1問
+- [★1.5以下の動的計画法要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の動的計画法要求) × 1問
 - [オーバーフロー回避](https://p-adic.github.io/yukicoder-difficulty-statistics/#オーバーフロー回避) × 1問
 - [コスト１ナップサック最適化](https://p-adic.github.io/yukicoder-difficulty-statistics/#コスト１ナップサック最適化) × 1問
 - [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
@@ -6354,6 +6371,8 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [不変量を保つ戦略](https://p-adic.github.io/yukicoder-difficulty-statistics/#不変量を保つ戦略) × 2問
 - [modint型](https://p-adic.github.io/yukicoder-difficulty-statistics/#modint型) × 1問
 - [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
+- [★1.5以下の素数を法とする逆元計算要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の素数を法とする逆元計算要求) × 1問
+- [★1.5以下の動的計画法要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の動的計画法要求) × 1問
 - [★2以下の素数を法とする二項係数計算要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★2以下の素数を法とする二項係数計算要求) × 1問
 - [グラフの構築](https://p-adic.github.io/yukicoder-difficulty-statistics/#グラフの構築) × 1問
 - [コスト上限以内の達成可能性判定をコスト最小値計算に帰着](https://p-adic.github.io/yukicoder-difficulty-statistics/#コスト上限以内の達成可能性判定をコスト最小値計算に帰着) × 1問
@@ -6611,6 +6630,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [64bit整数](https://p-adic.github.io/yukicoder-difficulty-statistics/#64bit整数) × 1問
 - [modint型](https://p-adic.github.io/yukicoder-difficulty-statistics/#modint型) × 1問
 - [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
+- [★1.5以下の動的計画法要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の動的計画法要求) × 1問
 - [ソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#ソート) × 1問
 - [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
 - [差分計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#差分計算) × 1問
@@ -6943,7 +6963,6 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [貪欲法](https://p-adic.github.io/yukicoder-difficulty-statistics/#貪欲法) × 5問
 - [modint型](https://p-adic.github.io/yukicoder-difficulty-statistics/#modint型) × 4問
 - [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 4問
-- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 4問
 - [緩和](https://p-adic.github.io/yukicoder-difficulty-statistics/#緩和) × 4問
 - [集合管理](https://p-adic.github.io/yukicoder-difficulty-statistics/#集合管理) × 4問
 - [二分探索](https://p-adic.github.io/yukicoder-difficulty-statistics/#二分探索) × 4問
@@ -6963,6 +6982,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [コストなしナップサック最適化](https://p-adic.github.io/yukicoder-difficulty-statistics/#コストなしナップサック最適化) × 2問
 - [ナップサック最適化](https://p-adic.github.io/yukicoder-difficulty-statistics/#ナップサック最適化) × 2問
 - [バケットソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#バケットソート) × 2問
+- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 2問
 - [ミラー戦略](https://p-adic.github.io/yukicoder-difficulty-statistics/#ミラー戦略) × 2問
 - [ユークリッドの互除法](https://p-adic.github.io/yukicoder-difficulty-statistics/#ユークリッドの互除法) × 2問
 - [リアクティブによる特定](https://p-adic.github.io/yukicoder-difficulty-statistics/#リアクティブによる特定) × 2問
@@ -7005,6 +7025,8 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [lower_bound・upper_bound取得](https://p-adic.github.io/yukicoder-difficulty-statistics/#lower_bound・upper_bound取得) × 1問
 - [next DP](https://p-adic.github.io/yukicoder-difficulty-statistics/#next DP) × 1問
 - [whileループ](https://p-adic.github.io/yukicoder-difficulty-statistics/#whileループ) × 1問
+- [★1.5以下の動的計画法要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の動的計画法要求) × 1問
+- [★1.5以下の幅優先探索要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の幅優先探索要求) × 1問
 - [２種の数値を足し引きして１種に帰着](https://p-adic.github.io/yukicoder-difficulty-statistics/#２種の数値を足し引きして１種に帰着) × 1問
 - [なもり先生グラフを閉路と残りに分割](https://p-adic.github.io/yukicoder-difficulty-statistics/#なもり先生グラフを閉路と残りに分割) × 1問
 - [オイラー閉路構築](https://p-adic.github.io/yukicoder-difficulty-statistics/#オイラー閉路構築) × 1問
@@ -7316,7 +7338,6 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [whileループ](https://p-adic.github.io/yukicoder-difficulty-statistics/#whileループ) × 1問
 - [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
 - [２変数決め打ち](https://p-adic.github.io/yukicoder-difficulty-statistics/#２変数決め打ち) × 1問
-- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
 - [ミラー戦略](https://p-adic.github.io/yukicoder-difficulty-statistics/#ミラー戦略) × 1問
 - [ループ戦略](https://p-adic.github.io/yukicoder-difficulty-statistics/#ループ戦略) × 1問
 - [実装](https://p-adic.github.io/yukicoder-difficulty-statistics/#実装) × 1問
@@ -8523,7 +8544,6 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [二分探索](https://p-adic.github.io/yukicoder-difficulty-statistics/#二分探索) × 4問
 - [ソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#ソート) × 3問
 - [シミュレーション](https://p-adic.github.io/yukicoder-difficulty-statistics/#シミュレーション) × 2問
-- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 2問
 - [リアクティブによる特定](https://p-adic.github.io/yukicoder-difficulty-statistics/#リアクティブによる特定) × 2問
 - [一種の操作・遷移の反復纏め上げ・打ち切り](https://p-adic.github.io/yukicoder-difficulty-statistics/#一種の操作・遷移の反復纏め上げ・打ち切り) × 2問
 - [桁ごとに計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#桁ごとに計算) × 2問
@@ -8554,6 +8574,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [ニム和](https://p-adic.github.io/yukicoder-difficulty-statistics/#ニム和) × 1問
 - [ハミルトン路検出](https://p-adic.github.io/yukicoder-difficulty-statistics/#ハミルトン路検出) × 1問
 - [バケットソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#バケットソート) × 1問
+- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
 - [マッチ度ごとに管理](https://p-adic.github.io/yukicoder-difficulty-statistics/#マッチ度ごとに管理) × 1問
 - [ミラー戦略](https://p-adic.github.io/yukicoder-difficulty-statistics/#ミラー戦略) × 1問
 - [位取り記法表示](https://p-adic.github.io/yukicoder-difficulty-statistics/#位取り記法表示) × 1問
@@ -8814,9 +8835,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 
 - [modint型](https://p-adic.github.io/yukicoder-difficulty-statistics/#modint型) × 4問
 - [分割統治法（広義：decrease-and-conquer）](https://p-adic.github.io/yukicoder-difficulty-statistics/#分割統治法（広義：decrease-and-conquer）) × 4問
-- [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 2問
 - [ソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#ソート) × 2問
-- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 2問
 - [繰り返し二乗法](https://p-adic.github.io/yukicoder-difficulty-statistics/#繰り返し二乗法) × 2問
 - [差分計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#差分計算) × 2問
 - [商のfloorの値ごとに纏め上げ](https://p-adic.github.io/yukicoder-difficulty-statistics/#商のfloorの値ごとに纏め上げ) × 2問
@@ -8828,6 +8847,8 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [bitごとに計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#bitごとに計算) × 1問
 - [breakに関する考察](https://p-adic.github.io/yukicoder-difficulty-statistics/#breakに関する考察) × 1問
 - [imos法](https://p-adic.github.io/yukicoder-difficulty-statistics/#imos法) × 1問
+- [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
+- [★1の非自明な考察問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1の非自明な考察問題) × 1問
 - [１変数一次方程式・不等式の求解](https://p-adic.github.io/yukicoder-difficulty-statistics/#１変数一次方程式・不等式の求解) × 1問
 - [イベントソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#イベントソート) × 1問
 - [サンプルから推測](https://p-adic.github.io/yukicoder-difficulty-statistics/#サンプルから推測) × 1問
@@ -9061,7 +9082,6 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [ド・モルガンの法則](https://p-adic.github.io/yukicoder-difficulty-statistics/#ド・モルガンの法則) × 1問
 - [ナップサックDP](https://p-adic.github.io/yukicoder-difficulty-statistics/#ナップサックDP) × 1問
 - [ナップサック最適化](https://p-adic.github.io/yukicoder-difficulty-statistics/#ナップサック最適化) × 1問
-- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
 - [マッチ度ごとに管理](https://p-adic.github.io/yukicoder-difficulty-statistics/#マッチ度ごとに管理) × 1問
 - [モノイド演算に関する区間更新](https://p-adic.github.io/yukicoder-difficulty-statistics/#モノイド演算に関する区間更新) × 1問
 - [ラグランジュ補間](https://p-adic.github.io/yukicoder-difficulty-statistics/#ラグランジュ補間) × 1問
@@ -9141,7 +9161,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [01列の累積和との内積計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#01列の累積和との内積計算) × 1問
 - [modint型](https://p-adic.github.io/yukicoder-difficulty-statistics/#modint型) × 1問
 - [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
-- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
+- [★1.5以下の高速化要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の高速化要求) × 1問
 - [一点を切片の差に翻訳](https://p-adic.github.io/yukicoder-difficulty-statistics/#一点を切片の差に翻訳) × 1問
 - [階乗による二項係数計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#階乗による二項係数計算) × 1問
 - [階乗逆元計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#階乗逆元計算) × 1問
@@ -9157,6 +9177,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [特殊な入出力](https://p-adic.github.io/yukicoder-difficulty-statistics/#特殊な入出力) × 1問
 - [内積と作用素の転置の関係](https://p-adic.github.io/yukicoder-difficulty-statistics/#内積と作用素の転置の関係) × 1問
 - [内積計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#内積計算) × 1問
+- [難易度インフレ問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#難易度インフレ問題) × 1問
 - [二項係数計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#二項係数計算) × 1問
 - [符号なし整数による剰余回避](https://p-adic.github.io/yukicoder-difficulty-statistics/#符号なし整数による剰余回避) × 1問
 - [累積積による冪乗・階乗計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#累積積による冪乗・階乗計算) × 1問
@@ -9227,6 +9248,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [GCDによるLCM計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#GCDによるLCM計算) × 1問
 - [modint型](https://p-adic.github.io/yukicoder-difficulty-statistics/#modint型) × 1問
 - [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
+- [★1.5以下のユークリッドの互除法要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のユークリッドの互除法要求) × 1問
 - [エラトステネスの篩](https://p-adic.github.io/yukicoder-difficulty-statistics/#エラトステネスの篩) × 1問
 - [エラトステネスの篩による素数判定](https://p-adic.github.io/yukicoder-difficulty-statistics/#エラトステネスの篩による素数判定) × 1問
 - [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
@@ -9354,6 +9376,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [next DP](https://p-adic.github.io/yukicoder-difficulty-statistics/#next DP) × 1問
 - [next_permutation](https://p-adic.github.io/yukicoder-difficulty-statistics/#next_permutation) × 1問
 - [sorted set](https://p-adic.github.io/yukicoder-difficulty-statistics/#sorted set) × 1問
+- [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
 - [★1の64bit整数要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1の64bit整数要求) × 1問
 - [★2.5以下のsorted set要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★2.5以下のsorted set要求) × 1問
 - [★2以下のnext_permutation要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★2以下のnext_permutation要求) × 1問
@@ -9458,7 +9481,6 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
 - [ダイクストラ法](https://p-adic.github.io/yukicoder-difficulty-statistics/#ダイクストラ法) × 1問
 - [バケットソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#バケットソート) × 1問
-- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
 - [最短経路長計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#最短経路長計算) × 1問
 - [実装](https://p-adic.github.io/yukicoder-difficulty-statistics/#実装) × 1問
 - [損をしない変形](https://p-adic.github.io/yukicoder-difficulty-statistics/#損をしない変形) × 1問
@@ -10455,7 +10477,6 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [コスト最小化をコスト決め打ちの成功判定に帰着](https://p-adic.github.io/yukicoder-difficulty-statistics/#コスト最小化をコスト決め打ちの成功判定に帰着) × 1問
 - [ソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#ソート) × 1問
 - [バケットソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#バケットソート) × 1問
-- [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
 - [実装](https://p-adic.github.io/yukicoder-difficulty-statistics/#実装) × 1問
 - [周期性](https://p-adic.github.io/yukicoder-difficulty-statistics/#周期性) × 1問
 - [集合管理](https://p-adic.github.io/yukicoder-difficulty-statistics/#集合管理) × 1問
@@ -10714,6 +10735,8 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [64bit整数](https://p-adic.github.io/yukicoder-difficulty-statistics/#64bit整数) × 1問
 - [DAG上のDP](https://p-adic.github.io/yukicoder-difficulty-statistics/#DAG上のDP) × 1問
 - [modint型](https://p-adic.github.io/yukicoder-difficulty-statistics/#modint型) × 1問
+- [★1.5以下のエラトステネスの篩要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のエラトステネスの篩要求) × 1問
+- [★1.5以下の動的計画法要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の動的計画法要求) × 1問
 - [★2.5以下の優先度付きキュー要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★2.5以下の優先度付きキュー要求) × 1問
 - [エラトステネスの篩](https://p-adic.github.io/yukicoder-difficulty-statistics/#エラトステネスの篩) × 1問
 - [コスト上限以内の達成可能性判定をコスト最小値計算に帰着](https://p-adic.github.io/yukicoder-difficulty-statistics/#コスト上限以内の達成可能性判定をコスト最小値計算に帰着) × 1問
@@ -10820,6 +10843,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [★3／diffデータなし](https://yukicoder.me/problems/no/3667)
 - [★3／diff <font color="deepskyblue">1339</font>](https://yukicoder.me/problems/no/3652)
 - [★4／diff <font color="yellowgreen">2026</font>](https://yukicoder.me/problems/no/3653)
+- [★5.5／diffデータなし](https://yukicoder.me/problems/no/3879)
 
 ### 過去問の解法頻度
 
@@ -11090,6 +11114,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [modint型](https://p-adic.github.io/yukicoder-difficulty-statistics/#modint型) × 1問
 - [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
 - [★1.5以下の高校２年生以上の数学知識要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の高校２年生以上の数学知識要求) × 1問
+- [★1.5以下の素数を法とする逆元計算要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の素数を法とする逆元計算要求) × 1問
 - [★1の実行時間100ms超の想定解](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1の実行時間100ms超の想定解) × 1問
 - [カレンダー計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#カレンダー計算) × 1問
 - [ダイクストラ法](https://p-adic.github.io/yukicoder-difficulty-statistics/#ダイクストラ法) × 1問
@@ -11400,6 +11425,56 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 筆者がまだupsolveしていないか解法の登録が終わっていないためデータがありません。
 
 
+## [yuki4869.さん](https://yukicoder.me/users/24604)
+
+### 過去問のレベル（星の数）とdifficulty（実際の解け具合）の組み合わせ
+
+- [★1／diffデータなし](https://yukicoder.me/problems/no/3888)
+- [★1.5／diffデータなし](https://yukicoder.me/problems/no/3889)
+- [★2／diffデータなし](https://yukicoder.me/problems/no/3890)
+- [★2／diffデータなし](https://yukicoder.me/problems/no/3891)
+- [★2.5／diffデータなし](https://yukicoder.me/problems/no/3892)
+- [★2.5／diffデータなし](https://yukicoder.me/problems/no/3893)
+- [★3／diffデータなし](https://yukicoder.me/problems/no/3894)
+- [★3.5／diffデータなし](https://yukicoder.me/problems/no/3895)
+- [★4／diffデータなし](https://yukicoder.me/problems/no/3896)
+
+### 過去問の解法頻度
+
+- [ソート](https://p-adic.github.io/yukicoder-difficulty-statistics/#ソート) × 3問
+- [最短経路長計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#最短経路長計算) × 2問
+- [指定序数の値の計算や指定始切片数え上げや一次元最近点計算をソートに帰着](https://p-adic.github.io/yukicoder-difficulty-statistics/#指定序数の値の計算や指定始切片数え上げや一次元最近点計算をソートに帰着) × 2問
+- [損をしない変形](https://p-adic.github.io/yukicoder-difficulty-statistics/#損をしない変形) × 2問
+- [多点BFS](https://p-adic.github.io/yukicoder-difficulty-statistics/#多点BFS) × 2問
+- [二分探索](https://p-adic.github.io/yukicoder-difficulty-statistics/#二分探索) × 2問
+- [幅優先探索](https://p-adic.github.io/yukicoder-difficulty-statistics/#幅優先探索) × 2問
+- [bitごとに計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#bitごとに計算) × 1問
+- [imos法](https://p-adic.github.io/yukicoder-difficulty-statistics/#imos法) × 1問
+- [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
+- [★1.5以下の高速化要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の高速化要求) × 1問
+- [１変数一次方程式・不等式の求解](https://p-adic.github.io/yukicoder-difficulty-statistics/#１変数一次方程式・不等式の求解) × 1問
+- [１変数連立一次不等式の充足可能性判定](https://p-adic.github.io/yukicoder-difficulty-statistics/#１変数連立一次不等式の充足可能性判定) × 1問
+- [カレンダー計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#カレンダー計算) × 1問
+- [コスト・価値の種類数が少ないナップサック最適化](https://p-adic.github.io/yukicoder-difficulty-statistics/#コスト・価値の種類数が少ないナップサック最適化) × 1問
+- [コスト１ナップサック最適化](https://p-adic.github.io/yukicoder-difficulty-statistics/#コスト１ナップサック最適化) × 1問
+- [データを不変量別に分割](https://p-adic.github.io/yukicoder-difficulty-statistics/#データを不変量別に分割) × 1問
+- [区間加算更新](https://p-adic.github.io/yukicoder-difficulty-statistics/#区間加算更新) × 1問
+- [桁ごとに計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#桁ごとに計算) × 1問
+- [実装](https://p-adic.github.io/yukicoder-difficulty-statistics/#実装) × 1問
+- [周期性](https://p-adic.github.io/yukicoder-difficulty-statistics/#周期性) × 1問
+- [全探索](https://p-adic.github.io/yukicoder-difficulty-statistics/#全探索) × 1問
+- [素集合データ構造](https://p-adic.github.io/yukicoder-difficulty-statistics/#素集合データ構造) × 1問
+- [超頂点追加](https://p-adic.github.io/yukicoder-difficulty-statistics/#超頂点追加) × 1問
+- [難易度インフレ問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#難易度インフレ問題) × 1問
+- [非自明な全探索](https://p-adic.github.io/yukicoder-difficulty-statistics/#非自明な全探索) × 1問
+- [複数価値ナップサック最適化](https://p-adic.github.io/yukicoder-difficulty-statistics/#複数価値ナップサック最適化) × 1問
+- [分割統治法（広義：decrease-and-conquer）](https://p-adic.github.io/yukicoder-difficulty-statistics/#分割統治法（広義：decrease-and-conquer）) × 1問
+- [連結成分取得](https://p-adic.github.io/yukicoder-difficulty-statistics/#連結成分取得) × 1問
+- [連立一次不等式の充足可能性判定](https://p-adic.github.io/yukicoder-difficulty-statistics/#連立一次不等式の充足可能性判定) × 1問
+- [冪等重みの最短経路長計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#冪等重みの最短経路長計算) × 1問
+- [貪欲法](https://p-adic.github.io/yukicoder-difficulty-statistics/#貪欲法) × 1問
+
+
 ## [shuphy129さん](https://yukicoder.me/users/24631)
 
 ### 過去問のレベル（星の数）とdifficulty（実際の解け具合）の組み合わせ
@@ -11505,6 +11580,17 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 - [最遠点計算](https://p-adic.github.io/yukicoder-difficulty-statistics/#最遠点計算) × 1問
 - [動的計画法](https://p-adic.github.io/yukicoder-difficulty-statistics/#動的計画法) × 1問
 - [難易度インフレ問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#難易度インフレ問題) × 1問
+
+
+## [mech_39さん](https://yukicoder.me/users/24830)
+
+### 過去問のレベル（星の数）とdifficulty（実際の解け具合）の組み合わせ
+
+- [★1／diffデータなし](https://yukicoder.me/problems/no/3881)
+
+### 過去問の解法頻度
+
+筆者がまだupsolveしていないか解法の登録が終わっていないためデータがありません。
 
 
 ## [へきぼこ　競プロのすがたさん](https://yukicoder.me/users/24836)
@@ -11636,6 +11722,7 @@ writer名は基本的に登録名をそのまま表記していますが、例�
 ### 過去問の解法頻度
 
 - [★1.5以下のアルゴリズム要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下のアルゴリズム要求) × 1問
+- [★1.5以下の動的計画法要求](https://p-adic.github.io/yukicoder-difficulty-statistics/#★1.5以下の動的計画法要求) × 1問
 - [ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics/#ヘルプ非準拠問題) × 1問
 - [動的計画法](https://p-adic.github.io/yukicoder-difficulty-statistics/#動的計画法) × 1問
 - [頻度表](https://p-adic.github.io/yukicoder-difficulty-statistics/#頻度表) × 1問

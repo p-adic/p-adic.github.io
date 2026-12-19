@@ -2,7 +2,7 @@
 url: https://p-adic.github.io/yukicoder-difficulty-statistics/
 layout: project
 title: yukicoder過去問解法別難易度統計
-date: 2026-12-12
+date: 2026-12-19
 excerpt: "yukicoderの過去問の解法別の難易度に関する統計データです。"
 parent: competitive-programming-project
 prev-child: competitive-programming-creating-problem-status
@@ -111,7 +111,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 
 <h2 id="average_difficulty">レベルごとの平均difficulty</h2>
 
-問題2056から問題3878のうち
+問題2056から問題3896のうち
 
 - コンテスト出題であり（単発出題でなく）かつ
 - レベルが設定されておりかつ
@@ -227,6 +227,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★1／diff <font color="gray">357</font>／1問）<a href="#★1の高校以上の数学知識要求" class="tag">★1の高校以上の数学知識要求</a>
 1. （★1／diff <font color="gray">357</font>／1問）<a href="#円周率の無理数性" class="tag">円周率の無理数性</a>
 1. （★1／diff <font color="brown">624</font>／1問）<a href="#ゼロ除算回避シミュレーション" class="tag">ゼロ除算回避シミュレーション</a>
+1. （★1／diff <font color="brown">687</font>／1問）<a href="#★1.5以下のユークリッドの互除法要求" class="tag">★1.5以下のユークリッドの互除法要求</a>
 1. （★1／diff <font color="brown">700</font>／1問）<a href="#★1の実行時間100ms超の想定解" class="tag">★1の実行時間100ms超の想定解</a>
 1. （★1／diff <font color="brown">719</font>／7問）<a href="#★1の64bit整数要求" class="tag">★1の64bit整数要求</a>
 1. （★1／diff <font color="brown">783</font>／1問）<a href="#四捨五入計算" class="tag">四捨五入計算</a>
@@ -235,6 +236,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★1／diff <font color="green">812</font>／1問）<a href="#2項演算の構築" class="tag">2項演算の構築</a>
 1. （★1／diff <font color="green">812</font>／1問）<a href="#シミュレーション実装" class="tag">シミュレーション実装</a>
 1. （★1／diff <font color="green">862</font>／1問）<a href="#実装特殊な入出力" class="tag">実装特殊な入出力</a>
+1. （★1／diff <font color="green">968</font>／1問）<a href="#★1の非自明な考察問題" class="tag">★1の非自明な考察問題</a>
 1. （★1／diff <font color="green">987</font>／1問）<a href="#ゼロ除算回避" class="tag">ゼロ除算回避</a>
 1. （★1／diff <font color="green">1000</font>／5問）<a href="#カレンダー計算実装" class="tag">カレンダー計算実装</a>
 1. （★1／diff <font color="deepskyblue">1252</font>／1問）<a href="#グリッドの経路を対角線で反転" class="tag">グリッドの経路を対角線で反転</a>
@@ -248,24 +250,27 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★1.3／diff <font color="brown">496</font>／4問）<a href="#whileループ" class="tag">whileループ</a>
 1. （★1.3／diff <font color="brown">768</font>／3問）<a href="#★1.5以下の高校２年生以上の数学知識要求" class="tag">★1.5以下の高校２年生以上の数学知識要求</a>
 1. （★1.3／diff <font color="green">822</font>／4問）<a href="#法で打ち切るforループ" class="tag">法で打ち切るforループ</a>
-1. （★1.3／diff <font color="green">833</font>／198問）<a href="#実装" class="tag">実装</a>
+1. （★1.3／diff <font color="green">833</font>／199問）<a href="#実装" class="tag">実装</a>
 1. （★1.3／diff <font color="green">964</font>／4問）<a href="#符号なし64bit整数" class="tag">符号なし64bit整数</a>
 1. （★1.4／diff <font color="green">881</font>／43問）<a href="#64bit整数" class="tag">64bit整数</a>
-1. （★1.4／diff <font color="green">1005</font>／32問）<a href="#★1.5以下のアルゴリズム要求" class="tag">★1.5以下のアルゴリズム要求</a>
+1. （★1.4／diff <font color="green">1003</font>／33問）<a href="#★1.5以下のアルゴリズム要求" class="tag">★1.5以下のアルゴリズム要求</a>
+1. （★1.4／diff <font color="deepskyblue">1507</font>／6問）<a href="#カレンダー計算" class="tag">カレンダー計算</a>
 1. （★1.5／diff <font color="gray">205</font>／1問）<a href="#実装木の最短経路長計算" class="tag">実装木の最短経路長計算</a>
 1. （★1.5／diff <font color="brown">635</font>／2問）<a href="#約数の個数の偶奇による平方数判定" class="tag">約数の個数の偶奇による平方数判定</a>
 1. （★1.5／diff <font color="brown">651</font>／1問）<a href="#DAGの構築" class="tag">DAGの構築</a>
 1. （★1.5／diff <font color="brown">656</font>／2問）<a href="#平方根のfloor計算による平方数判定" class="tag">平方根のfloor計算による平方数判定</a>
 1. （★1.5／diff <font color="brown">671</font>／1問）<a href="#微分計算実装" class="tag">微分計算実装</a>
-1. （★1.5／diff <font color="brown">721</font>／1問）<a href="#★1.5以下の素数を法とする逆元計算" class="tag">★1.5以下の素数を法とする逆元計算</a>
 1. （★1.5／diff <font color="green">803</font>／1問）<a href="#最大ケースが登録されていない問題" class="tag">最大ケースが登録されていない問題</a>
 1. （★1.5／diff <font color="green">803</font>／1問）<a href="#実行時間制限6[s]以下でテストケース20個未満の問題" class="tag">実行時間制限6[s]以下でテストケース20個未満の問題</a>
 1. （★1.5／diff <font color="green">820</font>／2問）<a href="#全事象探索による確率・期待値計算" class="tag">全事象探索による確率・期待値計算</a>
+1. （★1.5／diff <font color="green">825</font>／2問）<a href="#★1.5以下の幅優先探索要求" class="tag">★1.5以下の幅優先探索要求</a>
+1. （★1.5／diff <font color="green">844</font>／3問）<a href="#★1.5以下の素数を法とする逆元計算要求" class="tag">★1.5以下の素数を法とする逆元計算要求</a>
+1. （★1.5／diff <font color="green">856</font>／1問）<a href="#★1.5以下のエラトステネスの篩要求" class="tag">★1.5以下のエラトステネスの篩要求</a>
 1. （★1.5／diff <font color="green">881</font>／1問）<a href="#連想配列実装" class="tag">連想配列実装</a>
+1. （★1.5／diff <font color="green">898</font>／7問）<a href="#★1.5以下の動的計画法要求" class="tag">★1.5以下の動的計画法要求</a>
 1. （★1.5／diff <font color="green">965</font>／2問）<a href="#★2以下の素数を法とする二項係数計算要求" class="tag">★2以下の素数を法とする二項係数計算要求</a>
 1. （★1.5／diff <font color="green">969</font>／1問）<a href="#コラッツ予想" class="tag">コラッツ予想</a>
 1. （★1.5／diff <font color="green">1000</font>／1問）<a href="#ワイルドカードの充足問題" class="tag">ワイルドカードの充足問題</a>
-1. （★1.5／diff <font color="green">1021</font>／6問）<a href="#★1.5以下の高速化要求" class="tag">★1.5以下の高速化要求</a>
 1. （★1.5／diff <font color="green">1025</font>／4問）<a href="#ソートによる多重集合の一致判定" class="tag">ソートによる多重集合の一致判定</a>
 1. （★1.5／diff <font color="green">1025</font>／4問）<a href="#集合・多重集合の一致判定" class="tag">集合・多重集合の一致判定</a>
 1. （★1.5／diff <font color="green">1070</font>／6問）<a href="#一次式の最大・最小値計算" class="tag">一次式の最大・最小値計算</a>
@@ -274,13 +279,13 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★1.5／diff <font color="green">1138</font>／2問）<a href="#壁のないグリッド上の最短経路長を$\ell^1$距離に翻訳" class="tag">壁のないグリッド上の最短経路長を$\ell^1$距離に翻訳</a>
 1. （★1.5／diff <font color="green">1165</font>／2問）<a href="#Fibonacci entry point" class="tag">Fibonacci entry point</a>
 1. （★1.5／diff <font color="green">1173</font>／1問）<a href="#二重ループ順による行列の構築" class="tag">二重ループ順による行列の構築</a>
+1. （★1.5／diff <font color="deepskyblue">1225</font>／8問）<a href="#★1.5以下の高速化要求" class="tag">★1.5以下の高速化要求</a>
 1. （★1.5／diff <font color="deepskyblue">1306</font>／1問）<a href="#対角線論法" class="tag">対角線論法</a>
-1. （★1.5／diff <font color="deepskyblue">1507</font>／5問）<a href="#カレンダー計算" class="tag">カレンダー計算</a>
 1. （★1.5／diff <font color="yellowgreen">2042</font>／1問）<a href="#高速入力" class="tag">高速入力</a>
 1. （★1.5／diff <font color="yellowgreen">2042</font>／1問）<a href="#符号なし整数による剰余回避" class="tag">符号なし整数による剰余回避</a>
 1. （★1.5／diff <font color="yellowgreen">2329</font>／1問）<a href="#閏年を跨ぐカレンダー計算" class="tag">閏年を跨ぐカレンダー計算</a>
 1. （★1.5／diffデータなし／1問）<a href="#巡回シフト後の大小比較を成分ごとの直積順序に翻訳" class="tag">巡回シフト後の大小比較を成分ごとの直積順序に翻訳</a>
-1. （★1.6／diff <font color="green">1075</font>／62問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#ヘルプ非準拠問題)）<a href="#ヘルプ非準拠問題" class="tag">ヘルプ非準拠問題</a>
+1. （★1.6／diff <font color="green">1074</font>／43問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#ヘルプ非準拠問題)）<a href="#ヘルプ非準拠問題" class="tag">ヘルプ非準拠問題</a>
 1. （★1.6／diff <font color="deepskyblue">1336</font>／3問）<a href="#配列の構築後のランダム削除・挿入をスタックの構築で処理" class="tag">配列の構築後のランダム削除・挿入をスタックの構築で処理</a>
 1. （★1.7／diff <font color="brown">665</font>／2問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#自明な行列累乗)）<a href="#自明な行列累乗" class="tag">自明な行列累乗</a>
 1. （★1.7／diff <font color="green">1113</font>／2問）<a href="#集合の要素数による各要素の不一致性判定" class="tag">集合の要素数による各要素の不一致性判定</a>
@@ -290,14 +295,13 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★1.8／diff <font color="green">1146</font>／3問）<a href="#三角形の成立条件" class="tag">三角形の成立条件</a>
 1. （★1.8／diff <font color="deepskyblue">1219</font>／4問）<a href="#経路全探索" class="tag">経路全探索</a>
 1. （★1.8／diff <font color="deepskyblue">1284</font>／56問）<a href="#シミュレーション" class="tag">シミュレーション</a>
-1. （★1.8／diff <font color="deepskyblue">1534</font>／4問）<a href="#１変数一次方程式・不等式の求解" class="tag">１変数一次方程式・不等式の求解</a>
 1. （★1.8／diff <font color="blue">1792</font>／4問）<a href="#部分回文列挙" class="tag">部分回文列挙</a>
 1. （★1.9／diff <font color="green">1030</font>／6問）<a href="#組分けの余りに注目" class="tag">組分けの余りに注目</a>
 1. （★1.9／diff <font color="green">1118</font>／35問）<a href="#ギャグ" class="tag">ギャグ</a>
 1. （★1.9／diff <font color="green">1142</font>／21問）<a href="#数値の文字列受け取り" class="tag">数値の文字列受け取り</a>
 1. （★1.9／diff <font color="deepskyblue">1217</font>／29問）<a href="#set" class="tag">set</a>
 1. （★1.9／diff <font color="deepskyblue">1254</font>／27問）<a href="#特殊な入出力" class="tag">特殊な入出力</a>
-1. （★1.9／diff <font color="deepskyblue">1278</font>／16問）<a href="#指定序数の値の計算や指定始切片数え上げや一次元最近点計算をソートに帰着" class="tag">指定序数の値の計算や指定始切片数え上げや一次元最近点計算をソートに帰着</a>
+1. （★1.9／diff <font color="deepskyblue">1278</font>／18問）<a href="#指定序数の値の計算や指定始切片数え上げや一次元最近点計算をソートに帰着" class="tag">指定序数の値の計算や指定始切片数え上げや一次元最近点計算をソートに帰着</a>
 1. （★2／diff <font color="brown">687</font>／1問）<a href="#倍数走査によるメビウス関数前計算" class="tag">倍数走査によるメビウス関数前計算</a>
 1. （★2／diff <font color="brown">723</font>／3問）<a href="#★2以下のnext_permutation要求" class="tag">★2以下のnext_permutation要求</a>
 1. （★2／diff <font color="green">897</font>／2問）<a href="#行列・グリッドの転置・回転" class="tag">行列・グリッドの転置・回転</a>
@@ -336,6 +340,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2／diff <font color="deepskyblue">1494</font>／12問）<a href="#４重以上のループ" class="tag">４重以上のループ</a>
 1. （★2／diff <font color="deepskyblue">1520</font>／2問）<a href="#multiset" class="tag">multiset</a>
 1. （★2／diff <font color="deepskyblue">1532</font>／1問）<a href="#リフルシャッフル" class="tag">リフルシャッフル</a>
+1. （★2／diff <font color="deepskyblue">1534</font>／5問）<a href="#１変数一次方程式・不等式の求解" class="tag">１変数一次方程式・不等式の求解</a>
 1. （★2／diff <font color="deepskyblue">1539</font>／1問）<a href="#多変数方程式の解の存在を少ない変数に帰着" class="tag">多変数方程式の解の存在を少ない変数に帰着</a>
 1. （★2／diff <font color="deepskyblue">1544</font>／2問）<a href="#ヤング図形の転置" class="tag">ヤング図形の転置</a>
 1. （★2／diff <font color="deepskyblue">1547</font>／4問）<a href="#階乗による多項係数計算" class="tag">階乗による多項係数計算</a>
@@ -369,7 +374,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.1／diff <font color="deepskyblue">1445</font>／8問）<a href="#閉じた括弧列判定" class="tag">閉じた括弧列判定</a>
 1. （★2.1／diff <font color="deepskyblue">1455</font>／10問）<a href="#素数判定" class="tag">素数判定</a>
 1. （★2.1／diff <font color="deepskyblue">1477</font>／9問）<a href="#埋め込み" class="tag">埋め込み</a>
-1. （★2.1／diff <font color="deepskyblue">1484</font>／208問）<a href="#全探索" class="tag">全探索</a>
+1. （★2.1／diff <font color="deepskyblue">1484</font>／209問）<a href="#全探索" class="tag">全探索</a>
 1. （★2.1／diff <font color="deepskyblue">1574</font>／18問）<a href="#バケットソート" class="tag">バケットソート</a>
 1. （★2.1／diff <font color="deepskyblue">1597</font>／3問）<a href="#数直線上のスタンプラリーで押下済みのスタンプの集合を区間に制限する次元削減" class="tag">数直線上のスタンプラリーで押下済みのスタンプの集合を区間に制限する次元削減</a>
 1. （★2.1／diff <font color="deepskyblue">1598</font>／3問）<a href="#証明をなぞる構築" class="tag">証明をなぞる構築</a>
@@ -377,6 +382,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.1／diff <font color="blue">1739</font>／8問）<a href="#回文判定" class="tag">回文判定</a>
 1. （★2.1／diff <font color="blue">1744</font>／3問）<a href="#違反解の不変量を単位量ずつ変化させる変形" class="tag">違反解の不変量を単位量ずつ変化させる変形</a>
 1. （★2.2／diff <font color="green">1184</font>／2問）<a href="#配列を添え字の剰余別に分割" class="tag">配列を添え字の剰余別に分割</a>
+1. （★2.2／diff <font color="deepskyblue">1285</font>／2問）<a href="#コスト・価値の種類数が少ないナップサック最適化" class="tag">コスト・価値の種類数が少ないナップサック最適化</a>
 1. （★2.2／diff <font color="deepskyblue">1306</font>／2問）<a href="#有名未解決問題の解決部分" class="tag">有名未解決問題の解決部分</a>
 1. （★2.2／diff <font color="deepskyblue">1341</font>／8問）<a href="#互換表示" class="tag">互換表示</a>
 1. （★2.2／diff <font color="deepskyblue">1379</font>／2問）<a href="#非連結性を壁の８方向移動による連結性に翻訳" class="tag">非連結性を壁の８方向移動による連結性に翻訳</a>
@@ -390,17 +396,17 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.2／diff <font color="deepskyblue">1503</font>／7問）<a href="#ソート前の添字復元" class="tag">ソート前の添字復元</a>
 1. （★2.2／diff <font color="deepskyblue">1516</font>／2問）<a href="#狭義単調関数の単射性" class="tag">狭義単調関数の単射性</a>
 1. （★2.2／diff <font color="deepskyblue">1539</font>／13問）<a href="#DAG上のDP" class="tag">DAG上のDP</a>
-1. （★2.2／diff <font color="deepskyblue">1559</font>／4問）<a href="#コスト１ナップサック最適化" class="tag">コスト１ナップサック最適化</a>
+1. （★2.2／diff <font color="deepskyblue">1559</font>／5問）<a href="#コスト１ナップサック最適化" class="tag">コスト１ナップサック最適化</a>
 1. （★2.2／diff <font color="deepskyblue">1580</font>／2問）<a href="#グラフの隣接２辺の探索を中心の頂点探索に帰着" class="tag">グラフの隣接２辺の探索を中心の頂点探索に帰着</a>
 1. （★2.2／diff <font color="deepskyblue">1580</font>／2問）<a href="#木の隣接３辺の探索を中心の辺探索に帰着" class="tag">木の隣接３辺の探索を中心の辺探索に帰着</a>
-1. （★2.2／diff <font color="deepskyblue">1581</font>／40問）<a href="#連想配列" class="tag">連想配列</a>
 1. （★2.2／diff <font color="deepskyblue">1599</font>／2問）<a href="#三角形の構築" class="tag">三角形の構築</a>
 1. （★2.2／diff <font color="blue">1615</font>／2問）<a href="#指定領域ごとの制約を排他的なタイリングに緩和" class="tag">指定領域ごとの制約を排他的なタイリングに緩和</a>
-1. （★2.2／diff <font color="blue">1620</font>／32問）<a href="#小数計算を整数に帰着" class="tag">小数計算を整数に帰着</a>
+1. （★2.2／diff <font color="blue">1620</font>／33問）<a href="#小数計算を整数に帰着" class="tag">小数計算を整数に帰着</a>
 1. （★2.2／diff <font color="blue">1628</font>／72問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#操作・選択を数値に翻訳)）<a href="#操作・選択を数値に翻訳" class="tag">操作・選択を数値に翻訳</a>
 1. （★2.2／diff <font color="blue">1630</font>／2問）<a href="#モンテカルロ法" class="tag">モンテカルロ法</a>
 1. （★2.2／diff <font color="blue">1634</font>／11問）<a href="#分割の均等化" class="tag">分割の均等化</a>
 1. （★2.2／diff <font color="blue">1640</font>／2問）<a href="#多変数演算に関する条件を$2$変数に帰着" class="tag">多変数演算に関する条件を$2$変数に帰着</a>
+1. （★2.2／diff <font color="blue">1664</font>／41問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#難易度インフレ問題)）<a href="#難易度インフレ問題" class="tag">難易度インフレ問題</a>
 1. （★2.2／diff <font color="blue">1684</font>／2問）<a href="#操作・質問の全探索による操作の構築・質問決定" class="tag">操作・質問の全探索による操作の構築・質問決定</a>
 1. （★2.2／diff <font color="blue">1733</font>／2問）<a href="#素数分布の密性" class="tag">素数分布の密性</a>
 1. （★2.2／diff <font color="blue">1737</font>／2問）<a href="#等差数列との内積計算" class="tag">等差数列との内積計算</a>
@@ -419,17 +425,17 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.3／diff <font color="deepskyblue">1555</font>／10問）<a href="#重複選択可ナップサック最適化" class="tag">重複選択可ナップサック最適化</a>
 1. （★2.3／diff <font color="deepskyblue">1568</font>／5問）<a href="#整数の構築" class="tag">整数の構築</a>
 1. （★2.3／diff <font color="deepskyblue">1572</font>／3問）<a href="#setprecision・format" class="tag">setprecision・format</a>
+1. （★2.3／diff <font color="deepskyblue">1581</font>／41問）<a href="#連想配列" class="tag">連想配列</a>
 1. （★2.3／diff <font color="deepskyblue">1585</font>／8問）<a href="#分割の均等化・一極化による凸関数の和や積の最適化" class="tag">分割の均等化・一極化による凸関数の和や積の最適化</a>
 1. （★2.3／diff <font color="deepskyblue">1596</font>／22問）<a href="#余事象に注目" class="tag">余事象に注目</a>
 1. （★2.3／diff <font color="blue">1602</font>／4問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#単調関数の緩和計算)）<a href="#単調関数の緩和計算" class="tag">単調関数の緩和計算</a>
 1. （★2.3／diff <font color="blue">1607</font>／9問）<a href="#bool値の充足可能性判定" class="tag">bool値の充足可能性判定</a>
 1. （★2.3／diff <font color="blue">1611</font>／16問）<a href="#巡回置換表示" class="tag">巡回置換表示</a>
-1. （★2.3／diff <font color="blue">1615</font>／89問）<a href="#貪欲法" class="tag">貪欲法</a>
+1. （★2.3／diff <font color="blue">1615</font>／90問）<a href="#貪欲法" class="tag">貪欲法</a>
 1. （★2.3／diff <font color="blue">1615</font>／10問）<a href="#可逆変形による変形可能性を代表元の比較に帰着" class="tag">可逆変形による変形可能性を代表元の比較に帰着</a>
 1. （★2.3／diff <font color="blue">1616</font>／3問）<a href="#配列の構築" class="tag">配列の構築</a>
-1. （★2.3／diff <font color="blue">1639</font>／171問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#非自明な全探索)）<a href="#非自明な全探索" class="tag">非自明な全探索</a>
+1. （★2.3／diff <font color="blue">1639</font>／172問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#非自明な全探索)）<a href="#非自明な全探索" class="tag">非自明な全探索</a>
 1. （★2.3／diff <font color="blue">1647</font>／74問）<a href="#累積積による冪乗・階乗計算" class="tag">累積積による冪乗・階乗計算</a>
-1. （★2.3／diff <font color="blue">1652</font>／39問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#難易度インフレ問題)）<a href="#難易度インフレ問題" class="tag">難易度インフレ問題</a>
 1. （★2.3／diff <font color="blue">1662</font>／14問）<a href="#グラフの構築" class="tag">グラフの構築</a>
 1. （★2.3／diff <font color="blue">1672</font>／3問）<a href="#始切片選択ナップサック最適化" class="tag">始切片選択ナップサック最適化</a>
 1. （★2.3／diff <font color="blue">1673</font>／8問）<a href="#サンプルから推測" class="tag">サンプルから推測</a>
@@ -440,22 +446,22 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.3／diff <font color="blue">1708</font>／13問）<a href="#整数のリアクティブによる特定" class="tag">整数のリアクティブによる特定</a>
 1. （★2.3／diff <font color="blue">1737</font>／3問）<a href="#累積積" class="tag">累積積</a>
 1. （★2.3／diff <font color="blue">1758</font>／4問）<a href="#ルジャンドルの公式" class="tag">ルジャンドルの公式</a>
-1. （★2.3／diff <font color="blue">1765</font>／20問）<a href="#小数型" class="tag">小数型</a>
+1. （★2.3／diff <font color="blue">1765</font>／21問）<a href="#小数型" class="tag">小数型</a>
 1. （★2.3／diff <font color="blue">1775</font>／8問）<a href="#左右から走査" class="tag">左右から走査</a>
 1. （★2.3／diff <font color="blue">1816</font>／4問）<a href="#01列・部分集合の構築" class="tag">01列・部分集合の構築</a>
 1. （★2.3／diff <font color="blue">1857</font>／3問）<a href="#多次元の最適化を一次元の最適化に帰着" class="tag">多次元の最適化を一次元の最適化に帰着</a>
 1. （★2.3／diff <font color="yellowgreen">2080</font>／3問）<a href="#連立一次不等式の解の構築" class="tag">連立一次不等式の解の構築</a>
 1. （★2.4／diff <font color="deepskyblue">1363</font>／5問）<a href="#可負価値ナップサック最適化" class="tag">可負価値ナップサック最適化</a>
-1. （★2.4／diff <font color="deepskyblue">1544</font>／24問）<a href="#bitごとに計算" class="tag">bitごとに計算</a>
-1. （★2.4／diff <font color="blue">1615</font>／29問）<a href="#多点BFS" class="tag">多点BFS</a>／多始点BFS
+1. （★2.4／diff <font color="deepskyblue">1544</font>／25問）<a href="#bitごとに計算" class="tag">bitごとに計算</a>
+1. （★2.4／diff <font color="blue">1615</font>／31問）<a href="#多点BFS" class="tag">多点BFS</a>／多始点BFS
 1. （★2.4／diff <font color="blue">1616</font>／52問）<a href="#ナップサック最適化" class="tag">ナップサック最適化</a>
 1. （★2.4／diff <font color="blue">1621</font>／12問）<a href="#グリッド上の経路数え上げ" class="tag">グリッド上の経路数え上げ</a>
-1. （★2.4／diff <font color="blue">1626</font>／54問）<a href="#幅優先探索" class="tag">幅優先探索</a>／BFS
+1. （★2.4／diff <font color="blue">1626</font>／56問）<a href="#幅優先探索" class="tag">幅優先探索</a>／BFS
 1. （★2.4／diff <font color="blue">1643</font>／31問）<a href="#bit全探索" class="tag">bit全探索</a>
 1. （★2.4／diff <font color="blue">1653</font>／9問）<a href="#lower_bound・upper_bound取得" class="tag">lower_bound・upper_bound取得</a>
 1. （★2.4／diff <font color="blue">1670</font>／33問）<a href="#試し割り法" class="tag">試し割り法</a>
 1. （★2.4／diff <font color="blue">1677</font>／5問）<a href="#極小互換表示" class="tag">極小互換表示</a>
-1. （★2.4／diff <font color="blue">1682</font>／145問）<a href="#ソート" class="tag">ソート</a>
+1. （★2.4／diff <font color="blue">1682</font>／149問）<a href="#ソート" class="tag">ソート</a>
 1. （★2.4／diff <font color="blue">1689</font>／13問）<a href="#オーバーフロー回避" class="tag">オーバーフロー回避</a>
 1. （★2.4／diff <font color="blue">1693</font>／40問）<a href="#位取り記法表示" class="tag">位取り記法表示</a>
 1. （★2.4／diff <font color="blue">1704</font>／25問）<a href="#ナップサックDP" class="tag">ナップサックDP</a>
@@ -472,7 +478,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.4／diff <font color="blue">1809</font>／12問）<a href="#決め打ちによる構築" class="tag">決め打ちによる構築</a>
 1. （★2.4／diff <font color="blue">1836</font>／7問）<a href="#円環の倍化実装" class="tag">円環の倍化実装</a>
 1. （★2.4／diff <font color="blue">1852</font>／5問）<a href="#最適化を各寄与の最適化に緩和" class="tag">最適化を各寄与の最適化に緩和</a>
-1. （★2.4／diff <font color="blue">1885</font>／53問）<a href="#周期性" class="tag">周期性</a>
+1. （★2.4／diff <font color="blue">1885</font>／54問）<a href="#周期性" class="tag">周期性</a>
 1. （★2.4／diff <font color="blue">1949</font>／19問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#breakに関する考察)）<a href="#breakに関する考察" class="tag">breakに関する考察</a>
 1. （★2.4／diff <font color="blue">1975</font>／5問）<a href="#グラフの状態や目的地の変化を有向辺に翻訳" class="tag">グラフの状態や目的地の変化を有向辺に翻訳</a>
 1. （★2.4／diff <font color="yellowgreen">2083</font>／5問）<a href="#辞書式順序を位取り記法で翻訳" class="tag">辞書式順序を位取り記法で翻訳</a>
@@ -487,7 +493,6 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.5／diff <font color="deepskyblue">1220</font>／1問）<a href="#２成分の片方のみを変更する操作の一意性に注目" class="tag">２成分の片方のみを変更する操作の一意性に注目</a>
 1. （★2.5／diff <font color="deepskyblue">1220</font>／1問）<a href="#大半の成分を変更する操作の差で少数の成分を変更" class="tag">大半の成分を変更する操作の差で少数の成分を変更</a>
 1. （★2.5／diff <font color="deepskyblue">1285</font>／1問）<a href="#価値１ナップサック最適化" class="tag">価値１ナップサック最適化</a>
-1. （★2.5／diff <font color="deepskyblue">1285</font>／1問）<a href="#価値の種類数が少ないナップサック最適化" class="tag">価値の種類数が少ないナップサック最適化</a>
 1. （★2.5／diff <font color="deepskyblue">1311</font>／1問）<a href="#始切片の転倒数による順列の特定" class="tag">始切片の転倒数による順列の特定</a>
 1. （★2.5／diff <font color="deepskyblue">1345</font>／2問）<a href="#階差数列の二分探索" class="tag">階差数列の二分探索</a>
 1. （★2.5／diff <font color="deepskyblue">1345</font>／2問）<a href="#凸関数の最適化を階差・階比数列の変化に帰着" class="tag">凸関数の最適化を階差・階比数列の変化に帰着</a>
@@ -538,12 +543,12 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.5／diff <font color="blue">1674</font>／1問）<a href="#,冪乗計算" class="tag">,冪乗計算</a>
 1. （★2.5／diff <font color="blue">1683</font>／1問）<a href="#握手補題" class="tag">握手補題</a>
 1. （★2.5／diff <font color="blue">1684</font>／64問）<a href="#累積和" class="tag">累積和</a>
-1. （★2.5／diff <font color="blue">1690</font>／39問）<a href="#連結成分取得" class="tag">連結成分取得</a>
-1. （★2.5／diff <font color="blue">1692</font>／38問）<a href="#素集合データ構造" class="tag">素集合データ構造</a>／Union Find／UF／Disjoint Set Union／DSU
+1. （★2.5／diff <font color="blue">1690</font>／40問）<a href="#連結成分取得" class="tag">連結成分取得</a>
+1. （★2.5／diff <font color="blue">1692</font>／39問）<a href="#素集合データ構造" class="tag">素集合データ構造</a>／Union Find／UF／Disjoint Set Union／DSU
 1. （★2.5／diff <font color="blue">1699</font>／1問）<a href="#01グリッド全探索" class="tag">01グリッド全探索</a>
 1. （★2.5／diff <font color="blue">1708</font>／3問）<a href="#冪乗による根号消去" class="tag">冪乗による根号消去</a>
 1. （★2.5／diff <font color="blue">1711</font>／26問）<a href="#エラトステネスの篩" class="tag">エラトステネスの篩</a>
-1. （★2.5／diff <font color="blue">1715</font>／105問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#集合管理)）<a href="#集合管理" class="tag">集合管理</a>
+1. （★2.5／diff <font color="blue">1715</font>／106問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#集合管理)）<a href="#集合管理" class="tag">集合管理</a>
 1. （★2.5／diff <font color="blue">1736</font>／41問）<a href="#階乗計算" class="tag">階乗計算</a>
 1. （★2.5／diff <font color="blue">1738</font>／1問）<a href="#累積和・累積積の逆像数え上げ" class="tag">累積和・累積積の逆像数え上げ</a>
 1. （★2.5／diff <font color="blue">1739</font>／28問）<a href="#階乗による二項係数計算" class="tag">階乗による二項係数計算</a>
@@ -557,11 +562,11 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.5／diff <font color="blue">1760</font>／40問）<a href="#階乗逆元計算" class="tag">階乗逆元計算</a>
 1. （★2.5／diff <font color="blue">1768</font>／1問）<a href="#Vieta Jumping" class="tag">Vieta Jumping</a>／Root Flipping
 1. （★2.5／diff <font color="blue">1769</font>／17問）<a href="#経路数え上げ" class="tag">経路数え上げ</a>
-1. （★2.5／diff <font color="blue">1770</font>／61問）<a href="#最短経路長計算" class="tag">最短経路長計算</a>
+1. （★2.5／diff <font color="blue">1770</font>／63問）<a href="#最短経路長計算" class="tag">最短経路長計算</a>
 1. （★2.5／diff <font color="blue">1773</font>／1問）<a href="#max・min・絶対値の場合分けによる一次式への翻訳一次式の最大・最小値計算" class="tag">max・min・絶対値の場合分けによる一次式への翻訳一次式の最大・最小値計算</a>
 1. （★2.5／diff <font color="blue">1774</font>／1問）<a href="#価値上限ありナップサック最適化" class="tag">価値上限ありナップサック最適化</a>
 1. （★2.5／diff <font color="blue">1777</font>／1問）<a href="#凸多角形の面積計算" class="tag">凸多角形の面積計算</a>
-1. （★2.5／diff <font color="blue">1789</font>／68問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#損をしない変形)）<a href="#損をしない変形" class="tag">損をしない変形</a>
+1. （★2.5／diff <font color="blue">1789</font>／70問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#損をしない変形)）<a href="#損をしない変形" class="tag">損をしない変形</a>
 1. （★2.5／diff <font color="blue">1791</font>／14問）<a href="#ディオファントス方程式の解の存在判定" class="tag">ディオファントス方程式の解の存在判定</a>
 1. （★2.5／diff <font color="blue">1792</font>／9問）<a href="#閉路検出" class="tag">閉路検出</a>
 1. （★2.5／diff <font color="blue">1792</font>／1問）<a href="#順列型行列全探索" class="tag">順列型行列全探索</a>
@@ -602,7 +607,6 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.5／diff <font color="blue">1925</font>／16問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#良いケースに帰着)）<a href="#良いケースに帰着" class="tag">良いケースに帰着</a>
 1. （★2.5／diff <font color="blue">1927</font>／1問）<a href="#Manacherのアルゴリズム" class="tag">Manacherのアルゴリズム</a>
 1. （★2.5／diff <font color="blue">1927</font>／1問）<a href="#回文数え上げ" class="tag">回文数え上げ</a>
-1. （★2.5／diff <font color="blue">1929</font>／11問）<a href="#next DP" class="tag">next DP</a>
 1. （★2.5／diff <font color="blue">1950</font>／2問）<a href="#蛇行順による行列の構築" class="tag">蛇行順による行列の構築</a>
 1. （★2.5／diff <font color="blue">1956</font>／4問）<a href="#法B係数連立一次方程式の解の数え上げ" class="tag">法B係数連立一次方程式の解の数え上げ</a>
 1. （★2.5／diff <font color="blue">1958</font>／7問）<a href="#01グリッドの構築" class="tag">01グリッドの構築</a>
@@ -626,6 +630,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.5／diff <font color="yellowgreen">2057</font>／1問）<a href="#奇遇転置ソート" class="tag">奇遇転置ソート</a>
 1. （★2.5／diff <font color="yellowgreen">2073</font>／2問）<a href="#互換と置換の交換関係" class="tag">互換と置換の交換関係</a>
 1. （★2.5／diff <font color="yellowgreen">2118</font>／9問）<a href="#最遠点計算" class="tag">最遠点計算</a>
+1. （★2.5／diff <font color="yellowgreen">2121</font>／3問）<a href="#複数価値ナップサック最適化" class="tag">複数価値ナップサック最適化</a>
 1. （★2.5／diff <font color="yellowgreen">2146</font>／2問）<a href="#平均移動速度を用いた移動距離計算" class="tag">平均移動速度を用いた移動距離計算</a>
 1. （★2.5／diff <font color="yellowgreen">2191</font>／4問）<a href="#上限・下限値に言及する質問" class="tag">上限・下限値に言及する質問</a>
 1. （★2.5／diff <font color="yellowgreen">2191</font>／1問）<a href="#反射の倍化実装" class="tag">反射の倍化実装</a>
@@ -652,6 +657,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.5／diffデータなし／1問）<a href="#最大値・最小値の確率・期待値計算をイベントソートで処理" class="tag">最大値・最小値の確率・期待値計算をイベントソートで処理</a>
 1. （★2.5／diffデータなし／1問）<a href="#最短経路との交差判定" class="tag">最短経路との交差判定</a>
 1. （★2.5／diffデータなし／1問）<a href="#選択回数上限付き重複選択可ナップサック最適化" class="tag">選択回数上限付き重複選択可ナップサック最適化</a>
+1. （★2.5／diffデータなし／1問）<a href="#二次無理数の大小比較" class="tag">二次無理数の大小比較</a>
 1. （★2.5／diffデータなし／1問）<a href="#反転の遅延評価" class="tag">反転の遅延評価</a>
 1. （★2.5／diffデータなし／1問）<a href="#木の重心計算" class="tag">木の重心計算</a>
 1. （★2.5／diffデータなし／1問）<a href="#区間一次式加算更新" class="tag">区間一次式加算更新</a>
@@ -665,13 +671,12 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.6／diff <font color="blue">1700</font>／30問）<a href="#約数列挙" class="tag">約数列挙</a>
 1. （★2.6／diff <font color="blue">1722</font>／8問）<a href="#ヘルド・カープ法" class="tag">ヘルド・カープ法</a>／Held-Karp法
 1. （★2.6／diff <font color="blue">1734</font>／10問）<a href="#上限付き演算によるオーバーフロー回避" class="tag">上限付き演算によるオーバーフロー回避</a>
-1. （★2.6／diff <font color="blue">1759</font>／35問）<a href="#桁ごとに計算" class="tag">桁ごとに計算</a>
+1. （★2.6／diff <font color="blue">1759</font>／36問）<a href="#桁ごとに計算" class="tag">桁ごとに計算</a>
 1. （★2.6／diff <font color="blue">1773</font>／26問）<a href="#実験" class="tag">実験</a>
 1. （★2.6／diff <font color="blue">1775</font>／22問）<a href="#01列と部分集合の対応" class="tag">01列と部分集合の対応</a>
 1. （★2.6／diff <font color="blue">1778</font>／4問）<a href="#部分集合対全探索" class="tag">部分集合対全探索</a>
-1. （★2.6／diff <font color="blue">1779</font>／8問）<a href="#冪等重みの最短経路長計算" class="tag">冪等重みの最短経路長計算</a>
 1. （★2.6／diff <font color="blue">1781</font>／8問）<a href="#数列・配列の構築" class="tag">数列・配列の構築</a>
-1. （★2.6／diff <font color="blue">1787</font>／107問）<a href="#二分探索" class="tag">二分探索</a>
+1. （★2.6／diff <font color="blue">1787</font>／109問）<a href="#二分探索" class="tag">二分探索</a>
 1. （★2.6／diff <font color="blue">1791</font>／3問）<a href="#約数計数関数による計算量評価" class="tag">約数計数関数による計算量評価</a>
 1. （★2.6／diff <font color="blue">1793</font>／4問）<a href="#なもり先生グラフを閉路と残りに分割" class="tag">なもり先生グラフを閉路と残りに分割</a>
 1. （★2.6／diff <font color="blue">1798</font>／33問）<a href="#ダイクストラ法" class="tag">ダイクストラ法</a>／Dijkstra法
@@ -690,7 +695,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.6／diff <font color="blue">1857</font>／17問）<a href="#階差数列" class="tag">階差数列</a>
 1. （★2.6／diff <font color="blue">1861</font>／13問）<a href="#スタック" class="tag">スタック</a>／stack
 1. （★2.6／diff <font color="blue">1862</font>／4問）<a href="#補集合管理" class="tag">補集合管理</a>
-1. （★2.6／diff <font color="blue">1869</font>／23問）<a href="#imos法" class="tag">imos法</a>
+1. （★2.6／diff <font color="blue">1869</font>／24問）<a href="#imos法" class="tag">imos法</a>
 1. （★2.6／diff <font color="blue">1869</font>／71問）<a href="#端から確定" class="tag">端から確定</a>
 1. （★2.6／diff <font color="blue">1879</font>／4問）<a href="#三平方の定理" class="tag">三平方の定理</a>
 1. （★2.6／diff <font color="blue">1880</font>／18問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#合成による次元削減)）<a href="#合成による次元削減" class="tag">合成による次元削減</a>
@@ -723,6 +728,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.6／diff <font color="yellowgreen">2282</font>／3問）<a href="#ニム必勝戦略" class="tag">ニム必勝戦略</a>
 1. （★2.6／diff <font color="orange">2434</font>／3問）<a href="#可変コスト上限ナップサック最適化" class="tag">可変コスト上限ナップサック最適化</a>
 1. （★2.6／diff <font color="orange">2441</font>／3問）<a href="#単調増加関数と単調減少関数のmax・minを大小変化点計算に帰着" class="tag">単調増加関数と単調減少関数のmax・minを大小変化点計算に帰着</a>
+1. （★2.6／diff <font color="orange">2632</font>／3問）<a href="#１変数連立一次不等式の充足可能性判定" class="tag">１変数連立一次不等式の充足可能性判定</a>
 1. （★2.7／diff <font color="deepskyblue">1528</font>／2問）<a href="#結果を決め打って操作・選択を全探索" class="tag">結果を決め打って操作・選択を全探索</a>
 1. （★2.7／diff <font color="deepskyblue">1544</font>／2問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#指定序数の値の計算を被覆の先頭項管理で処理)）<a href="#指定序数の値の計算を被覆の先頭項管理で処理" class="tag">指定序数の値の計算を被覆の先頭項管理で処理</a>
 1. （★2.7／diff <font color="deepskyblue">1569</font>／6問）<a href="#部分和の差の最大・最小化" class="tag">部分和の差の最大・最小化</a>
@@ -736,11 +742,12 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.7／diff <font color="blue">1764</font>／2問）<a href="#再帰構築" class="tag">再帰構築</a>
 1. （★2.7／diff <font color="blue">1764</font>／2問）<a href="#一要素重複挿入更新" class="tag">一要素重複挿入更新</a>
 1. （★2.7／diff <font color="blue">1776</font>／4問）<a href="#奇閉路検出" class="tag">奇閉路検出</a>
+1. （★2.7／diff <font color="blue">1779</font>／9問）<a href="#冪等重みの最短経路長計算" class="tag">冪等重みの最短経路長計算</a>
 1. （★2.7／diff <font color="blue">1782</font>／8問）<a href="#グラフの辺の削除更新" class="tag">グラフの辺の削除更新</a>
 1. （★2.7／diff <font color="blue">1797</font>／8問）<a href="#01列とグリッド上の経路の対応" class="tag">01列とグリッド上の経路の対応</a>
 1. （★2.7／diff <font color="blue">1801</font>／2問）<a href="#連続選択回数制限付きナップサック最適化" class="tag">連続選択回数制限付きナップサック最適化</a>
 1. （★2.7／diff <font color="blue">1803</font>／2問）<a href="#ハミルトン路検出" class="tag">ハミルトン路検出</a>
-1. （★2.7／diff <font color="blue">1814</font>／32問）<a href="#データを不変量別に分割" class="tag">データを不変量別に分割</a>
+1. （★2.7／diff <font color="blue">1814</font>／33問）<a href="#データを不変量別に分割" class="tag">データを不変量別に分割</a>
 1. （★2.7／diff <font color="blue">1819</font>／26問）<a href="#優先度付きキュー" class="tag">優先度付きキュー</a>／priority queue
 1. （★2.7／diff <font color="blue">1823</font>／33問）<a href="#最大・最小要素取得" class="tag">最大・最小要素取得</a>
 1. （★2.7／diff <font color="blue">1824</font>／15問）<a href="#グラフの辺の追加更新" class="tag">グラフの辺の追加更新</a>
@@ -752,7 +759,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.7／diff <font color="blue">1866</font>／15問）<a href="#操作逆順" class="tag">操作逆順</a>
 1. （★2.7／diff <font color="blue">1871</font>／2問）<a href="#ゼータ関数による計算量評価" class="tag">ゼータ関数による計算量評価</a>
 1. （★2.7／diff <font color="blue">1874</font>／7問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#距離空間の重み付きグラフ化)）<a href="#距離空間の重み付きグラフ化" class="tag">距離空間の重み付きグラフ化</a>
-1. （★2.7／diff <font color="blue">1883</font>／52問）<a href="#差分計算" class="tag">差分計算</a>
+1. （★2.7／diff <font color="blue">1883</font>／53問）<a href="#差分計算" class="tag">差分計算</a>
 1. （★2.7／diff <font color="blue">1886</font>／4問）<a href="#矩形加算更新" class="tag">矩形加算更新</a>
 1. （★2.7／diff <font color="blue">1886</font>／4問）<a href="#二次元imos法" class="tag">二次元imos法</a>
 1. （★2.7／diff <font color="blue">1898</font>／9問）<a href="#終点からの最短経路長計算" class="tag">終点からの最短経路長計算</a>
@@ -763,8 +770,9 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.7／diff <font color="blue">1916</font>／2問）<a href="#等差数列の累積和との内積計算" class="tag">等差数列の累積和との内積計算</a>
 1. （★2.7／diff <font color="blue">1916</font>／2問）<a href="#区間スケジューリング" class="tag">区間スケジューリング</a>
 1. （★2.7／diff <font color="blue">1917</font>／2問）<a href="#二乗の木DP" class="tag">二乗の木DP</a>
-1. （★2.7／diff <font color="blue">1919</font>／24問）<a href="#イベントソート" class="tag">イベントソート</a>／イベントの集合管理
-1. （★2.7／diff <font color="blue">1936</font>／160問）<a href="#分割統治法（広義：decrease-and-conquer）" class="tag">分割統治法（広義：decrease-and-conquer）</a>／総和（数え上げ）・総乗・最大値・最小値を取る集合を細分してから計算結果を統合
+1. （★2.7／diff <font color="blue">1919</font>／25問）<a href="#イベントソート" class="tag">イベントソート</a>／イベントの集合管理
+1. （★2.7／diff <font color="blue">1929</font>／12問）<a href="#next DP" class="tag">next DP</a>
+1. （★2.7／diff <font color="blue">1936</font>／161問）<a href="#分割統治法（広義：decrease-and-conquer）" class="tag">分割統治法（広義：decrease-and-conquer）</a>／総和（数え上げ）・総乗・最大値・最小値を取る集合を細分してから計算結果を統合
 1. （★2.7／diff <font color="blue">1944</font>／2問）<a href="#オイラーの定理による逆元計算" class="tag">オイラーの定理による逆元計算</a>
 1. （★2.7／diff <font color="blue">1944</font>／15問）<a href="#多種の操作・遷移の纏め上げ" class="tag">多種の操作・遷移の纏め上げ</a>
 1. （★2.7／diff <font color="blue">1956</font>／2問）<a href="#倍数ゼータ変換" class="tag">倍数ゼータ変換</a>
@@ -777,7 +785,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.7／diff <font color="blue">1977</font>／43問、[解説ページ](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#緩和)）<a href="#緩和" class="tag">緩和</a>
 1. （★2.7／diff <font color="blue">1977</font>／5問）<a href="#素数を用いた構築" class="tag">素数を用いた構築</a>
 1. （★2.7／diff <font color="blue">1981</font>／2問）<a href="#部分文字列判定" class="tag">部分文字列判定</a>
-1. （★2.7／diff <font color="blue">1982</font>／205問）<a href="#動的計画法" class="tag">動的計画法</a>／DP
+1. （★2.7／diff <font color="blue">1982</font>／206問）<a href="#動的計画法" class="tag">動的計画法</a>／DP
 1. （★2.7／diff <font color="blue">1984</font>／10問）<a href="#累積積による二項係数計算" class="tag">累積積による二項係数計算</a>
 1. （★2.7／diff <font color="blue">1986</font>／15問）<a href="#中国剰余定理" class="tag">中国剰余定理</a>／CRT
 1. （★2.7／diff <font color="blue">1988</font>／2問）<a href="#端点の重みの和・積で重さが表される辺の次元削減" class="tag">端点の重みの和・積で重さが表される辺の次元削減</a>
@@ -808,7 +816,6 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.7／diff <font color="yellowgreen">2080</font>／16問）<a href="#約数の走査を倍数の走査に帰着" class="tag">約数の走査を倍数の走査に帰着</a>
 1. （★2.7／diff <font color="yellowgreen">2088</font>／15問）<a href="#2項演算の逆演算結果を2引数に分けて管理" class="tag">2項演算の逆演算結果を2引数に分けて管理</a>
 1. （★2.7／diff <font color="yellowgreen">2109</font>／2問）<a href="#倍数走査によるオイラー関数前計算" class="tag">倍数走査によるオイラー関数前計算</a>
-1. （★2.7／diff <font color="yellowgreen">2121</font>／2問）<a href="#複数価値ナップサック最適化" class="tag">複数価値ナップサック最適化</a>
 1. （★2.7／diff <font color="yellowgreen">2159</font>／7問）<a href="#inplace DP" class="tag">inplace DP</a>
 1. （★2.7／diff <font color="yellowgreen">2171</font>／2問）<a href="#最大全域木計算" class="tag">最大全域木計算</a>
 1. （★2.7／diff <font color="yellowgreen">2252</font>／2問）<a href="#グラフの端点の削除更新" class="tag">グラフの端点の削除更新</a>
@@ -819,7 +826,6 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.7／diff <font color="orange">2465</font>／2問）<a href="#ファンデルモンドの畳み込み" class="tag">ファンデルモンドの畳み込み</a>／ヴァンデルモンドの畳み込み
 1. （★2.7／diff <font color="orange">2491</font>／2問）<a href="#繰り返しB乗法" class="tag">繰り返しB乗法</a>
 1. （★2.7／diff <font color="orange">2599</font>／2問）<a href="#線分の交差判定" class="tag">線分の交差判定</a>
-1. （★2.7／diff <font color="orange">2632</font>／2問）<a href="#１変数連立一次不等式の充足可能性判定" class="tag">１変数連立一次不等式の充足可能性判定</a>
 1. （★2.7／diff <font color="red">2833</font>／2問）<a href="#推移律に注目" class="tag">推移律に注目</a>
 1. （★2.8／diff <font color="deepskyblue">1505</font>／3問）<a href="#データ構造内部で二分探索" class="tag">データ構造内部で二分探索</a>
 1. （★2.8／diff <font color="blue">1602</font>／5問）<a href="#区間和の指定された区間数え上げ" class="tag">区間和の指定された区間数え上げ</a>
@@ -830,12 +836,12 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.8／diff <font color="blue">1828</font>／3問）<a href="#動的なグラフの連結成分の頂点数取得" class="tag">動的なグラフの連結成分の頂点数取得</a>
 1. （★2.8／diff <font color="blue">1837</font>／4問）<a href="#選択組み合わせ報酬・罰則付きナップサック最適化" class="tag">選択組み合わせ報酬・罰則付きナップサック最適化</a>
 1. （★2.8／diff <font color="blue">1841</font>／3問）<a href="#上界制約を無視した数え上げを桁ごとに前計算" class="tag">上界制約を無視した数え上げを桁ごとに前計算</a>
-1. （★2.8／diff <font color="blue">1847</font>／22問）<a href="#集合の変化イベント走査による差分計算" class="tag">集合の変化イベント走査による差分計算</a>
+1. （★2.8／diff <font color="blue">1847</font>／23問）<a href="#集合の変化イベント走査による差分計算" class="tag">集合の変化イベント走査による差分計算</a>
 1. （★2.8／diff <font color="blue">1849</font>／23問）<a href="#クエリ先読み" class="tag">クエリ先読み</a>
 1. （★2.8／diff <font color="blue">1863</font>／3問）<a href="#連結リスト" class="tag">連結リスト</a>
 1. （★2.8／diff <font color="blue">1864</font>／10問）<a href="#指定序数の値の計算を指定始切片数え上げに帰着" class="tag">指定序数の値の計算を指定始切片数え上げに帰着</a>
 1. （★2.8／diff <font color="blue">1896</font>／58問）<a href="#区間和取得" class="tag">区間和取得</a>
-1. （★2.8／diff <font color="blue">1910</font>／13問）<a href="#超頂点追加" class="tag">超頂点追加</a>
+1. （★2.8／diff <font color="blue">1910</font>／14問）<a href="#超頂点追加" class="tag">超頂点追加</a>
 1. （★2.8／diff <font color="blue">1917</font>／11問）<a href="#kth取得" class="tag">kth取得</a>
 1. （★2.8／diff <font color="blue">1944</font>／12問）<a href="#素因数分解による付値計算" class="tag">素因数分解による付値計算</a>
 1. （★2.8／diff <font color="blue">1950</font>／41問）<a href="#数え上げを総和計算に帰着" class="tag">数え上げを総和計算に帰着</a>
@@ -848,7 +854,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.8／diff <font color="yellowgreen">2001</font>／3問）<a href="#矩形和取得" class="tag">矩形和取得</a>
 1. （★2.8／diff <font color="yellowgreen">2001</font>／22問）<a href="#区間要素数取得" class="tag">区間要素数取得</a>
 1. （★2.8／diff <font color="yellowgreen">2004</font>／3問）<a href="#剰余の被除数を止める総和計算" class="tag">剰余の被除数を止める総和計算</a>
-1. （★2.8／diff <font color="yellowgreen">2006</font>／25問）<a href="#区間加算更新" class="tag">区間加算更新</a>
+1. （★2.8／diff <font color="yellowgreen">2006</font>／26問）<a href="#区間加算更新" class="tag">区間加算更新</a>
 1. （★2.8／diff <font color="yellowgreen">2011</font>／3問）<a href="#事象の確率・期待値を保つ全射" class="tag">事象の確率・期待値を保つ全射</a>
 1. （★2.8／diff <font color="yellowgreen">2018</font>／5問）<a href="#非単射関数の像の濃度による計算量評価" class="tag">非単射関数の像の濃度による計算量評価</a>
 1. （★2.8／diff <font color="yellowgreen">2019</font>／5問）<a href="#ポラードの$\rho$" class="tag">ポラードの$\rho$</a>
@@ -895,6 +901,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.8／diff <font color="orange">2440</font>／4問）<a href="#一次元データ構造の並列による二次元クエリ処理" class="tag">一次元データ構造の並列による二次元クエリ処理</a>
 1. （★2.8／diff <font color="orange">2450</font>／7問）<a href="#木の頂点の重さ計算" class="tag">木の頂点の重さ計算</a>
 1. （★2.8／diff <font color="orange">2478</font>／3問）<a href="#SIMD高速化" class="tag">SIMD高速化</a>
+1. （★2.8／diff <font color="orange">2632</font>／4問）<a href="#連立一次不等式の充足可能性判定" class="tag">連立一次不等式の充足可能性判定</a>
 1. （★2.9／diff <font color="blue">1845</font>／7問）<a href="#トポロジカルソート" class="tag">トポロジカルソート</a>
 1. （★2.9／diff <font color="blue">1968</font>／13問）<a href="#指定始切片数え上げ・総和計算を桁ごとの計算に帰着" class="tag">指定始切片数え上げ・総和計算を桁ごとの計算に帰着</a>
 1. （★2.9／diff <font color="blue">1969</font>／15問）<a href="#包除原理" class="tag">包除原理</a>
@@ -906,7 +913,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★2.9／diff <font color="yellowgreen">2028</font>／40問）<a href="#フェニック木" class="tag">フェニック木</a>／BIT
 1. （★2.9／diff <font color="yellowgreen">2034</font>／28問）<a href="#モノイド演算に関する区間取得" class="tag">モノイド演算に関する区間取得</a>
 1. （★2.9／diff <font color="yellowgreen">2041</font>／5問）<a href="#配列の変化イベント走査による差分計算" class="tag">配列の変化イベント走査による差分計算</a>
-1. （★2.9／diff <font color="yellowgreen">2050</font>／19問）<a href="#平面走査" class="tag">平面走査</a>
+1. （★2.9／diff <font color="yellowgreen">2050</font>／20問）<a href="#平面走査" class="tag">平面走査</a>
 1. （★2.9／diff <font color="yellowgreen">2062</font>／22問）<a href="#調和数列による計算量評価" class="tag">調和数列による計算量評価</a>
 1. （★2.9／diff <font color="yellowgreen">2078</font>／11問）<a href="#任意・存在を冪等演算による総乗に翻訳" class="tag">任意・存在を冪等演算による総乗に翻訳</a>
 1. （★2.9／diff <font color="yellowgreen">2092</font>／8問）<a href="#ダブリング" class="tag">ダブリング</a>
@@ -1129,7 +1136,6 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★3／diff <font color="orange">2604</font>／1問）<a href="#二乗の期待値計算" class="tag">二乗の期待値計算</a>
 1. （★3／diff <font color="orange">2604</font>／1問）<a href="#分散計算" class="tag">分散計算</a>
 1. （★3／diff <font color="orange">2628</font>／3問）<a href="#ワイルドカードの値を変数化" class="tag">ワイルドカードの値を変数化</a>
-1. （★3／diff <font color="orange">2632</font>／3問）<a href="#連立一次不等式の充足可能性判定" class="tag">連立一次不等式の充足可能性判定</a>
 1. （★3／diff <font color="orange">2635</font>／1問）<a href="#ケチ表現" class="tag">ケチ表現</a>
 1. （★3／diff <font color="orange">2635</font>／1問）<a href="#位取り記法計算" class="tag">位取り記法計算</a>
 1. （★3／diff <font color="orange">2635</font>／1問）<a href="#選択ごとの最短経路長並列計算" class="tag">選択ごとの最短経路長並列計算</a>
@@ -1214,7 +1220,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★3.2／diff <font color="yellowgreen">2358</font>／2問）<a href="#ラグランジュの定理" class="tag">ラグランジュの定理</a>
 1. （★3.2／diff <font color="yellowgreen">2362</font>／8問）<a href="#ゼータ変換" class="tag">ゼータ変換</a>
 1. （★3.2／diff <font color="yellowgreen">2363</font>／2問）<a href="#２配列の積・比の比較を対角成分の比・積のソートに帰着" class="tag">２配列の積・比の比較を対角成分の比・積のソートに帰着</a>
-1. （★3.2／diff <font color="yellowgreen">2373</font>／15問）<a href="#桁DP" class="tag">桁DP</a>
+1. （★3.2／diff <font color="yellowgreen">2373</font>／16問）<a href="#桁DP" class="tag">桁DP</a>
 1. （★3.2／diff <font color="yellowgreen">2377</font>／15問）<a href="#相加相乗平均による計算量評価" class="tag">相加相乗平均による計算量評価</a>
 1. （★3.2／diff <font color="yellowgreen">2380</font>／17問）<a href="#平方分割" class="tag">平方分割</a>
 1. （★3.2／diff <font color="yellowgreen">2384</font>／12問）<a href="#区間を中間で分割してマージ" class="tag">区間を中間で分割してマージ</a>
@@ -1394,6 +1400,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★4／diffデータなし／1問）<a href="#区間文字反転更新" class="tag">区間文字反転更新</a>
 1. （★4／diffデータなし／1問）<a href="#動的遅延セグメント木" class="tag">動的遅延セグメント木</a>
 1. （★4.2／diff <font color="red">2887</font>／7問）<a href="#演算の反復の分割統治" class="tag">演算の反復の分割統治</a>
+1. （★4.2／diff <font color="darkgoldenrod ">3382</font>／2問）<a href="#連立一次方程式の解の数え上げに関する桁DP" class="tag">連立一次方程式の解の数え上げに関する桁DP</a>
 1. （★4.3／diff <font color="red">2863</font>／3問）<a href="#Bostan-Mori法" class="tag">Bostan-Mori法</a>
 1. （★4.3／diff <font color="darkgoldenrod ">3349</font>／3問）<a href="#重軽分解" class="tag">重軽分解</a>／Heavy Light Decomposition／HL分解／HLD
 1. （★4.5／diff <font color="red">2957</font>／2問）<a href="#巡回畳み込み" class="tag">巡回畳み込み</a>
@@ -1438,7 +1445,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 1. （★5.5／diff <font color="darkgoldenrod ">3577</font>／1問）<a href="#P-再帰" class="tag">P-再帰</a>／P-recursive
 1. （★5.5／diff <font color="darkgoldenrod ">3577</font>／1問）<a href="#評価点シフト" class="tag">評価点シフト</a>
 
-登録問題数1421、登録解法数1213、１問あたりの平均登録解法数6.9、１解法あたりの平均登録問題数8.1です。
+登録問題数1430、登録解法数1220、１問あたりの平均登録解法数6.9、１解法あたりの平均登録問題数8.1です。
 
 　
 <h2 id="★1の高校以上の数学知識要求">1. ★1の高校以上の数学知識要求</h2>
@@ -1504,7 +1511,28 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2850">No.2850 Make Slimes</a> (yukicoder contest 442 (2024-08-25) - A問題、diff <font color="brown">624</font>)
 
 　
-<h2 id="★1の実行時間100ms超の想定解">4. ★1の実行時間100ms超の想定解</h2>
+<h2 id="★1.5以下のユークリッドの互除法要求">4. ★1.5以下のユークリッドの互除法要求</h2>
+
+### 難易度統計
+
+「★1.5以下のユークリッドの互除法要求」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★1／diff <font color="brown">687</font>
+- 2026年: ★1／diff <font color="brown">687</font>
+- 2025年: ★データなし／diffデータなし
+- 2024年: ★データなし／diffデータなし
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「★1.5以下のユークリッドの互除法要求」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★
+
+- <a href="https://yukicoder.me/problems/no/3689">No.3689 LCM Sum (Easy Version)</a> (μ関数入門コース (2026-09-06) - A問題、diff <font color="brown">687</font>)
+
+　
+<h2 id="★1の実行時間100ms超の想定解">5. ★1の実行時間100ms超の想定解</h2>
 
 ### 難易度統計
 
@@ -1525,7 +1553,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3455">No.3455 N-beatsu</a> (MMA Contest 021 (2026-02-28) - C問題、diff <font color="brown">700</font>)
 
 　
-<h2 id="★1の64bit整数要求">5. ★1の64bit整数要求</h2>
+<h2 id="★1の64bit整数要求">6. ★1の64bit整数要求</h2>
 
 ### 難易度統計
 
@@ -1552,7 +1580,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2937">No.2937 Sigma Plus Problem</a> (yukicoder contest 450 (2024-10-18) - A問題、diff <font color="green">978</font>)
 
 　
-<h2 id="四捨五入計算">6. 四捨五入計算</h2>
+<h2 id="四捨五入計算">7. 四捨五入計算</h2>
 
 ### 難易度統計
 
@@ -1573,7 +1601,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2647">No.2647 [Cherry 6th Tune A] Wind</a> (yukicoder contest 418 (Re: start!) (2024-02-23) - A問題、diff <font color="brown">783</font>)
 
 　
-<h2 id="試し割りによる冪乗数判定">7. 試し割りによる冪乗数判定</h2>
+<h2 id="試し割りによる冪乗数判定">8. 試し割りによる冪乗数判定</h2>
 
 ### 難易度統計
 
@@ -1594,7 +1622,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3821">No.3821 Powers of 17</a> (TSG LIVE! 17 プログラミングコンテスト (2026-11-22) - A問題、diff <font color="brown">793</font>)
 
 　
-<h2 id="冪乗数判定">8. 冪乗数判定</h2>
+<h2 id="冪乗数判定">9. 冪乗数判定</h2>
 
 ### 難易度統計
 
@@ -1615,7 +1643,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3821">No.3821 Powers of 17</a> (TSG LIVE! 17 プログラミングコンテスト (2026-11-22) - A問題、diff <font color="brown">793</font>)
 
 　
-<h2 id="2項演算の構築">9. 2項演算の構築</h2>
+<h2 id="2項演算の構築">10. 2項演算の構築</h2>
 
 ### 難易度統計
 
@@ -1636,7 +1664,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3191">No.3191 Operation Puzzle</a> (yukicoder contest 472 (2025-06-27) - A問題、diff <font color="green">812</font>)
 
 　
-<h2 id="シミュレーション実装">10. シミュレーション実装</h2>
+<h2 id="シミュレーション実装">11. シミュレーション実装</h2>
 
 ### 難易度統計
 
@@ -1657,7 +1685,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2960">No.2960 Judgement</a> (yukicoder contest 453 (2024-11-16) - A問題、diff <font color="green">812</font>)
 
 　
-<h2 id="実装特殊な入出力">11. 実装特殊な入出力</h2>
+<h2 id="実装特殊な入出力">12. 実装特殊な入出力</h2>
 
 ### 難易度統計
 
@@ -1678,7 +1706,28 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2098">No.2098 [Cherry Alpha *] Introduction</a> (yukicoder contest 364 (Do you know Cherry Contest?) (2022-10-14) - B問題、diff <font color="green">862</font>)
 
 　
-<h2 id="ゼロ除算回避">12. ゼロ除算回避</h2>
+<h2 id="★1の非自明な考察問題">13. ★1の非自明な考察問題</h2>
+
+### 難易度統計
+
+「★1の非自明な考察問題」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★1／diff <font color="green">968</font>
+- 2026年: ★データなし／diffデータなし
+- 2025年: ★1／diff <font color="green">968</font>
+- 2024年: ★データなし／diffデータなし
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「★1の非自明な考察問題」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★
+
+- <a href="https://yukicoder.me/problems/no/3252">No.3252 Constrained Moving</a> (yukicoder contest  481（菁々祭プログラミングコンテスト2025） (2025-09-05) - A問題、diff <font color="green">968</font>)
+
+　
+<h2 id="ゼロ除算回避">14. ゼロ除算回避</h2>
 
 ### 難易度統計
 
@@ -1699,7 +1748,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2088">No.2088 数当てゲーム</a> (yukicoder contest 362 (2022-09-30) - C問題、diff <font color="green">987</font>)
 
 　
-<h2 id="カレンダー計算実装">13. カレンダー計算実装</h2>
+<h2 id="カレンダー計算実装">15. カレンダー計算実装</h2>
 
 ### 難易度統計
 
@@ -1724,7 +1773,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3406">No.3406 Joya no Kane</a> (Advent Calendar Contest 2025 (2025-12-01) - M問題、diff <font color="yellowgreen">2245</font>)
 
 　
-<h2 id="グリッドの経路を対角線で反転">14. グリッドの経路を対角線で反転</h2>
+<h2 id="グリッドの経路を対角線で反転">16. グリッドの経路を対角線で反転</h2>
 
 ### 難易度統計
 
@@ -1745,7 +1794,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3533">No.3533 Difficult Counting Problem?</a> (yukicoder 499 contest (2026-05-08) - A問題、diff <font color="deepskyblue">1252</font>)
 
 　
-<h2 id="部分点による考察">15. 部分点による考察</h2>
+<h2 id="部分点による考察">17. 部分点による考察</h2>
 
 ### 難易度統計
 
@@ -1766,7 +1815,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3644">No.3644 Division by Shitoshitoto Sequence</a> (Paken新入生コンday2 (2026-08-25) - H問題、diff <font color="deepskyblue">1299</font>)
 
 　
-<h2 id="切り上げ計算">16. 切り上げ計算</h2>
+<h2 id="切り上げ計算">18. 切り上げ計算</h2>
 
 ### 難易度統計
 
@@ -1793,7 +1842,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2681">No.2681 ゲームセンターの両替</a> (yukicoder contest 422 (第１回 競技プログラミング講習会作問企画コンテスト) (2024-03-20) - C問題、diff <font color="green">1133</font>)
 
 　
-<h2 id="時間比較を基準時間からの経過時間の差に帰着">17. 時間比較を基準時間からの経過時間の差に帰着</h2>
+<h2 id="時間比較を基準時間からの経過時間の差に帰着">19. 時間比較を基準時間からの経過時間の差に帰着</h2>
 
 ### 難易度統計
 
@@ -1821,7 +1870,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3389">No.3389 k-Days Later</a> (yukicoder contest 490 (2025-11-28) - C問題、diff <font color="deepskyblue">1333</font>)
 
 　
-<h2 id="作問用チェックリスト非準拠問題">18. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#作問用チェックリスト非準拠問題">作問用チェックリスト非準拠問題</a></h2>
+<h2 id="作問用チェックリスト非準拠問題">20. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#作問用チェックリスト非準拠問題">作問用チェックリスト非準拠問題</a></h2>
 
 ### 難易度統計
 
@@ -1846,7 +1895,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3778">No.3778 pow2!!pow2!!pow2!!</a> (単体公開 (2026-10-24) - A問題、diff <font color="green">803</font>)
 
 　
-<h2 id="自明な全探索">19. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#自明な全探索">自明な全探索</a></h2>
+<h2 id="自明な全探索">21. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#自明な全探索">自明な全探索</a></h2>
 
 ### 難易度統計
 
@@ -1908,7 +1957,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3804">No.3804 Crossword Key Filler</a> (yukicoder contest 522 Crossword Contest (2026-11-14) - C問題、diff <font color="green">1188</font>)
 
 　
-<h2 id="貨幣計算">20. 貨幣計算</h2>
+<h2 id="貨幣計算">22. 貨幣計算</h2>
 
 ### 難易度統計
 
@@ -1933,7 +1982,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2681">No.2681 ゲームセンターの両替</a> (yukicoder contest 422 (第１回 競技プログラミング講習会作問企画コンテスト) (2024-03-20) - C問題、diff <font color="green">1133</font>)
 
 　
-<h2 id="getline">21. getline</h2>
+<h2 id="getline">23. getline</h2>
 
 ### 難易度統計
 
@@ -1958,7 +2007,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2590">No.2590 100000 Days of Christmas</a> (Advent Calendar Contest 2023 (2023-12-01) - R問題、diff <font color="yellowgreen">2185</font>)
 
 　
-<h2 id="whileループ">22. whileループ</h2>
+<h2 id="whileループ">24. whileループ</h2>
 
 ### 難易度統計
 
@@ -1985,7 +2034,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3156">No.3156 Count That Day's N</a> (KCPC新歓杯 -Happy Birthday physics0523- (2025-05-23) - B問題、diff <font color="green">886</font>)
 
 　
-<h2 id="★1.5以下の高校２年生以上の数学知識要求">23. ★1.5以下の高校２年生以上の数学知識要求</h2>
+<h2 id="★1.5以下の高校２年生以上の数学知識要求">25. ★1.5以下の高校２年生以上の数学知識要求</h2>
 
 ### 難易度統計
 
@@ -2011,7 +2060,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3631">No.3631 Collatz conjecture</a> (yukicoder contest 510 数学まみれコンテスト (2026-08-21) - B問題、diff <font color="green">969</font>)
 
 　
-<h2 id="法で打ち切るforループ">24. 法で打ち切るforループ</h2>
+<h2 id="法で打ち切るforループ">26. 法で打ち切るforループ</h2>
 
 ### 難易度統計
 
@@ -2038,7 +2087,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3133">No.3133 法B逆元</a> (yukicoder contest 466 オムニバスコンテスト (2025-05-02) - B問題、diff <font color="deepskyblue">1464</font>)
 
 　
-<h2 id="実装">25. 実装</h2>
+<h2 id="実装">27. 実装</h2>
 
 ### 難易度統計
 
@@ -2155,6 +2204,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3821">No.3821 Powers of 17</a> (TSG LIVE! 17 プログラミングコンテスト (2026-11-22) - A問題、diff <font color="brown">793</font>)
 - <a href="https://yukicoder.me/problems/no/3841">No.3841 8月の時空を歪める</a> (Mini^2 Contest (2026-11-30) - A問題、diffデータなし)
 - <a href="https://yukicoder.me/problems/no/3871">No.3871 Antonyms</a> (yukicoder contest 527 (2026-12-11) - A問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3888">No.3888 Watch SASUKE!</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - A問題、diffデータなし)
 
 ##### ★☆
 
@@ -2268,7 +2318,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3346">No.3346 Tree to DAG</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - G問題、diff <font color="red">2867</font>)
 
 　
-<h2 id="符号なし64bit整数">26. 符号なし64bit整数</h2>
+<h2 id="符号なし64bit整数">28. 符号なし64bit整数</h2>
 
 ### 難易度統計
 
@@ -2298,7 +2348,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2420">No.2420 Simple Problem</a> (MMA Contest 016 (2023-08-12) - G問題、diff <font color="deepskyblue">1228</font>)
 
 　
-<h2 id="64bit整数">27. 64bit整数</h2>
+<h2 id="64bit整数">29. 64bit整数</h2>
 
 ### 難易度統計
 
@@ -2370,14 +2420,14 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2699">No.2699 Simple Math (Returned)</a> (yukicoder contest 424 (2024-03-29) - A問題、diff <font color="deepskyblue">1276</font>)
 
 　
-<h2 id="★1.5以下のアルゴリズム要求">28. ★1.5以下のアルゴリズム要求</h2>
+<h2 id="★1.5以下のアルゴリズム要求">30. ★1.5以下のアルゴリズム要求</h2>
 
 ### 難易度統計
 
 「★1.5以下のアルゴリズム要求」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★1.4／diff <font color="green">1005</font>
-- 2026年: ★1.4／diff <font color="green">986</font>
-- 2025年: ★1.4／diff <font color="green">1070</font>
+- 全体: ★1.4／diff <font color="green">1003</font>
+- 2026年: ★1.4／diff <font color="green">976</font>
+- 2025年: ★1.4／diff <font color="green">1079</font>
 - 2024年: ★1.4／diff <font color="green">994</font>
 - 2023年: ★1.5／diff <font color="green">1020</font>
 - 2022年: ★1.5／diff <font color="brown">406</font>
@@ -2391,7 +2441,6 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2707">No.2707 Bag of Words Encryption</a> (yukicoder contest 425 (MMA Contest 018) (2024-03-31) - B問題、diff <font color="gray">217</font>)
 - <a href="https://yukicoder.me/problems/no/2851">No.2851 Make Pairs</a> (yukicoder contest 442 (2024-08-25) - B問題、diff <font color="brown">774</font>)
 - <a href="https://yukicoder.me/problems/no/3155">No.3155 Same Birthday</a> (KCPC新歓杯 -Happy Birthday physics0523- (2025-05-23) - A問題、diff <font color="brown">571</font>)
-- <a href="https://yukicoder.me/problems/no/3252">No.3252 Constrained Moving</a> (yukicoder contest  481（菁々祭プログラミングコンテスト2025） (2025-09-05) - A問題、diff <font color="green">968</font>)
 - <a href="https://yukicoder.me/problems/no/3689">No.3689 LCM Sum (Easy Version)</a> (μ関数入門コース (2026-09-06) - A問題、diff <font color="brown">687</font>)
 
 ##### ★☆
@@ -2420,12 +2469,46 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3456">No.3456 Common Difference is D</a> (MMA Contest 021 (2026-02-28) - D問題、diff <font color="brown">700</font>)
 - <a href="https://yukicoder.me/problems/no/3457">No.3457 Fibo-shrink</a> (MMA Contest 021 (2026-02-28) - E問題、diff <font color="green">980</font>)
 - <a href="https://yukicoder.me/problems/no/3584">No.3584 Camouflage Mole</a> (yukicoder contest 504 (2026-07-10) - A問題、diff <font color="green">831</font>)
+- <a href="https://yukicoder.me/problems/no/3612">No.3612 Breaking door keys（ALL BREAK ver.）</a> (Paken新入生コンday1 (2026-08-06) - D問題、diff <font color="green">914</font>)
 - <a href="https://yukicoder.me/problems/no/3677">No.3677 Global Checksum</a> (yukicoder contest 512 BONSAI (2026-09-04) - A問題、diff <font color="yellowgreen">2042</font>)
 - <a href="https://yukicoder.me/problems/no/3694">No.3694 犬猿の仲</a> (チーム機能テストコンテスト (2026-09-09) - B問題、diff <font color="brown">678</font>)
 - <a href="https://yukicoder.me/problems/no/3829">No.3829 今日は何人に会えるかな？</a> (yukicoder contest 525 作問ハッカソンコンテスト 004 Day1 (2026-11-27) - A問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3889">No.3889 Mr. Bible (Easy Version)</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - B問題、diffデータなし)
 
 　
-<h2 id="実装木の最短経路長計算">29. 実装木の最短経路長計算</h2>
+<h2 id="カレンダー計算">31. カレンダー計算</h2>
+
+### 難易度統計
+
+「カレンダー計算」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★1.4／diff <font color="deepskyblue">1507</font>
+- 2026年: ★1.3／diff <font color="deepskyblue">1389</font>
+- 2025年: ★1.5／diff <font color="blue">1831</font>
+- 2024年: ★データなし／diffデータなし
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★1.5／diff <font color="green">1095</font>
+
+### レベル別問題一覧
+
+「カレンダー計算」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★
+
+- <a href="https://yukicoder.me/problems/no/3454">No.3454 Zodiac</a> (MMA Contest 021 (2026-02-28) - B問題、diff <font color="green">856</font>)
+- <a href="https://yukicoder.me/problems/no/3888">No.3888 Watch SASUKE!</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - A問題、diffデータなし)
+
+##### ★☆
+
+- <a href="https://yukicoder.me/problems/no/2109">No.2109 Special Week</a> (yukicoder contest 366 (2022-10-28) - A問題、diff <font color="green">1095</font>)
+- <a href="https://yukicoder.me/problems/no/3389">No.3389 k-Days Later</a> (yukicoder contest 490 (2025-11-28) - C問題、diff <font color="deepskyblue">1333</font>)
+- <a href="https://yukicoder.me/problems/no/3402">No.3402 [Cherry Anniversary 5] Beyond Zelkova, the 5th year vista seen through the bloom of a cherry bloosom</a> (Advent Calendar Contest 2025 (2025-12-01) - I問題、diff <font color="yellowgreen">2329</font>)
+
+##### ★★
+
+- <a href="https://yukicoder.me/problems/no/3715">No.3715 Tomorrow is MONDAY!!!!!!</a> (yukicoder contest 514 (2026-09-18) - B問題、diff <font color="blue">1923</font>)
+
+　
+<h2 id="実装木の最短経路長計算">32. 実装木の最短経路長計算</h2>
 
 ### 難易度統計
 
@@ -2446,7 +2529,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3260">No.3260 岩井スターグラフ</a> (第2回 岩井星人アンソロジープログラミングコンテスト Div.2 (2025-09-06) - B問題、diff <font color="gray">205</font>)
 
 　
-<h2 id="約数の個数の偶奇による平方数判定">30. 約数の個数の偶奇による平方数判定</h2>
+<h2 id="約数の個数の偶奇による平方数判定">33. 約数の個数の偶奇による平方数判定</h2>
 
 ### 難易度統計
 
@@ -2468,7 +2551,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3037">No.3037 トグルトグルトグル！</a> (yukicoder contest 458 (2025-02-28) - C問題、diff <font color="green">845</font>)
 
 　
-<h2 id="DAGの構築">31. DAGの構築</h2>
+<h2 id="DAGの構築">34. DAGの構築</h2>
 
 ### 難易度統計
 
@@ -2489,7 +2572,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3499">No.3499 I Love DAG</a> (CPCTF 2026: PPC (2026-04-17) - C問題、diff <font color="brown">651</font>)
 
 　
-<h2 id="平方根のfloor計算による平方数判定">32. 平方根のfloor計算による平方数判定</h2>
+<h2 id="平方根のfloor計算による平方数判定">35. 平方根のfloor計算による平方数判定</h2>
 
 ### 難易度統計
 
@@ -2511,7 +2594,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3156">No.3156 Count That Day's N</a> (KCPC新歓杯 -Happy Birthday physics0523- (2025-05-23) - B問題、diff <font color="green">886</font>)
 
 　
-<h2 id="微分計算実装">33. 微分計算実装</h2>
+<h2 id="微分計算実装">36. 微分計算実装</h2>
 
 ### 難易度統計
 
@@ -2532,28 +2615,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2969">No.2969 ローラン単項式の微分</a> (yukicoder contest 454 (2024-11-29) - A問題、diff <font color="brown">671</font>)
 
 　
-<h2 id="★1.5以下の素数を法とする逆元計算">34. ★1.5以下の素数を法とする逆元計算</h2>
-
-### 難易度統計
-
-「★1.5以下の素数を法とする逆元計算」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★1.5／diff <font color="brown">721</font>
-- 2026年: ★データなし／diffデータなし
-- 2025年: ★データなし／diffデータなし
-- 2024年: ★1.5／diff <font color="brown">721</font>
-- 2023年: ★データなし／diffデータなし
-- 2022年: ★データなし／diffデータなし
-
-### レベル別問題一覧
-
-「★1.5以下の素数を法とする逆元計算」を主たる解法に含む問題のレベルごとの一覧です。
-
-##### ★☆
-
-- <a href="https://yukicoder.me/problems/no/2679">No.2679 MODice</a> (yukicoder contest 422 (第１回 競技プログラミング講習会作問企画コンテスト) (2024-03-20) - A問題、diff <font color="brown">721</font>)
-
-　
-<h2 id="最大ケースが登録されていない問題">35. 最大ケースが登録されていない問題</h2>
+<h2 id="最大ケースが登録されていない問題">37. 最大ケースが登録されていない問題</h2>
 
 ### 難易度統計
 
@@ -2574,7 +2636,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3778">No.3778 pow2!!pow2!!pow2!!</a> (単体公開 (2026-10-24) - A問題、diff <font color="green">803</font>)
 
 　
-<h2 id="実行時間制限6[s]以下でテストケース20個未満の問題">36. 実行時間制限6[s]以下でテストケース20個未満の問題</h2>
+<h2 id="実行時間制限6[s]以下でテストケース20個未満の問題">38. 実行時間制限6[s]以下でテストケース20個未満の問題</h2>
 
 ### 難易度統計
 
@@ -2595,7 +2657,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3778">No.3778 pow2!!pow2!!pow2!!</a> (単体公開 (2026-10-24) - A問題、diff <font color="green">803</font>)
 
 　
-<h2 id="全事象探索による確率・期待値計算">37. 全事象探索による確率・期待値計算</h2>
+<h2 id="全事象探索による確率・期待値計算">39. 全事象探索による確率・期待値計算</h2>
 
 ### 難易度統計
 
@@ -2620,7 +2682,73 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2872">No.2872 Depth of the Parentheses</a> (yukicoder contest 444 (2024-09-06) - C問題、diff <font color="deepskyblue">1330</font>)
 
 　
-<h2 id="連想配列実装">38. 連想配列実装</h2>
+<h2 id="★1.5以下の幅優先探索要求">40. ★1.5以下の幅優先探索要求</h2>
+
+### 難易度統計
+
+「★1.5以下の幅優先探索要求」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★1.5／diff <font color="green">825</font>
+- 2026年: ★1.5／diff <font color="brown">678</font>
+- 2025年: ★データなし／diffデータなし
+- 2024年: ★データなし／diffデータなし
+- 2023年: ★1.5／diff <font color="green">972</font>
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「★1.5以下の幅優先探索要求」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★☆
+
+- <a href="https://yukicoder.me/problems/no/2565">No.2565 はじめてのおつかい</a> (第2回緑以下コンテスト (2023-12-02) - I問題、diff <font color="green">972</font>)
+- <a href="https://yukicoder.me/problems/no/3694">No.3694 犬猿の仲</a> (チーム機能テストコンテスト (2026-09-09) - B問題、diff <font color="brown">678</font>)
+
+　
+<h2 id="★1.5以下の素数を法とする逆元計算要求">41. ★1.5以下の素数を法とする逆元計算要求</h2>
+
+### 難易度統計
+
+「★1.5以下の素数を法とする逆元計算要求」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★1.5／diff <font color="green">844</font>
+- 2026年: ★1.5／diff <font color="green">905</font>
+- 2025年: ★データなし／diffデータなし
+- 2024年: ★1.5／diff <font color="brown">721</font>
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「★1.5以下の素数を法とする逆元計算要求」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★☆
+
+- <a href="https://yukicoder.me/problems/no/2679">No.2679 MODice</a> (yukicoder contest 422 (第１回 競技プログラミング講習会作問企画コンテスト) (2024-03-20) - A問題、diff <font color="brown">721</font>)
+- <a href="https://yukicoder.me/problems/no/3457">No.3457 Fibo-shrink</a> (MMA Contest 021 (2026-02-28) - E問題、diff <font color="green">980</font>)
+- <a href="https://yukicoder.me/problems/no/3584">No.3584 Camouflage Mole</a> (yukicoder contest 504 (2026-07-10) - A問題、diff <font color="green">831</font>)
+
+　
+<h2 id="★1.5以下のエラトステネスの篩要求">42. ★1.5以下のエラトステネスの篩要求</h2>
+
+### 難易度統計
+
+「★1.5以下のエラトステネスの篩要求」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★1.5／diff <font color="green">856</font>
+- 2026年: ★データなし／diffデータなし
+- 2025年: ★1.5／diff <font color="green">856</font>
+- 2024年: ★データなし／diffデータなし
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「★1.5以下のエラトステネスの篩要求」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★☆
+
+- <a href="https://yukicoder.me/problems/no/3296">No.3296 81-like number</a> (yukicoder contest MMA Contest 020 (2025-10-05) - C問題、diff <font color="green">856</font>)
+
+　
+<h2 id="連想配列実装">43. 連想配列実装</h2>
 
 ### 難易度統計
 
@@ -2641,7 +2769,34 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3280">No.3280 Black-Tailed Gull vs Monster</a> (yukicoder contest 484 (2025-09-26) - B問題、diff <font color="green">881</font>)
 
 　
-<h2 id="★2以下の素数を法とする二項係数計算要求">39. ★2以下の素数を法とする二項係数計算要求</h2>
+<h2 id="★1.5以下の動的計画法要求">44. ★1.5以下の動的計画法要求</h2>
+
+### 難易度統計
+
+「★1.5以下の動的計画法要求」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★1.5／diff <font color="green">898</font>
+- 2026年: ★1.5／diff <font color="brown">765</font>
+- 2025年: ★1.5／diff <font color="green">830</font>
+- 2024年: ★1.5／diff <font color="green">1009</font>
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「★1.5以下の動的計画法要求」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★☆
+
+- <a href="https://yukicoder.me/problems/no/2693">No.2693 Sword</a> (yukicoder contest 423 (Asakatsu Presents 3) (2024-03-22) - C問題、diff <font color="deepskyblue">1211</font>)
+- <a href="https://yukicoder.me/problems/no/2708">No.2708 Jewel holder</a> (yukicoder contest 425 (MMA Contest 018) (2024-03-31) - C問題、diff <font color="brown">736</font>)
+- <a href="https://yukicoder.me/problems/no/2926">No.2926 Botaoshi</a> (yukicoder contest 第3回緑以下コンテスト (2024-10-12) - H問題、diff <font color="green">1081</font>)
+- <a href="https://yukicoder.me/problems/no/3210">No.3210 Fixed Sign Sequense</a> (yukicoder contest 475 (ゆるCafe) (2025-07-25) - B問題、diff <font color="green">830</font>)
+- <a href="https://yukicoder.me/problems/no/3456">No.3456 Common Difference is D</a> (MMA Contest 021 (2026-02-28) - D問題、diff <font color="brown">700</font>)
+- <a href="https://yukicoder.me/problems/no/3584">No.3584 Camouflage Mole</a> (yukicoder contest 504 (2026-07-10) - A問題、diff <font color="green">831</font>)
+- <a href="https://yukicoder.me/problems/no/3829">No.3829 今日は何人に会えるかな？</a> (yukicoder contest 525 作問ハッカソンコンテスト 004 Day1 (2026-11-27) - A問題、diffデータなし)
+
+　
+<h2 id="★2以下の素数を法とする二項係数計算要求">45. ★2以下の素数を法とする二項係数計算要求</h2>
 
 ### 難易度統計
 
@@ -2663,7 +2818,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3584">No.3584 Camouflage Mole</a> (yukicoder contest 504 (2026-07-10) - A問題、diff <font color="green">831</font>)
 
 　
-<h2 id="コラッツ予想">40. コラッツ予想</h2>
+<h2 id="コラッツ予想">46. コラッツ予想</h2>
 
 ### 難易度統計
 
@@ -2684,7 +2839,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3631">No.3631 Collatz conjecture</a> (yukicoder contest 510 数学まみれコンテスト (2026-08-21) - B問題、diff <font color="green">969</font>)
 
 　
-<h2 id="ワイルドカードの充足問題">41. ワイルドカードの充足問題</h2>
+<h2 id="ワイルドカードの充足問題">47. ワイルドカードの充足問題</h2>
 
 ### 難易度統計
 
@@ -2705,33 +2860,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3526">No.3526 Anti SKG</a> (yukicoder contest 聖光学院プログラミングコンテスト2026 day2 (2026-05-04) - A問題、diff <font color="green">1000</font>)
 
 　
-<h2 id="★1.5以下の高速化要求">42. ★1.5以下の高速化要求</h2>
-
-### 難易度統計
-
-「★1.5以下の高速化要求」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★1.5／diff <font color="green">1021</font>
-- 2026年: ★1.5／diff <font color="green">914</font>
-- 2025年: ★1.5／diff <font color="green">1046</font>
-- 2024年: ★1.5／diff <font color="deepskyblue">1211</font>
-- 2023年: ★データなし／diffデータなし
-- 2022年: ★データなし／diffデータなし
-
-### レベル別問題一覧
-
-「★1.5以下の高速化要求」を主たる解法に含む問題のレベルごとの一覧です。
-
-##### ★☆
-
-- <a href="https://yukicoder.me/problems/no/2693">No.2693 Sword</a> (yukicoder contest 423 (Asakatsu Presents 3) (2024-03-22) - C問題、diff <font color="deepskyblue">1211</font>)
-- <a href="https://yukicoder.me/problems/no/3217">No.3217 Shiki no Shiki</a> (yukicoder contest 476 (2025-08-01) - B問題、diff <font color="green">1046</font>)
-- <a href="https://yukicoder.me/problems/no/3611">No.3611 Omega Cat（Judging ver.）</a> (Paken新入生コンday1 (2026-08-06) - C問題、diff <font color="green">914</font>)
-- <a href="https://yukicoder.me/problems/no/3612">No.3612 Breaking door keys（ALL BREAK ver.）</a> (Paken新入生コンday1 (2026-08-06) - D問題、diff <font color="green">914</font>)
-- <a href="https://yukicoder.me/problems/no/3636">No.3636 Find Supersuperfibonacci Number</a> (単発出題、diffデータなし)
-- <a href="https://yukicoder.me/problems/no/3848">No.3848 Max Under Cyclic Shifts</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - B問題、diffデータなし)
-
-　
-<h2 id="ソートによる多重集合の一致判定">43. ソートによる多重集合の一致判定</h2>
+<h2 id="ソートによる多重集合の一致判定">48. ソートによる多重集合の一致判定</h2>
 
 ### 難易度統計
 
@@ -2761,7 +2890,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3029">No.3029 オイラー標数</a> (yukicoder contest 457 (2025-02-21) - C問題、diff <font color="deepskyblue">1312</font>)
 
 　
-<h2 id="集合・多重集合の一致判定">44. 集合・多重集合の一致判定</h2>
+<h2 id="集合・多重集合の一致判定">49. 集合・多重集合の一致判定</h2>
 
 ### 難易度統計
 
@@ -2791,7 +2920,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3029">No.3029 オイラー標数</a> (yukicoder contest 457 (2025-02-21) - C問題、diff <font color="deepskyblue">1312</font>)
 
 　
-<h2 id="一次式の最大・最小値計算">45. 一次式の最大・最小値計算</h2>
+<h2 id="一次式の最大・最小値計算">50. 一次式の最大・最小値計算</h2>
 
 ### 難易度統計
 
@@ -2823,7 +2952,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2622">No.2622 Dam</a> (yukicoder contest 417 (2024-02-09) - B問題、diff <font color="green">1029</font>)
 
 　
-<h2 id="符号なし64bit整数によるオーバーフロー回避">46. 符号なし64bit整数によるオーバーフロー回避</h2>
+<h2 id="符号なし64bit整数によるオーバーフロー回避">51. 符号なし64bit整数によるオーバーフロー回避</h2>
 
 ### 難易度統計
 
@@ -2848,7 +2977,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2420">No.2420 Simple Problem</a> (MMA Contest 016 (2023-08-12) - G問題、diff <font color="deepskyblue">1228</font>)
 
 　
-<h2 id="極値計算">47. 極値計算</h2>
+<h2 id="極値計算">52. 極値計算</h2>
 
 ### 難易度統計
 
@@ -2873,7 +3002,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2970">No.2970 三次関数の絶対値</a> (yukicoder contest 454 (2024-11-29) - B問題、diff <font color="deepskyblue">1345</font>)
 
 　
-<h2 id="壁のないグリッド上の最短経路長を$\ell^1$距離に翻訳">48. 壁のないグリッド上の最短経路長を$\ell^1$距離に翻訳</h2>
+<h2 id="壁のないグリッド上の最短経路長を$\ell^1$距離に翻訳">53. 壁のないグリッド上の最短経路長を$\ell^1$距離に翻訳</h2>
 
 ### 難易度統計
 
@@ -2895,7 +3024,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3796">No.3796 Fanmade Tile Distance</a> (yukicoder contest 523 オムニバス (2026-11-13) - C問題、diff <font color="deepskyblue">1573</font>)
 
 　
-<h2 id="Fibonacci entry point">49. Fibonacci entry point</h2>
+<h2 id="Fibonacci entry point">54. Fibonacci entry point</h2>
 
 ### 難易度統計
 
@@ -2917,7 +3046,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3457">No.3457 Fibo-shrink</a> (MMA Contest 021 (2026-02-28) - E問題、diff <font color="green">980</font>)
 
 　
-<h2 id="二重ループ順による行列の構築">50. 二重ループ順による行列の構築</h2>
+<h2 id="二重ループ順による行列の構築">55. 二重ループ順による行列の構築</h2>
 
 ### 難易度統計
 
@@ -2938,7 +3067,35 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3721">No.3721 Absurd Basic Constructive</a> (グリッド構築24題 (2026-09-19) - A問題、diff <font color="green">1173</font>)
 
 　
-<h2 id="対角線論法">51. 対角線論法</h2>
+<h2 id="★1.5以下の高速化要求">56. ★1.5以下の高速化要求</h2>
+
+### 難易度統計
+
+「★1.5以下の高速化要求」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★1.5／diff <font color="deepskyblue">1225</font>
+- 2026年: ★1.5／diff <font color="deepskyblue">1290</font>
+- 2025年: ★1.5／diff <font color="green">1046</font>
+- 2024年: ★1.5／diff <font color="deepskyblue">1211</font>
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「★1.5以下の高速化要求」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★☆
+
+- <a href="https://yukicoder.me/problems/no/2693">No.2693 Sword</a> (yukicoder contest 423 (Asakatsu Presents 3) (2024-03-22) - C問題、diff <font color="deepskyblue">1211</font>)
+- <a href="https://yukicoder.me/problems/no/3217">No.3217 Shiki no Shiki</a> (yukicoder contest 476 (2025-08-01) - B問題、diff <font color="green">1046</font>)
+- <a href="https://yukicoder.me/problems/no/3611">No.3611 Omega Cat（Judging ver.）</a> (Paken新入生コンday1 (2026-08-06) - C問題、diff <font color="green">914</font>)
+- <a href="https://yukicoder.me/problems/no/3612">No.3612 Breaking door keys（ALL BREAK ver.）</a> (Paken新入生コンday1 (2026-08-06) - D問題、diff <font color="green">914</font>)
+- <a href="https://yukicoder.me/problems/no/3636">No.3636 Find Supersuperfibonacci Number</a> (単発出題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3677">No.3677 Global Checksum</a> (yukicoder contest 512 BONSAI (2026-09-04) - A問題、diff <font color="yellowgreen">2042</font>)
+- <a href="https://yukicoder.me/problems/no/3848">No.3848 Max Under Cyclic Shifts</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - B問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3889">No.3889 Mr. Bible (Easy Version)</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - B問題、diffデータなし)
+
+　
+<h2 id="対角線論法">57. 対角線論法</h2>
 
 ### 難易度統計
 
@@ -2959,38 +3116,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2268">No.2268 NGワード回避</a> (yukicoder contest 384 (2023-04-14) - B問題、diff <font color="deepskyblue">1306</font>)
 
 　
-<h2 id="カレンダー計算">52. カレンダー計算</h2>
-
-### 難易度統計
-
-「カレンダー計算」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★1.5／diff <font color="deepskyblue">1507</font>
-- 2026年: ★1.5／diff <font color="deepskyblue">1389</font>
-- 2025年: ★1.5／diff <font color="blue">1831</font>
-- 2024年: ★データなし／diffデータなし
-- 2023年: ★データなし／diffデータなし
-- 2022年: ★1.5／diff <font color="green">1095</font>
-
-### レベル別問題一覧
-
-「カレンダー計算」を主たる解法に含む問題のレベルごとの一覧です。
-
-##### ★
-
-- <a href="https://yukicoder.me/problems/no/3454">No.3454 Zodiac</a> (MMA Contest 021 (2026-02-28) - B問題、diff <font color="green">856</font>)
-
-##### ★☆
-
-- <a href="https://yukicoder.me/problems/no/2109">No.2109 Special Week</a> (yukicoder contest 366 (2022-10-28) - A問題、diff <font color="green">1095</font>)
-- <a href="https://yukicoder.me/problems/no/3389">No.3389 k-Days Later</a> (yukicoder contest 490 (2025-11-28) - C問題、diff <font color="deepskyblue">1333</font>)
-- <a href="https://yukicoder.me/problems/no/3402">No.3402 [Cherry Anniversary 5] Beyond Zelkova, the 5th year vista seen through the bloom of a cherry bloosom</a> (Advent Calendar Contest 2025 (2025-12-01) - I問題、diff <font color="yellowgreen">2329</font>)
-
-##### ★★
-
-- <a href="https://yukicoder.me/problems/no/3715">No.3715 Tomorrow is MONDAY!!!!!!</a> (yukicoder contest 514 (2026-09-18) - B問題、diff <font color="blue">1923</font>)
-
-　
-<h2 id="高速入力">53. 高速入力</h2>
+<h2 id="高速入力">58. 高速入力</h2>
 
 ### 難易度統計
 
@@ -3011,7 +3137,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3677">No.3677 Global Checksum</a> (yukicoder contest 512 BONSAI (2026-09-04) - A問題、diff <font color="yellowgreen">2042</font>)
 
 　
-<h2 id="符号なし整数による剰余回避">54. 符号なし整数による剰余回避</h2>
+<h2 id="符号なし整数による剰余回避">59. 符号なし整数による剰余回避</h2>
 
 ### 難易度統計
 
@@ -3032,7 +3158,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3677">No.3677 Global Checksum</a> (yukicoder contest 512 BONSAI (2026-09-04) - A問題、diff <font color="yellowgreen">2042</font>)
 
 　
-<h2 id="閏年を跨ぐカレンダー計算">55. 閏年を跨ぐカレンダー計算</h2>
+<h2 id="閏年を跨ぐカレンダー計算">60. 閏年を跨ぐカレンダー計算</h2>
 
 ### 難易度統計
 
@@ -3053,7 +3179,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3402">No.3402 [Cherry Anniversary 5] Beyond Zelkova, the 5th year vista seen through the bloom of a cherry bloosom</a> (Advent Calendar Contest 2025 (2025-12-01) - I問題、diff <font color="yellowgreen">2329</font>)
 
 　
-<h2 id="巡回シフト後の大小比較を成分ごとの直積順序に翻訳">56. 巡回シフト後の大小比較を成分ごとの直積順序に翻訳</h2>
+<h2 id="巡回シフト後の大小比較を成分ごとの直積順序に翻訳">61. 巡回シフト後の大小比較を成分ごとの直積順序に翻訳</h2>
 
 ### 難易度統計
 
@@ -3074,17 +3200,17 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3848">No.3848 Max Under Cyclic Shifts</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - B問題、diffデータなし)
 
 　
-<h2 id="ヘルプ非準拠問題">57. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#ヘルプ非準拠問題">ヘルプ非準拠問題</a></h2>
+<h2 id="ヘルプ非準拠問題">62. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#ヘルプ非準拠問題">ヘルプ非準拠問題</a></h2>
 
 ### 難易度統計
 
 「[ヘルプ非準拠問題](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#ヘルプ非準拠問題)」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★1.6／diff <font color="green">1075</font>
-- 2026年: ★1.5／diff <font color="green">1065</font>
-- 2025年: ★1.6／diff <font color="green">1028</font>
-- 2024年: ★1.6／diff <font color="green">1134</font>
-- 2023年: ★1.6／diff <font color="green">1103</font>
-- 2022年: ★1.5／diff <font color="green">997</font>
+- 全体: ★1.6／diff <font color="green">1074</font>
+- 2026年: ★1.5／diff <font color="green">976</font>
+- 2025年: ★1.8／diff <font color="green">948</font>
+- 2024年: ★1.7／diff <font color="deepskyblue">1213</font>
+- 2023年: ★1.7／diff <font color="green">1110</font>
+- 2022年: ★1.5／diff <font color="green">1194</font>
 
 ### レベル別問題一覧
 
@@ -3098,45 +3224,26 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2415">No.2415 偶数判定！Nafmoくん</a> (MMA Contest 016 (2023-08-12) - B問題、diff <font color="gray">188</font>)
 - <a href="https://yukicoder.me/problems/no/2637">No.2637 Factorize?</a> (traP 作問ハッカソンコンテスト 002(day2) (2024-02-19) - A問題、diff <font color="green">967</font>)
 - <a href="https://yukicoder.me/problems/no/2647">No.2647 [Cherry 6th Tune A] Wind</a> (yukicoder contest 418 (Re: start!) (2024-02-23) - A問題、diff <font color="brown">783</font>)
-- <a href="https://yukicoder.me/problems/no/2707">No.2707 Bag of Words Encryption</a> (yukicoder contest 425 (MMA Contest 018) (2024-03-31) - B問題、diff <font color="gray">217</font>)
-- <a href="https://yukicoder.me/problems/no/2851">No.2851 Make Pairs</a> (yukicoder contest 442 (2024-08-25) - B問題、diff <font color="brown">774</font>)
 - <a href="https://yukicoder.me/problems/no/2937">No.2937 Sigma Plus Problem</a> (yukicoder contest 450 (2024-10-18) - A問題、diff <font color="green">978</font>)
-- <a href="https://yukicoder.me/problems/no/3155">No.3155 Same Birthday</a> (KCPC新歓杯 -Happy Birthday physics0523- (2025-05-23) - A問題、diff <font color="brown">571</font>)
 - <a href="https://yukicoder.me/problems/no/3203">No.3203 $\sin{x}$</a> (yukicoder contest 474 (2025-07-18) - A問題、diff <font color="gray">357</font>)
-- <a href="https://yukicoder.me/problems/no/3252">No.3252 Constrained Moving</a> (yukicoder contest  481（菁々祭プログラミングコンテスト2025） (2025-09-05) - A問題、diff <font color="green">968</font>)
 - <a href="https://yukicoder.me/problems/no/3645">No.3645 Count Shitoshitoto Sequence</a> (Paken新入生コンday2 (2026-08-25) - I問題、diff <font color="deepskyblue">1299</font>)
 - <a href="https://yukicoder.me/problems/no/3689">No.3689 LCM Sum (Easy Version)</a> (μ関数入門コース (2026-09-06) - A問題、diff <font color="brown">687</font>)
 
 ##### ★☆
 
-- <a href="https://yukicoder.me/problems/no/2092">No.2092 Conjugation</a> (yukicoder contest 363 (2022-10-07) - A問題、diff <font color="brown">406</font>)
-- <a href="https://yukicoder.me/problems/no/2203">No.2203 POWER!!!!!</a> (yukicoder contest 375 (2023-02-03) - C問題、diff <font color="green">1069</font>)
 - <a href="https://yukicoder.me/problems/no/2565">No.2565 はじめてのおつかい</a> (第2回緑以下コンテスト (2023-12-02) - I問題、diff <font color="green">972</font>)
 - <a href="https://yukicoder.me/problems/no/2679">No.2679 MODice</a> (yukicoder contest 422 (第１回 競技プログラミング講習会作問企画コンテスト) (2024-03-20) - A問題、diff <font color="brown">721</font>)
 - <a href="https://yukicoder.me/problems/no/2693">No.2693 Sword</a> (yukicoder contest 423 (Asakatsu Presents 3) (2024-03-22) - C問題、diff <font color="deepskyblue">1211</font>)
 - <a href="https://yukicoder.me/problems/no/2708">No.2708 Jewel holder</a> (yukicoder contest 425 (MMA Contest 018) (2024-03-31) - C問題、diff <font color="brown">736</font>)
-- <a href="https://yukicoder.me/problems/no/2710">No.2710 How many more?</a> (yukicoder contest 425 (MMA Contest 018) (2024-03-31) - E問題、diff <font color="green">990</font>)
-- <a href="https://yukicoder.me/problems/no/2852">No.2852 Yakitori Optimization Problem</a> (yukicoder contest 442 (2024-08-25) - C問題、diff <font color="brown">774</font>)
-- <a href="https://yukicoder.me/problems/no/2864">No.2864 String of yuusaan</a> (yukicoder contest 443 (2024-08-30) - C問題、diff <font color="green">941</font>)
 - <a href="https://yukicoder.me/problems/no/2926">No.2926 Botaoshi</a> (yukicoder contest 第3回緑以下コンテスト (2024-10-12) - H問題、diff <font color="green">1081</font>)
-- <a href="https://yukicoder.me/problems/no/2961">No.2961 Shiny Monster Master</a> (yukicoder contest 453 (2024-11-16) - B問題、diff <font color="green">940</font>)
-- <a href="https://yukicoder.me/problems/no/2997">No.2997 Making YuzuKizu</a> (Advent Calendar Contest 2024 (2024-12-01) - U問題、diff <font color="yellowgreen">2285</font>)
-- <a href="https://yukicoder.me/problems/no/3156">No.3156 Count That Day's N</a> (KCPC新歓杯 -Happy Birthday physics0523- (2025-05-23) - B問題、diff <font color="green">886</font>)
-- <a href="https://yukicoder.me/problems/no/3157">No.3157 Nabeatsu</a> (KCPC新歓杯 -Happy Birthday physics0523- (2025-05-23) - C問題、diff <font color="blue">1632</font>)
 - <a href="https://yukicoder.me/problems/no/3178">No.3178 free sort</a> (yukicoder contest 470 (2025-06-13) - B問題、diff <font color="green">1099</font>)
 - <a href="https://yukicoder.me/problems/no/3210">No.3210 Fixed Sign Sequense</a> (yukicoder contest 475 (ゆるCafe) (2025-07-25) - B問題、diff <font color="green">830</font>)
-- <a href="https://yukicoder.me/problems/no/3253">No.3253 Banned Product</a> (yukicoder contest  481（菁々祭プログラミングコンテスト2025） (2025-09-05) - B問題、diff <font color="blue">1666</font>)
-- <a href="https://yukicoder.me/problems/no/3274">No.3274 Arithmetic Right Shift</a> (yukicoder contest  483（オムニバス） (2025-09-19) - A問題、diff <font color="brown">712</font>)
 - <a href="https://yukicoder.me/problems/no/3296">No.3296 81-like number</a> (yukicoder contest MMA Contest 020 (2025-10-05) - C問題、diff <font color="green">856</font>)
-- <a href="https://yukicoder.me/problems/no/3297">No.3297 Bake Cookies</a> (yukicoder contest MMA Contest 020 (2025-10-05) - D問題、diff <font color="green">966</font>)
-- <a href="https://yukicoder.me/problems/no/3299">No.3299 K-th MMA String</a> (yukicoder contest MMA Contest 020 (2025-10-05) - F問題、diff <font color="deepskyblue">1513</font>)
-- <a href="https://yukicoder.me/problems/no/3372">No.3372 Suitable Constraint</a> (yukicoder contest 489 (2025-11-21) - A問題、diff <font color="green">1146</font>)
 - <a href="https://yukicoder.me/problems/no/3456">No.3456 Common Difference is D</a> (MMA Contest 021 (2026-02-28) - D問題、diff <font color="brown">700</font>)
 - <a href="https://yukicoder.me/problems/no/3457">No.3457 Fibo-shrink</a> (MMA Contest 021 (2026-02-28) - E問題、diff <font color="green">980</font>)
 - <a href="https://yukicoder.me/problems/no/3584">No.3584 Camouflage Mole</a> (yukicoder contest 504 (2026-07-10) - A問題、diff <font color="green">831</font>)
 - <a href="https://yukicoder.me/problems/no/3631">No.3631 Collatz conjecture</a> (yukicoder contest 510 数学まみれコンテスト (2026-08-21) - B問題、diff <font color="green">969</font>)
 - <a href="https://yukicoder.me/problems/no/3656">No.3656 Game Scores and Costs</a> (MMA Contest 022 (2026-08-30) - C問題、diff <font color="green">828</font>)
-- <a href="https://yukicoder.me/problems/no/3677">No.3677 Global Checksum</a> (yukicoder contest 512 BONSAI (2026-09-04) - A問題、diff <font color="yellowgreen">2042</font>)
 - <a href="https://yukicoder.me/problems/no/3694">No.3694 犬猿の仲</a> (チーム機能テストコンテスト (2026-09-09) - B問題、diff <font color="brown">678</font>)
 - <a href="https://yukicoder.me/problems/no/3829">No.3829 今日は何人に会えるかな？</a> (yukicoder contest 525 作問ハッカソンコンテスト 004 Day1 (2026-11-27) - A問題、diffデータなし)
 
@@ -3165,7 +3272,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3471">No.3471 ジャッジサーバーの負荷分散</a> (yukicoder 2026新ジャッジ contest (2026-03-06) - D問題、diff <font color="green">1038</font>)
 
 　
-<h2 id="配列の構築後のランダム削除・挿入をスタックの構築で処理">58. 配列の構築後のランダム削除・挿入をスタックの構築で処理</h2>
+<h2 id="配列の構築後のランダム削除・挿入をスタックの構築で処理">63. 配列の構築後のランダム削除・挿入をスタックの構築で処理</h2>
 
 ### 難易度統計
 
@@ -3191,7 +3298,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3143">No.3143 Colorless Green Parentheses Sleep Furiously</a> (yukicoder contest 467 (2025-05-16) - D問題、diff <font color="blue">1664</font>)
 
 　
-<h2 id="自明な行列累乗">59. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#自明な行列累乗">自明な行列累乗</a></h2>
+<h2 id="自明な行列累乗">64. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#自明な行列累乗">自明な行列累乗</a></h2>
 
 ### 難易度統計
 
@@ -3216,7 +3323,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3226">No.3226 2×2行列累乗</a> (yukicoder contest 477 線形代数コンテスト (2025-08-08) - C問題、diff <font color="green">1179</font>)
 
 　
-<h2 id="集合の要素数による各要素の不一致性判定">60. 集合の要素数による各要素の不一致性判定</h2>
+<h2 id="集合の要素数による各要素の不一致性判定">65. 集合の要素数による各要素の不一致性判定</h2>
 
 ### 難易度統計
 
@@ -3241,7 +3348,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2910">No.2910 単体ホモロジー入門</a> (yukicoder contest 449 (2024-10-04) - A問題、diff <font color="deepskyblue">1242</font>)
 
 　
-<h2 id="相似">61. 相似</h2>
+<h2 id="相似">66. 相似</h2>
 
 ### 難易度統計
 
@@ -3266,7 +3373,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2628">No.2628 Shrinkage</a> (traP 作問ハッカソンコンテスト 002(day1) (2024-02-16) - A問題、diff <font color="yellowgreen">2025</font>)
 
 　
-<h2 id="部分集合の要素全探索を全体集合の要素全探索に帰着">62. 部分集合の要素全探索を全体集合の要素全探索に帰着</h2>
+<h2 id="部分集合の要素全探索を全体集合の要素全探索に帰着">67. 部分集合の要素全探索を全体集合の要素全探索に帰着</h2>
 
 ### 難易度統計
 
@@ -3309,7 +3416,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3408">No.3408 1215 Segments</a> (Advent Calendar Contest 2025 (2025-12-01) - O問題、diff <font color="red">2872</font>)
 
 　
-<h2 id="冪乗数前計算による冪乗数判定">63. 冪乗数前計算による冪乗数判定</h2>
+<h2 id="冪乗数前計算による冪乗数判定">68. 冪乗数前計算による冪乗数判定</h2>
 
 ### 難易度統計
 
@@ -3338,7 +3445,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3236">No.3236 累乗数大好きbot</a> (yukicoder contest 478 オムニバス (2025-08-15) - E問題、diffデータなし)
 
 　
-<h2 id="三角形の成立条件">64. 三角形の成立条件</h2>
+<h2 id="三角形の成立条件">69. 三角形の成立条件</h2>
 
 ### 難易度統計
 
@@ -3367,7 +3474,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2555">No.2555 Intriguing Triangle</a> (Advent Calendar Contest 2023 (2023-12-01) - A問題、diff <font color="blue">1961</font>)
 
 　
-<h2 id="経路全探索">65. 経路全探索</h2>
+<h2 id="経路全探索">70. 経路全探索</h2>
 
 ### 難易度統計
 
@@ -3394,7 +3501,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3428">No.3428 Palindromic Path (Easy)</a> (yukicoder contest YNUCPC Contest 2 (2026-01-11) - J問題、diff <font color="deepskyblue">1423</font>)
 
 　
-<h2 id="シミュレーション">66. シミュレーション</h2>
+<h2 id="シミュレーション">71. シミュレーション</h2>
 
 ### 難易度統計
 
@@ -3482,37 +3589,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3462">No.3462 Buttons</a> (MMA Contest 021 (2026-02-28) - J問題、diff <font color="blue">1632</font>)
 
 　
-<h2 id="１変数一次方程式・不等式の求解">67. １変数一次方程式・不等式の求解</h2>
-
-### 難易度統計
-
-「１変数一次方程式・不等式の求解」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★1.8／diff <font color="deepskyblue">1534</font>
-- 2026年: ★2.5／diff <font color="yellowgreen">2358</font>
-- 2025年: ★データなし／diffデータなし
-- 2024年: ★2／diff <font color="deepskyblue">1396</font>
-- 2023年: ★データなし／diffデータなし
-- 2022年: ★1／diff <font color="green">987</font>
-
-### レベル別問題一覧
-
-「１変数一次方程式・不等式の求解」を主たる解法に含む問題のレベルごとの一覧です。
-
-##### ★
-
-- <a href="https://yukicoder.me/problems/no/2088">No.2088 数当てゲーム</a> (yukicoder contest 362 (2022-09-30) - C問題、diff <font color="green">987</font>)
-- <a href="https://yukicoder.me/problems/no/2870">No.2870 Dice Making</a> (yukicoder contest 444 (2024-09-06) - A問題、diff <font color="brown">544</font>)
-
-##### ★★☆
-
-- <a href="https://yukicoder.me/problems/no/3559">No.3559 +A,-B</a> (KCPC新歓杯2026 (2026-05-29) - E問題、diff <font color="yellowgreen">2358</font>)
-
-##### ★★★
-
-- <a href="https://yukicoder.me/problems/no/2882">No.2882 Comeback</a> (yukicoder contest 445（菁々祭プログラミングコンテスト2024） (2024-09-08) - E問題、diff <font color="yellowgreen">2248</font>)
-
-　
-<h2 id="部分回文列挙">68. 部分回文列挙</h2>
+<h2 id="部分回文列挙">72. 部分回文列挙</h2>
 
 ### 難易度統計
 
@@ -3542,7 +3619,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2858">No.2858 Make a Palindrome</a> (yukicoder contest 442 (2024-08-25) - I問題、diff <font color="yellowgreen">2147</font>)
 
 　
-<h2 id="組分けの余りに注目">69. 組分けの余りに注目</h2>
+<h2 id="組分けの余りに注目">73. 組分けの余りに注目</h2>
 
 ### 難易度統計
 
@@ -3574,7 +3651,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2309">No.2309 [Cherry 5th Tune D] 夏の先取り</a> (yukicoder contest 389 (Until that day when "Cherry Month" is over.) (2023-05-19) - E問題、diff <font color="yellowgreen">2193</font>)
 
 　
-<h2 id="ギャグ">70. ギャグ</h2>
+<h2 id="ギャグ">74. ギャグ</h2>
 
 ### 難易度統計
 
@@ -3641,7 +3718,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3181">No.3181 find H</a> (yukicoder contest 470 (2025-06-13) - E問題、diff <font color="blue">1667</font>)
 
 　
-<h2 id="数値の文字列受け取り">71. 数値の文字列受け取り</h2>
+<h2 id="数値の文字列受け取り">75. 数値の文字列受け取り</h2>
 
 ### 難易度統計
 
@@ -3694,7 +3771,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2954">No.2954 Calculation of Exponentiation</a> (yukicoder contest 452 (2024-11-08) - B問題、diff <font color="blue">1941</font>)
 
 　
-<h2 id="set">72. set</h2>
+<h2 id="set">76. set</h2>
 
 ### 難易度統計
 
@@ -3758,7 +3835,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2102">No.2102 [Cherry Alpha *] Conditional Reflection</a> (yukicoder contest 364 (Do you know Cherry Contest?) (2022-10-14) - F問題、diff <font color="blue">1948</font>)
 
 　
-<h2 id="特殊な入出力">73. 特殊な入出力</h2>
+<h2 id="特殊な入出力">77. 特殊な入出力</h2>
 
 ### 難易度統計
 
@@ -3820,13 +3897,13 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2831">No.2831 Cos Bomb Crasher</a> (yukicoder contest 439 (2024-08-02) - E問題、diff <font color="red">3143</font>)
 
 　
-<h2 id="指定序数の値の計算や指定始切片数え上げや一次元最近点計算をソートに帰着">74. 指定序数の値の計算や指定始切片数え上げや一次元最近点計算をソートに帰着</h2>
+<h2 id="指定序数の値の計算や指定始切片数え上げや一次元最近点計算をソートに帰着">78. 指定序数の値の計算や指定始切片数え上げや一次元最近点計算をソートに帰着</h2>
 
 ### 難易度統計
 
 「指定序数の値の計算や指定始切片数え上げや一次元最近点計算をソートに帰着」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
 - 全体: ★1.9／diff <font color="deepskyblue">1278</font>
-- 2026年: ★1／diff <font color="brown">451</font>
+- 2026年: ★1.7／diff <font color="brown">451</font>
 - 2025年: ★1.9／diff <font color="deepskyblue">1401</font>
 - 2024年: ★2／diff <font color="deepskyblue">1381</font>
 - 2023年: ★2.3／diff <font color="deepskyblue">1410</font>
@@ -3854,6 +3931,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2803">No.2803 Bocching Star</a> (yukicoder contest 436 ('09 Contest 002 day1) (2024-07-12) - A問題、diff <font color="green">939</font>)
 - <a href="https://yukicoder.me/problems/no/3085">No.3085 Easy  Problems</a> (yukicoder contest 463 (2025-04-04) - C問題、diff <font color="green">1040</font>)
 - <a href="https://yukicoder.me/problems/no/3127">No.3127 Multiple of Twin Prime</a> (yukicoder contest 465 (2025-04-25) - D問題、diff <font color="green">1128</font>)
+- <a href="https://yukicoder.me/problems/no/3891">No.3891 Wall Lifting</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - D問題、diffデータなし)
 
 ##### ★★☆
 
@@ -3866,9 +3944,10 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 ##### ★★★
 
 - <a href="https://yukicoder.me/problems/no/3244">No.3244 Range Multiple of 8 Query</a> (yukicoder contest 479 AngrySadEightお誕生日コンテスト2025 (2025-08-22) - E問題、diff <font color="blue">1867</font>)
+- <a href="https://yukicoder.me/problems/no/3894">No.3894 Cheering Run</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - G問題、diffデータなし)
 
 　
-<h2 id="倍数走査によるメビウス関数前計算">75. 倍数走査によるメビウス関数前計算</h2>
+<h2 id="倍数走査によるメビウス関数前計算">79. 倍数走査によるメビウス関数前計算</h2>
 
 ### 難易度統計
 
@@ -3889,7 +3968,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3691">No.3691 Calculate Mu Sum</a> (μ関数入門コース (2026-09-06) - C問題、diff <font color="brown">687</font>)
 
 　
-<h2 id="★2以下のnext_permutation要求">76. ★2以下のnext_permutation要求</h2>
+<h2 id="★2以下のnext_permutation要求">80. ★2以下のnext_permutation要求</h2>
 
 ### 難易度統計
 
@@ -3912,7 +3991,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3262">No.3262 水色コーダーさん、その問題d問題ですよ？（1<=d<=N）</a> (第2回 岩井星人アンソロジープログラミングコンテスト Div.2 (2025-09-06) - D問題、diff <font color="gray">205</font>)
 
 　
-<h2 id="行列・グリッドの転置・回転">77. 行列・グリッドの転置・回転</h2>
+<h2 id="行列・グリッドの転置・回転">81. 行列・グリッドの転置・回転</h2>
 
 ### 難易度統計
 
@@ -3937,7 +4016,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3710">No.3710 Universal Tiles</a> (yukicoder contest 513 ゆーてぃーお誕生日コンテスト2026 (2026-09-11) - E問題、diff <font color="deepskyblue">1343</font>)
 
 　
-<h2 id="ヘロンの公式">78. ヘロンの公式</h2>
+<h2 id="ヘロンの公式">82. ヘロンの公式</h2>
 
 ### 難易度統計
 
@@ -3958,7 +4037,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3151">No.3151 natural math of  inscribed circle</a> (Math Cafe 1 (2025-05-20) - C問題、diff <font color="green">946</font>)
 
 　
-<h2 id="三角形の内接円の半径計算">79. 三角形の内接円の半径計算</h2>
+<h2 id="三角形の内接円の半径計算">83. 三角形の内接円の半径計算</h2>
 
 ### 難易度統計
 
@@ -3979,7 +4058,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3151">No.3151 natural math of  inscribed circle</a> (Math Cafe 1 (2025-05-20) - C問題、diff <font color="green">946</font>)
 
 　
-<h2 id="平方数判定">80. 平方数判定</h2>
+<h2 id="平方数判定">84. 平方数判定</h2>
 
 ### 難易度統計
 
@@ -4014,7 +4093,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2074">No.2074 Product is Square ?</a> (yukicoder contest 360 (2022-09-16) - E問題、diff <font color="yellowgreen">2047</font>)
 
 　
-<h2 id="フェルマー素数判定">81. フェルマー素数判定</h2>
+<h2 id="フェルマー素数判定">85. フェルマー素数判定</h2>
 
 ### 難易度統計
 
@@ -4035,7 +4114,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3787">No.3787 17 years old</a> (yukicoder contest 521 yukimy32 (hiro1729) お誕生日コンテスト (2026-11-06) - B問題、diff <font color="green">1068</font>)
 
 　
-<h2 id="フェルマー素数埋め込み">82. フェルマー素数埋め込み</h2>
+<h2 id="フェルマー素数埋め込み">86. フェルマー素数埋め込み</h2>
 
 ### 難易度統計
 
@@ -4056,7 +4135,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3787">No.3787 17 years old</a> (yukicoder contest 521 yukimy32 (hiro1729) お誕生日コンテスト (2026-11-06) - B問題、diff <font color="green">1068</font>)
 
 　
-<h2 id="オイラー閉路構築">83. オイラー閉路構築</h2>
+<h2 id="オイラー閉路構築">87. オイラー閉路構築</h2>
 
 ### 難易度統計
 
@@ -4077,7 +4156,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3623">No.3623 2-Letter Shiritori 2</a> (yukicoder contest 509 (2026-08-14) - B問題、diff <font color="green">1090</font>)
 
 　
-<h2 id="バブルソート">84. バブルソート</h2>
+<h2 id="バブルソート">88. バブルソート</h2>
 
 ### 難易度統計
 
@@ -4100,7 +4179,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3775">No.3775 Distant  Swap</a> (yukicoder contest 519 (2026-10-23) - C問題、diff <font color="green">1041</font>)
 
 　
-<h2 id="選択順依存価値ナップサック最適化">85. 選択順依存価値ナップサック最適化</h2>
+<h2 id="選択順依存価値ナップサック最適化">89. 選択順依存価値ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -4125,7 +4204,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3808">No.3808 Welcome to Mid Difficulty Problems</a> (yukicoder contest 524 (2026-11-20) - A問題、diff <font color="deepskyblue">1285</font>)
 
 　
-<h2 id="極小基本互換表示">86. 極小基本互換表示</h2>
+<h2 id="極小基本互換表示">90. 極小基本互換表示</h2>
 
 ### 難易度統計
 
@@ -4156,7 +4235,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2382">No.2382 Amidakuji M</a> (yukicoder contest 397(群論コンテスト) (2023-07-14) - D問題、diff <font color="deepskyblue">1550</font>)
 
 　
-<h2 id="一次式のリアクティブによる特定">87. 一次式のリアクティブによる特定</h2>
+<h2 id="一次式のリアクティブによる特定">91. 一次式のリアクティブによる特定</h2>
 
 ### 難易度統計
 
@@ -4181,7 +4260,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2357">No.2357 Guess the Function</a> (yukicoder contest 394 (2023-06-23) - A問題、diff <font color="blue">1743</font>)
 
 　
-<h2 id="位取り記法表示・桁和を用いた倍数判定">88. 位取り記法表示・桁和を用いた倍数判定</h2>
+<h2 id="位取り記法表示・桁和を用いた倍数判定">92. 位取り記法表示・桁和を用いた倍数判定</h2>
 
 ### 難易度統計
 
@@ -4215,7 +4294,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3136">No.3136 F,B in FizzBuzzString16</a> (yukicoder contest 466 オムニバスコンテスト (2025-05-02) - E問題、diff <font color="orange">2666</font>)
 
 　
-<h2 id="底辺と高さを用いた三角形の面積計算">89. 底辺と高さを用いた三角形の面積計算</h2>
+<h2 id="底辺と高さを用いた三角形の面積計算">93. 底辺と高さを用いた三角形の面積計算</h2>
 
 ### 難易度統計
 
@@ -4244,7 +4323,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2555">No.2555 Intriguing Triangle</a> (Advent Calendar Contest 2023 (2023-12-01) - A問題、diff <font color="blue">1961</font>)
 
 　
-<h2 id="交替性転向反応を模した構築">90. 交替性転向反応を模した構築</h2>
+<h2 id="交替性転向反応を模した構築">94. 交替性転向反応を模した構築</h2>
 
 ### 難易度統計
 
@@ -4265,7 +4344,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3069">No.3069 Invisible Speedrun</a> (yukicoder contest 461 (2025-03-21) - F問題、diff <font color="deepskyblue">1250</font>)
 
 　
-<h2 id="区間線形結合取得">91. 区間線形結合取得</h2>
+<h2 id="区間線形結合取得">95. 区間線形結合取得</h2>
 
 ### 難易度統計
 
@@ -4286,7 +4365,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2694">No.2694 The Early Bird Catches The Worm</a> (yukicoder contest 423 (Asakatsu Presents 3) (2024-03-22) - D問題、diff <font color="deepskyblue">1276</font>)
 
 　
-<h2 id="部分列判定">92. 部分列判定</h2>
+<h2 id="部分列判定">96. 部分列判定</h2>
 
 ### 難易度統計
 
@@ -4307,7 +4386,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3637">No.3637 PANDORA</a> (Paken新入生コンday2 (2026-08-25) - A問題、diff <font color="deepskyblue">1299</font>)
 
 　
-<h2 id="文字列の構築">93. 文字列の構築</h2>
+<h2 id="文字列の構築">97. 文字列の構築</h2>
 
 ### 難易度統計
 
@@ -4341,7 +4420,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3629">No.3629 Maximize Subsequense Mex</a> (yukicoder contest 509 (2026-08-14) - H問題、diff <font color="yellowgreen">2162</font>)
 
 　
-<h2 id="非連結なグラフの構築を境界の構築に帰着">94. 非連結なグラフの構築を境界の構築に帰着</h2>
+<h2 id="非連結なグラフの構築を境界の構築に帰着">98. 非連結なグラフの構築を境界の構築に帰着</h2>
 
 ### 難易度統計
 
@@ -4366,7 +4445,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3056">No.3056 Disconnected Coloring</a> (yukicoder contest 460 (2025-03-14) - A問題、diff <font color="blue">1777</font>)
 
 　
-<h2 id="置換の合成">95. 置換の合成</h2>
+<h2 id="置換の合成">99. 置換の合成</h2>
 
 ### 難易度統計
 
@@ -4397,7 +4476,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3617">No.3617 Swap</a> (Paken新入生コンday1 (2026-08-06) - I問題、diff <font color="deepskyblue">1483</font>)
 
 　
-<h2 id="関数グラフの閉路数え上げを連結成分数計算に帰着">96. 関数グラフの閉路数え上げを連結成分数計算に帰着</h2>
+<h2 id="関数グラフの閉路数え上げを連結成分数計算に帰着">100. 関数グラフの閉路数え上げを連結成分数計算に帰着</h2>
 
 ### 難易度統計
 
@@ -4418,7 +4497,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3650">No.3650 Teleportation Cycles</a> (yukicoder contest 511 (Div.2) (2026-08-28) - D問題、diff <font color="deepskyblue">1339</font>)
 
 　
-<h2 id="閉路数え上げ">97. 閉路数え上げ</h2>
+<h2 id="閉路数え上げ">101. 閉路数え上げ</h2>
 
 ### 難易度統計
 
@@ -4439,7 +4518,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3650">No.3650 Teleportation Cycles</a> (yukicoder contest 511 (Div.2) (2026-08-28) - D問題、diff <font color="deepskyblue">1339</font>)
 
 　
-<h2 id="極値計算による最大・最小値計算">98. 極値計算による最大・最小値計算</h2>
+<h2 id="極値計算による最大・最小値計算">102. 極値計算による最大・最小値計算</h2>
 
 ### 難易度統計
 
@@ -4460,7 +4539,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2970">No.2970 三次関数の絶対値</a> (yukicoder contest 454 (2024-11-29) - B問題、diff <font color="deepskyblue">1345</font>)
 
 　
-<h2 id="ウノ計算">99. ウノ計算</h2>
+<h2 id="ウノ計算">103. ウノ計算</h2>
 
 ### 難易度統計
 
@@ -4481,7 +4560,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2307">No.2307 [Cherry 5 th Tune *] Cool 46</a> (yukicoder contest 389 (Until that day when "Cherry Month" is over.) (2023-05-19) - C問題、diff <font color="deepskyblue">1345</font>)
 
 　
-<h2 id="平方根のfloor計算">100. 平方根のfloor計算</h2>
+<h2 id="平方根のfloor計算">104. 平方根のfloor計算</h2>
 
 ### 難易度統計
 
@@ -4525,7 +4604,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3102">No.3102 floor sqrt xor</a> (yukicoder contest 464 (2025-04-11) - D問題、diff <font color="yellowgreen">2002</font>)
 
 　
-<h2 id="分割の構築">101. 分割の構築</h2>
+<h2 id="分割の構築">105. 分割の構築</h2>
 
 ### 難易度統計
 
@@ -4550,7 +4629,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3732">No.3732 Labyrinth Maker</a> (グリッド構築24題 (2026-09-19) - L問題、diff <font color="yellowgreen">2301</font>)
 
 　
-<h2 id="再帰による多重ループ実装">102. 再帰による多重ループ実装</h2>
+<h2 id="再帰による多重ループ実装">106. 再帰による多重ループ実装</h2>
 
 ### 難易度統計
 
@@ -4585,7 +4664,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3079">No.3079 Unite Japanese Prefectures</a> (yukicoder contest 462 (2025-03-28) - F問題、diff <font color="yellowgreen">2197</font>)
 
 　
-<h2 id="LCMの約数関係判定をGCDのLCM計算に帰着">103. LCMの約数関係判定をGCDのLCM計算に帰着</h2>
+<h2 id="LCMの約数関係判定をGCDのLCM計算に帰着">107. LCMの約数関係判定をGCDのLCM計算に帰着</h2>
 
 ### 難易度統計
 
@@ -4606,7 +4685,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2682">No.2682 Visible Divisible</a> (yukicoder contest 422 (第１回 競技プログラミング講習会作問企画コンテスト) (2024-03-20) - D問題、diff <font color="deepskyblue">1447</font>)
 
 　
-<h2 id="筆算">104. 筆算</h2>
+<h2 id="筆算">108. 筆算</h2>
 
 ### 難易度統計
 
@@ -4636,7 +4715,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3346">No.3346 Tree to DAG</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - G問題、diff <font color="red">2867</font>)
 
 　
-<h2 id="停止性判定">105. 停止性判定</h2>
+<h2 id="停止性判定">109. 停止性判定</h2>
 
 ### 難易度統計
 
@@ -4662,7 +4741,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2787">No.2787 グッドスタイン数列？</a> (yukicoder contest 433 (2024-06-14) - G問題、diff <font color="red">2831</font>)
 
 　
-<h2 id="極限の打ち切り計算">106. 極限の打ち切り計算</h2>
+<h2 id="極限の打ち切り計算">110. 極限の打ち切り計算</h2>
 
 ### 難易度統計
 
@@ -4692,7 +4771,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2352">No.2352 Sharpened Knife in Fall</a> (yukicoder contest 393 (2023-06-16) - C問題、diff <font color="deepskyblue">1560</font>)
 
 　
-<h2 id="矩形領域の不変量付き構築を行・列ごとの周期的構築に帰着">107. 矩形領域の不変量付き構築を行・列ごとの周期的構築に帰着</h2>
+<h2 id="矩形領域の不変量付き構築を行・列ごとの周期的構築に帰着">111. 矩形領域の不変量付き構築を行・列ごとの周期的構築に帰着</h2>
 
 ### 難易度統計
 
@@ -4713,7 +4792,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3722">No.3722 Blended Taste</a> (グリッド構築24題 (2026-09-19) - B問題、diff <font color="deepskyblue">1484</font>)
 
 　
-<h2 id="行・列の構築を規則的にずらすことによる行列の構築">108. 行・列の構築を規則的にずらすことによる行列の構築</h2>
+<h2 id="行・列の構築を規則的にずらすことによる行列の構築">112. 行・列の構築を規則的にずらすことによる行列の構築</h2>
 
 ### 難易度統計
 
@@ -4734,7 +4813,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3722">No.3722 Blended Taste</a> (グリッド構築24題 (2026-09-19) - B問題、diff <font color="deepskyblue">1484</font>)
 
 　
-<h2 id="区分求積法">109. 区分求積法</h2>
+<h2 id="区分求積法">113. 区分求積法</h2>
 
 ### 難易度統計
 
@@ -4755,7 +4834,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2971">No.2971 無理積分</a> (yukicoder contest 454 (2024-11-29) - C問題、diff <font color="deepskyblue">1484</font>)
 
 　
-<h2 id="４重以上のループ">110. ４重以上のループ</h2>
+<h2 id="４重以上のループ">114. ４重以上のループ</h2>
 
 ### 難易度統計
 
@@ -4793,7 +4872,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3079">No.3079 Unite Japanese Prefectures</a> (yukicoder contest 462 (2025-03-28) - F問題、diff <font color="yellowgreen">2197</font>)
 
 　
-<h2 id="multiset">111. multiset</h2>
+<h2 id="multiset">115. multiset</h2>
 
 ### 難易度統計
 
@@ -4815,7 +4894,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2930">No.2930 Larger Mex</a> (yukicoder contest 第3回緑以下コンテスト (2024-10-12) - L問題、diff <font color="blue">1727</font>)
 
 　
-<h2 id="リフルシャッフル">112. リフルシャッフル</h2>
+<h2 id="リフルシャッフル">116. リフルシャッフル</h2>
 
 ### 難易度統計
 
@@ -4836,7 +4915,38 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3165">No.3165 [Cherry 7th Tune A] Croissants Continu</a> (yukicoder contest 468 Desire for Approval ~Ash blown by the draft leads to the door to a new beginning~ (2025-05-30) - C問題、diff <font color="deepskyblue">1532</font>)
 
 　
-<h2 id="多変数方程式の解の存在を少ない変数に帰着">113. 多変数方程式の解の存在を少ない変数に帰着</h2>
+<h2 id="１変数一次方程式・不等式の求解">117. １変数一次方程式・不等式の求解</h2>
+
+### 難易度統計
+
+「１変数一次方程式・不等式の求解」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★2／diff <font color="deepskyblue">1534</font>
+- 2026年: ★2.5／diff <font color="yellowgreen">2358</font>
+- 2025年: ★データなし／diffデータなし
+- 2024年: ★2／diff <font color="deepskyblue">1396</font>
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★1／diff <font color="green">987</font>
+
+### レベル別問題一覧
+
+「１変数一次方程式・不等式の求解」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★
+
+- <a href="https://yukicoder.me/problems/no/2088">No.2088 数当てゲーム</a> (yukicoder contest 362 (2022-09-30) - C問題、diff <font color="green">987</font>)
+- <a href="https://yukicoder.me/problems/no/2870">No.2870 Dice Making</a> (yukicoder contest 444 (2024-09-06) - A問題、diff <font color="brown">544</font>)
+
+##### ★★☆
+
+- <a href="https://yukicoder.me/problems/no/3559">No.3559 +A,-B</a> (KCPC新歓杯2026 (2026-05-29) - E問題、diff <font color="yellowgreen">2358</font>)
+- <a href="https://yukicoder.me/problems/no/3892">No.3892 Cliff Dimension</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - E問題、diffデータなし)
+
+##### ★★★
+
+- <a href="https://yukicoder.me/problems/no/2882">No.2882 Comeback</a> (yukicoder contest 445（菁々祭プログラミングコンテスト2024） (2024-09-08) - E問題、diff <font color="yellowgreen">2248</font>)
+
+　
+<h2 id="多変数方程式の解の存在を少ない変数に帰着">118. 多変数方程式の解の存在を少ない変数に帰着</h2>
 
 ### 難易度統計
 
@@ -4857,7 +4967,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3225">No.3225 2×2行列相似判定 ～easy～</a> (yukicoder contest 477 線形代数コンテスト (2025-08-08) - B問題、diff <font color="deepskyblue">1539</font>)
 
 　
-<h2 id="ヤング図形の転置">114. ヤング図形の転置</h2>
+<h2 id="ヤング図形の転置">119. ヤング図形の転置</h2>
 
 ### 難易度統計
 
@@ -4882,7 +4992,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2944">No.2944 Sigma Partition Problem</a> (yukicoder contest 450 (2024-10-18) - H問題、diff <font color="yellowgreen">2081</font>)
 
 　
-<h2 id="階乗による多項係数計算">115. 階乗による多項係数計算</h2>
+<h2 id="階乗による多項係数計算">120. 階乗による多項係数計算</h2>
 
 ### 難易度統計
 
@@ -4912,7 +5022,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2381">No.2381 Gift Exchange Party</a> (yukicoder contest 397(群論コンテスト) (2023-07-14) - C問題、diff <font color="blue">1859</font>)
 
 　
-<h2 id="多項係数計算">116. 多項係数計算</h2>
+<h2 id="多項係数計算">121. 多項係数計算</h2>
 
 ### 難易度統計
 
@@ -4942,7 +5052,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2381">No.2381 Gift Exchange Party</a> (yukicoder contest 397(群論コンテスト) (2023-07-14) - C問題、diff <font color="blue">1859</font>)
 
 　
-<h2 id="文字列のリアクティブによる特定">117. 文字列のリアクティブによる特定</h2>
+<h2 id="文字列のリアクティブによる特定">122. 文字列のリアクティブによる特定</h2>
 
 ### 難易度統計
 
@@ -4963,7 +5073,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2768">No.2768 Password Crack</a> (yukicoder contest 431 (2024-05-31) - D問題、diff <font color="deepskyblue">1548</font>)
 
 　
-<h2 id="周期性文字列の構築">118. 周期性文字列の構築</h2>
+<h2 id="周期性文字列の構築">123. 周期性文字列の構築</h2>
 
 ### 難易度統計
 
@@ -4984,7 +5094,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3475">No.3475 Many Hello Substrings</a> (yukicoder contest 494 オムニバス (2026-03-20) - C問題、diff <font color="deepskyblue">1595</font>)
 
 　
-<h2 id="最短経路長の指定されたグラフの構築">119. 最短経路長の指定されたグラフの構築</h2>
+<h2 id="最短経路長の指定されたグラフの構築">124. 最短経路長の指定されたグラフの構築</h2>
 
 ### 難易度統計
 
@@ -5005,7 +5115,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3723">No.3723 Climb or Detour</a> (グリッド構築24題 (2026-09-19) - C問題、diff <font color="blue">1650</font>)
 
 　
-<h2 id="市松模様によるグリッドの構築">120. 市松模様によるグリッドの構築</h2>
+<h2 id="市松模様によるグリッドの構築">125. 市松模様によるグリッドの構築</h2>
 
 ### 難易度統計
 
@@ -5026,7 +5136,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3723">No.3723 Climb or Detour</a> (グリッド構築24題 (2026-09-19) - C問題、diff <font color="blue">1650</font>)
 
 　
-<h2 id="ソフィー・ジェルマンの恒等式">121. ソフィー・ジェルマンの恒等式</h2>
+<h2 id="ソフィー・ジェルマンの恒等式">126. ソフィー・ジェルマンの恒等式</h2>
 
 ### 難易度統計
 
@@ -5047,7 +5157,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2785">No.2785 四乗足す四の末尾の０</a> (yukicoder contest 433 (2024-06-14) - E問題、diff <font color="blue">1673</font>)
 
 　
-<h2 id="ミラー・ラビン素数判定法">122. ミラー・ラビン素数判定法</h2>
+<h2 id="ミラー・ラビン素数判定法">127. ミラー・ラビン素数判定法</h2>
 
 ### 難易度統計
 
@@ -5068,7 +5178,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2785">No.2785 四乗足す四の末尾の０</a> (yukicoder contest 433 (2024-06-14) - E問題、diff <font color="blue">1673</font>)
 
 　
-<h2 id="素因数分解による素数判定">123. 素因数分解による素数判定</h2>
+<h2 id="素因数分解による素数判定">128. 素因数分解による素数判定</h2>
 
 ### 難易度統計
 
@@ -5089,7 +5199,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2785">No.2785 四乗足す四の末尾の０</a> (yukicoder contest 433 (2024-06-14) - E問題、diff <font color="blue">1673</font>)
 
 　
-<h2 id="区間要素数取得を指定始切片数え上げに帰着">124. 区間要素数取得を指定始切片数え上げに帰着</h2>
+<h2 id="区間要素数取得を指定始切片数え上げに帰着">129. 区間要素数取得を指定始切片数え上げに帰着</h2>
 
 ### 難易度統計
 
@@ -5114,7 +5224,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2581">No.2581 [Cherry Anniversary 3] 28輪の桜のブーケ</a> (Advent Calendar Contest 2023 (2023-12-01) - I問題、diff <font color="orange">2401</font>)
 
 　
-<h2 id="コストなしナップサック割り当て可能性判定">125. コストなしナップサック割り当て可能性判定</h2>
+<h2 id="コストなしナップサック割り当て可能性判定">130. コストなしナップサック割り当て可能性判定</h2>
 
 ### 難易度統計
 
@@ -5135,7 +5245,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3282">No.3282 Photos and Friends</a> (yukicoder contest 484 (2025-09-26) - D問題、diff <font color="blue">1815</font>)
 
 　
-<h2 id="重複選択可ナップサック割り当て可能性判定">126. 重複選択可ナップサック割り当て可能性判定</h2>
+<h2 id="重複選択可ナップサック割り当て可能性判定">131. 重複選択可ナップサック割り当て可能性判定</h2>
 
 ### 難易度統計
 
@@ -5156,7 +5266,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3282">No.3282 Photos and Friends</a> (yukicoder contest 484 (2025-09-26) - D問題、diff <font color="blue">1815</font>)
 
 　
-<h2 id="選択回数上限付き重複選択可ナップサック割り当て可能性判定">127. 選択回数上限付き重複選択可ナップサック割り当て可能性判定</h2>
+<h2 id="選択回数上限付き重複選択可ナップサック割り当て可能性判定">132. 選択回数上限付き重複選択可ナップサック割り当て可能性判定</h2>
 
 ### 難易度統計
 
@@ -5177,7 +5287,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3282">No.3282 Photos and Friends</a> (yukicoder contest 484 (2025-09-26) - D問題、diff <font color="blue">1815</font>)
 
 　
-<h2 id="指定序数の値の計算を昇順全列挙に帰着">128. 指定序数の値の計算を昇順全列挙に帰着</h2>
+<h2 id="指定序数の値の計算を昇順全列挙に帰着">133. 指定序数の値の計算を昇順全列挙に帰着</h2>
 
 ### 難易度統計
 
@@ -5198,7 +5308,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3360">No.3360 平方根の整数倍の整数部分</a> (yukicoder contest 488 小数誤差コンテスト (2025-11-14) - I問題、diff <font color="blue">1899</font>)
 
 　
-<h2 id="指定コスト内のスコア比較をスコア決め打ちのコスト最小化に帰着">129. 指定コスト内のスコア比較をスコア決め打ちのコスト最小化に帰着</h2>
+<h2 id="指定コスト内のスコア比較をスコア決め打ちのコスト最小化に帰着">134. 指定コスト内のスコア比較をスコア決め打ちのコスト最小化に帰着</h2>
 
 ### 難易度統計
 
@@ -5219,7 +5329,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3633">No.3633 Rabbit and turtle</a> (yukicoder contest 510 数学まみれコンテスト (2026-08-21) - D問題、diff <font color="blue">1944</font>)
 
 　
-<h2 id="連立一次不等式の２変数以外を決め打ちして２変数に帰着">130. 連立一次不等式の２変数以外を決め打ちして２変数に帰着</h2>
+<h2 id="連立一次不等式の２変数以外を決め打ちして２変数に帰着">135. 連立一次不等式の２変数以外を決め打ちして２変数に帰着</h2>
 
 ### 難易度統計
 
@@ -5240,7 +5350,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3068">No.3068 Speedrun (Hard)</a> (yukicoder contest 461 (2025-03-21) - E問題、diff <font color="yellowgreen">2082</font>)
 
 　
-<h2 id="連立一次方程式の解の構築">131. 連立一次方程式の解の構築</h2>
+<h2 id="連立一次方程式の解の構築">136. 連立一次方程式の解の構築</h2>
 
 ### 難易度統計
 
@@ -5261,7 +5371,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3068">No.3068 Speedrun (Hard)</a> (yukicoder contest 461 (2025-03-21) - E問題、diff <font color="yellowgreen">2082</font>)
 
 　
-<h2 id="マーラー変換">132. マーラー変換</h2>
+<h2 id="マーラー変換">137. マーラー変換</h2>
 
 ### 難易度統計
 
@@ -5282,7 +5392,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2188">No.2188 整数列コイントスゲーム</a> (yukicoder contest 373 (2023-01-13) - E問題、diff <font color="yellowgreen">2148</font>)
 
 　
-<h2 id="球冠の体積計算">133. 球冠の体積計算</h2>
+<h2 id="球冠の体積計算">138. 球冠の体積計算</h2>
 
 ### 難易度統計
 
@@ -5303,7 +5413,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3672">No.3672 Volume 3D</a> (yukicoder contest 512 BONSAI (2026-09-04) - B問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="平方根の差の有理化による誤差管理">134. 平方根の差の有理化による誤差管理</h2>
+<h2 id="平方根の差の有理化による誤差管理">139. 平方根の差の有理化による誤差管理</h2>
 
 ### 難易度統計
 
@@ -5324,7 +5434,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3672">No.3672 Volume 3D</a> (yukicoder contest 512 BONSAI (2026-09-04) - B問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="辺長の与えられた三角形の高さ計算">135. 辺長の与えられた三角形の高さ計算</h2>
+<h2 id="辺長の与えられた三角形の高さ計算">140. 辺長の与えられた三角形の高さ計算</h2>
 
 ### 難易度統計
 
@@ -5345,7 +5455,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3672">No.3672 Volume 3D</a> (yukicoder contest 512 BONSAI (2026-09-04) - B問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="ラマヌジャンの無限根号">136. ラマヌジャンの無限根号</h2>
+<h2 id="ラマヌジャンの無限根号">141. ラマヌジャンの無限根号</h2>
 
 ### 難易度統計
 
@@ -5366,7 +5476,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2466">No.2466 Root! Root! Root!</a> (単発出題、diffデータなし)
 
 　
-<h2 id="自明なトポロジカルソート">137. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#自明なトポロジカルソート">自明なトポロジカルソート</a></h2>
+<h2 id="自明なトポロジカルソート">142. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#自明なトポロジカルソート">自明なトポロジカルソート</a></h2>
 
 ### 難易度統計
 
@@ -5392,7 +5502,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3660">No.3660 LIS on Tree</a> (MMA Contest 022 (2026-08-30) - G問題、diff <font color="green">1119</font>)
 
 　
-<h2 id="隣接不等式管理">138. 隣接不等式管理</h2>
+<h2 id="隣接不等式管理">143. 隣接不等式管理</h2>
 
 ### 難易度統計
 
@@ -5422,7 +5532,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3590">No.3590 I Love Inversions</a> (yukicoder contest 505 (2026-07-17) - A問題、diff <font color="deepskyblue">1311</font>)
 
 　
-<h2 id="多次元コストナップサック最適化">139. 多次元コストナップサック最適化</h2>
+<h2 id="多次元コストナップサック最適化">144. 多次元コストナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -5451,7 +5561,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3713">No.3713 海底探索</a> (単発出題、diffデータなし)
 
 　
-<h2 id="★2.5以下の優先度付きキュー要求">140. ★2.5以下の優先度付きキュー要求</h2>
+<h2 id="★2.5以下の優先度付きキュー要求">145. ★2.5以下の優先度付きキュー要求</h2>
 
 ### 難易度統計
 
@@ -5485,7 +5595,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3471">No.3471 ジャッジサーバーの負荷分散</a> (yukicoder 2026新ジャッジ contest (2026-03-06) - D問題、diff <font color="green">1038</font>)
 
 　
-<h2 id="繰り上がり・繰り下がり計算">141. 繰り上がり・繰り下がり計算</h2>
+<h2 id="繰り上がり・繰り下がり計算">146. 繰り上がり・繰り下がり計算</h2>
 
 ### 難易度統計
 
@@ -5514,7 +5624,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3346">No.3346 Tree to DAG</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - G問題、diff <font color="red">2867</font>)
 
 　
-<h2 id="頻度表">142. 頻度表</h2>
+<h2 id="頻度表">147. 頻度表</h2>
 
 ### 難易度統計
 
@@ -5601,7 +5711,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3079">No.3079 Unite Japanese Prefectures</a> (yukicoder contest 462 (2025-03-28) - F問題、diff <font color="yellowgreen">2197</font>)
 
 　
-<h2 id="閉じた括弧列判定">143. 閉じた括弧列判定</h2>
+<h2 id="閉じた括弧列判定">148. 閉じた括弧列判定</h2>
 
 ### 難易度統計
 
@@ -5632,7 +5742,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2106">No.2106 Wild Cacco</a> (yukicoder contest 365 (2022-10-21) - D問題、diff <font color="orange">2532</font>)
 
 　
-<h2 id="素数判定">144. 素数判定</h2>
+<h2 id="素数判定">149. 素数判定</h2>
 
 ### 難易度統計
 
@@ -5674,7 +5784,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3478">No.3478 XOR-Folding Primes</a> (yukicoder contest 494 オムニバス (2026-03-20) - F問題、diff <font color="yellowgreen">2115</font>)
 
 　
-<h2 id="埋め込み">145. 埋め込み</h2>
+<h2 id="埋め込み">150. 埋め込み</h2>
 
 ### 難易度統計
 
@@ -5712,7 +5822,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3573">No.3573 σ(N),d(N)</a> (yukicoder contest 502 (2026-06-19) - B問題、diff <font color="blue">1911</font>)
 
 　
-<h2 id="全探索">146. 全探索</h2>
+<h2 id="全探索">151. 全探索</h2>
 
 ### 難易度統計
 
@@ -5900,6 +6010,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3727">No.3727 Garden Master</a> (グリッド構築24題 (2026-09-19) - G問題、diff <font color="blue">1792</font>)
 - <a href="https://yukicoder.me/problems/no/3776">No.3776 Magic Square of Product</a> (yukicoder contest 519 (2026-10-23) - D問題、diff <font color="blue">1658</font>)
 - <a href="https://yukicoder.me/problems/no/3850">No.3850 作門ハッカソン</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - D問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3892">No.3892 Cliff Dimension</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - E問題、diffデータなし)
 
 ##### ★★★
 
@@ -5958,7 +6069,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2918">No.2918 Divide Applicants Fairly</a> (単発出題、diffデータなし)
 
 　
-<h2 id="バケットソート">147. バケットソート</h2>
+<h2 id="バケットソート">152. バケットソート</h2>
 
 ### 難易度統計
 
@@ -6011,7 +6122,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3079">No.3079 Unite Japanese Prefectures</a> (yukicoder contest 462 (2025-03-28) - F問題、diff <font color="yellowgreen">2197</font>)
 
 　
-<h2 id="数直線上のスタンプラリーで押下済みのスタンプの集合を区間に制限する次元削減">148. 数直線上のスタンプラリーで押下済みのスタンプの集合を区間に制限する次元削減</h2>
+<h2 id="数直線上のスタンプラリーで押下済みのスタンプの集合を区間に制限する次元削減">153. 数直線上のスタンプラリーで押下済みのスタンプの集合を区間に制限する次元削減</h2>
 
 ### 難易度統計
 
@@ -6037,7 +6148,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3417">No.3417 Tired Santa</a> (Advent Calendar Contest 2025 (2025-12-01) - X問題、diff <font color="orange">2492</font>)
 
 　
-<h2 id="証明をなぞる構築">149. 証明をなぞる構築</h2>
+<h2 id="証明をなぞる構築">154. 証明をなぞる構築</h2>
 
 ### 難易度統計
 
@@ -6063,7 +6174,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2189">No.2189 六平方和</a> (yukicoder contest 373 (2023-01-13) - F問題、diff <font color="yellowgreen">2339</font>)
 
 　
-<h2 id="重複選択個数の線形関係式">150. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#重複選択個数の線形関係式">重複選択個数の線形関係式</a></h2>
+<h2 id="重複選択個数の線形関係式">155. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#重複選択個数の線形関係式">重複選択個数の線形関係式</a></h2>
 
 ### 難易度統計
 
@@ -6089,7 +6200,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2309">No.2309 [Cherry 5th Tune D] 夏の先取り</a> (yukicoder contest 389 (Until that day when "Cherry Month" is over.) (2023-05-19) - E問題、diff <font color="yellowgreen">2193</font>)
 
 　
-<h2 id="回文判定">151. 回文判定</h2>
+<h2 id="回文判定">156. 回文判定</h2>
 
 ### 難易度統計
 
@@ -6132,7 +6243,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3082">No.3082 Make Palindromic Multiple(Judge)</a> (yukicoder contest 462 (2025-03-28) - I問題、diff <font color="orange">2675</font>)
 
 　
-<h2 id="違反解の不変量を単位量ずつ変化させる変形">152. 違反解の不変量を単位量ずつ変化させる変形</h2>
+<h2 id="違反解の不変量を単位量ずつ変化させる変形">157. 違反解の不変量を単位量ずつ変化させる変形</h2>
 
 ### 難易度統計
 
@@ -6161,7 +6272,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3733">No.3733 My First Grid</a> (グリッド構築24題 (2026-09-19) - M問題、diff <font color="orange">2411</font>)
 
 　
-<h2 id="配列を添え字の剰余別に分割">153. 配列を添え字の剰余別に分割</h2>
+<h2 id="配列を添え字の剰余別に分割">158. 配列を添え字の剰余別に分割</h2>
 
 ### 難易度統計
 
@@ -6186,7 +6297,32 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2623">No.2623 Room Allocation</a> (yukicoder contest 417 (2024-02-09) - C問題、diff <font color="deepskyblue">1328</font>)
 
 　
-<h2 id="有名未解決問題の解決部分">154. 有名未解決問題の解決部分</h2>
+<h2 id="コスト・価値の種類数が少ないナップサック最適化">159. コスト・価値の種類数が少ないナップサック最適化</h2>
+
+### 難易度統計
+
+「コスト・価値の種類数が少ないナップサック最適化」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★2.2／diff <font color="deepskyblue">1285</font>
+- 2026年: ★2.2／diff <font color="deepskyblue">1285</font>
+- 2025年: ★データなし／diffデータなし
+- 2024年: ★データなし／diffデータなし
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「コスト・価値の種類数が少ないナップサック最適化」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★★
+
+- <a href="https://yukicoder.me/problems/no/3890">No.3890 Tackle and Warped Wall</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - C問題、diffデータなし)
+
+##### ★★☆
+
+- <a href="https://yukicoder.me/problems/no/3808">No.3808 Welcome to Mid Difficulty Problems</a> (yukicoder contest 524 (2026-11-20) - A問題、diff <font color="deepskyblue">1285</font>)
+
+　
+<h2 id="有名未解決問題の解決部分">160. 有名未解決問題の解決部分</h2>
 
 ### 難易度統計
 
@@ -6211,7 +6347,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3536">No.3536 LCM+ELEMENT=SUM</a> (yukicoder 499 contest (2026-05-08) - D問題、diff <font color="deepskyblue">1544</font>)
 
 　
-<h2 id="互換表示">155. 互換表示</h2>
+<h2 id="互換表示">161. 互換表示</h2>
 
 ### 難易度統計
 
@@ -6248,7 +6384,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2690">No.2690 A present from B (Hard)</a> (単発出題、diffデータなし)
 
 　
-<h2 id="非連結性を壁の８方向移動による連結性に翻訳">156. 非連結性を壁の８方向移動による連結性に翻訳</h2>
+<h2 id="非連結性を壁の８方向移動による連結性に翻訳">162. 非連結性を壁の８方向移動による連結性に翻訳</h2>
 
 ### 難易度統計
 
@@ -6273,7 +6409,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2328">No.2328 Build Walls</a> (MMA Contest 015  (2023-05-28) - G問題、diff <font color="blue">1915</font>)
 
 　
-<h2 id="価値・コストが価値・コスト総和に依存するナップサック問題">157. 価値・コストが価値・コスト総和に依存するナップサック問題</h2>
+<h2 id="価値・コストが価値・コスト総和に依存するナップサック問題">163. 価値・コストが価値・コスト総和に依存するナップサック問題</h2>
 
 ### 難易度統計
 
@@ -6298,7 +6434,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3462">No.3462 Buttons</a> (MMA Contest 021 (2026-02-28) - J問題、diff <font color="blue">1632</font>)
 
 　
-<h2 id="加算と乗算の組み合わせの最大化">158. 加算と乗算の組み合わせの最大化</h2>
+<h2 id="加算と乗算の組み合わせの最大化">164. 加算と乗算の組み合わせの最大化</h2>
 
 ### 難易度統計
 
@@ -6323,7 +6459,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3462">No.3462 Buttons</a> (MMA Contest 021 (2026-02-28) - J問題、diff <font color="blue">1632</font>)
 
 　
-<h2 id="三角形の面積計算">159. 三角形の面積計算</h2>
+<h2 id="三角形の面積計算">165. 三角形の面積計算</h2>
 
 ### 難易度統計
 
@@ -6363,7 +6499,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3437">No.3437 [Cherry 8th Tune C] Silhouette</a> (yukicoder contest 491 Go on Back!! (2026-01-23) - E問題、diff <font color="yellowgreen">2163</font>)
 
 　
-<h2 id="★2.5以下のsorted set要求">160. ★2.5以下のsorted set要求</h2>
+<h2 id="★2.5以下のsorted set要求">166. ★2.5以下のsorted set要求</h2>
 
 ### 難易度統計
 
@@ -6390,7 +6526,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3075">No.3075 Mex Recurrence Formula</a> (yukicoder contest 462 (2025-03-28) - B問題、diff <font color="deepskyblue">1341</font>)
 
 　
-<h2 id="二分法">161. 二分法</h2>
+<h2 id="二分法">167. 二分法</h2>
 
 ### 難易度統計
 
@@ -6417,7 +6553,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2753">No.2753 鳩の巣原理</a> (yukicoder contest 429 (2024-05-10) - E問題、diff <font color="blue">1854</font>)
 
 　
-<h2 id="一種の操作・遷移の反復纏め上げ・打ち切り">162. 一種の操作・遷移の反復纏め上げ・打ち切り</h2>
+<h2 id="一種の操作・遷移の反復纏め上げ・打ち切り">168. 一種の操作・遷移の反復纏め上げ・打ち切り</h2>
 
 ### 難易度統計
 
@@ -6448,7 +6584,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3646">No.3646 Decrement.</a> (Paken新入生コンday2 (2026-08-25) - J問題、diff <font color="blue">1607</font>)
 
 　
-<h2 id="平方根処理">163. 平方根処理</h2>
+<h2 id="平方根処理">169. 平方根処理</h2>
 
 ### 難易度統計
 
@@ -6501,7 +6637,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2976">No.2976 高階多点評価</a> (yukicoder contest 454 (2024-11-29) - H問題、diff <font color="red">3030</font>)
 
 　
-<h2 id="ソート前の添字復元">164. ソート前の添字復元</h2>
+<h2 id="ソート前の添字復元">170. ソート前の添字復元</h2>
 
 ### 難易度統計
 
@@ -6537,7 +6673,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3627">No.3627 Share the Median</a> (yukicoder contest 509 (2026-08-14) - F問題、diff <font color="yellowgreen">2312</font>)
 
 　
-<h2 id="狭義単調関数の単射性">165. 狭義単調関数の単射性</h2>
+<h2 id="狭義単調関数の単射性">171. 狭義単調関数の単射性</h2>
 
 ### 難易度統計
 
@@ -6562,7 +6698,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2903">No.2903 A Round-the-World Trip with the Tent</a> (yukicoder contest 448 (2024-09-27) - B問題、diff <font color="blue">1900</font>)
 
 　
-<h2 id="DAG上のDP">166. DAG上のDP</h2>
+<h2 id="DAG上のDP">172. DAG上のDP</h2>
 
 ### 難易度統計
 
@@ -6604,13 +6740,13 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2807">No.2807 Have Another Go (Easy)</a> (yukicoder contest 436 ('09 Contest 002 day1) (2024-07-12) - E問題、diff <font color="yellowgreen">2004</font>)
 
 　
-<h2 id="コスト１ナップサック最適化">167. コスト１ナップサック最適化</h2>
+<h2 id="コスト１ナップサック最適化">173. コスト１ナップサック最適化</h2>
 
 ### 難易度統計
 
 「コスト１ナップサック最適化」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
 - 全体: ★2.2／diff <font color="deepskyblue">1559</font>
-- 2026年: ★3／diff <font color="blue">1632</font>
+- 2026年: ★2.5／diff <font color="blue">1632</font>
 - 2025年: ★3／diff <font color="orange">2622</font>
 - 2024年: ★1.5／diff <font color="green">992</font>
 - 2023年: ★データなし／diffデータなし
@@ -6625,13 +6761,17 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2693">No.2693 Sword</a> (yukicoder contest 423 (Asakatsu Presents 3) (2024-03-22) - C問題、diff <font color="deepskyblue">1211</font>)
 - <a href="https://yukicoder.me/problems/no/2852">No.2852 Yakitori Optimization Problem</a> (yukicoder contest 442 (2024-08-25) - C問題、diff <font color="brown">774</font>)
 
+##### ★★
+
+- <a href="https://yukicoder.me/problems/no/3890">No.3890 Tackle and Warped Wall</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - C問題、diffデータなし)
+
 ##### ★★★
 
 - <a href="https://yukicoder.me/problems/no/3058">No.3058 Deque and Brackets</a> (yukicoder contest 460 (2025-03-14) - C問題、diff <font color="orange">2622</font>)
 - <a href="https://yukicoder.me/problems/no/3462">No.3462 Buttons</a> (MMA Contest 021 (2026-02-28) - J問題、diff <font color="blue">1632</font>)
 
 　
-<h2 id="グラフの隣接２辺の探索を中心の頂点探索に帰着">168. グラフの隣接２辺の探索を中心の頂点探索に帰着</h2>
+<h2 id="グラフの隣接２辺の探索を中心の頂点探索に帰着">174. グラフの隣接２辺の探索を中心の頂点探索に帰着</h2>
 
 ### 難易度統計
 
@@ -6656,7 +6796,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3373">No.3373 Partial Complement Tree</a> (yukicoder contest 489 (2025-11-21) - B問題、diff <font color="deepskyblue">1537</font>)
 
 　
-<h2 id="木の隣接３辺の探索を中心の辺探索に帰着">169. 木の隣接３辺の探索を中心の辺探索に帰着</h2>
+<h2 id="木の隣接３辺の探索を中心の辺探索に帰着">175. 木の隣接３辺の探索を中心の辺探索に帰着</h2>
 
 ### 難易度統計
 
@@ -6681,82 +6821,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3373">No.3373 Partial Complement Tree</a> (yukicoder contest 489 (2025-11-21) - B問題、diff <font color="deepskyblue">1537</font>)
 
 　
-<h2 id="連想配列">170. 連想配列</h2>
-
-### 難易度統計
-
-「連想配列」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★2.2／diff <font color="deepskyblue">1581</font>
-- 2026年: ★2.1／diff <font color="deepskyblue">1430</font>
-- 2025年: ★2.5／diff <font color="blue">1877</font>
-- 2024年: ★2.3／diff <font color="deepskyblue">1500</font>
-- 2023年: ★2.1／diff <font color="blue">1664</font>
-- 2022年: ★2.1／diff <font color="deepskyblue">1339</font>
-
-### レベル別問題一覧
-
-「連想配列」を主たる解法に含む問題のレベルごとの一覧です。
-
-##### ★
-
-- <a href="https://yukicoder.me/problems/no/2707">No.2707 Bag of Words Encryption</a> (yukicoder contest 425 (MMA Contest 018) (2024-03-31) - B問題、diff <font color="gray">217</font>)
-- <a href="https://yukicoder.me/problems/no/2714">No.2714 Amaou</a> (yukicoder contest 426 (2024-04-05) - A問題、diff <font color="brown">595</font>)
-- <a href="https://yukicoder.me/problems/no/2778">No.2778 Is there Same letter?</a> (yukicoder contest 432 (2024-06-07) - F問題、diff <font color="gray">314</font>)
-
-##### ★☆
-
-- <a href="https://yukicoder.me/problems/no/2153">No.2153 何コーダーが何人？</a> (yukicoder contest 371 (Asakatsu Presents) (2022-12-09) - A問題、diff <font color="brown">566</font>)
-- <a href="https://yukicoder.me/problems/no/2590">No.2590 100000 Days of Christmas</a> (Advent Calendar Contest 2023 (2023-12-01) - R問題、diff <font color="yellowgreen">2185</font>)
-- <a href="https://yukicoder.me/problems/no/3197">No.3197 Frequency Counter</a> (yukicoder contest 473 第1回 生成AI作問コンテスト (2025-07-11) - C問題、diff <font color="brown">621</font>)
-- <a href="https://yukicoder.me/problems/no/3456">No.3456 Common Difference is D</a> (MMA Contest 021 (2026-02-28) - D問題、diff <font color="brown">700</font>)
-- <a href="https://yukicoder.me/problems/no/3576">No.3576 写像判定</a> (yukicoder contest 503 (2026-07-03) - A問題、diff <font color="deepskyblue">1264</font>)
-- <a href="https://yukicoder.me/problems/no/3641">No.3641 OHO SHI KA TSU（Waiting ver.）</a> (Paken新入生コンday2 (2026-08-25) - E問題、diff <font color="deepskyblue">1299</font>)
-- <a href="https://yukicoder.me/problems/no/3794">No.3794 Super Chat</a> (yukicoder contest 523 オムニバス (2026-11-13) - A問題、diff <font color="deepskyblue">1518</font>)
-
-##### ★★
-
-- <a href="https://yukicoder.me/problems/no/2090">No.2090 否定論理積と充足可能性</a> (yukicoder contest 362 (2022-09-30) - E問題、diff <font color="deepskyblue">1358</font>)
-- <a href="https://yukicoder.me/problems/no/2195">No.2195 AND Set</a> (yukicoder contest 374 (2023-01-20) - B問題、diff <font color="green">1093</font>)
-- <a href="https://yukicoder.me/problems/no/2517">No.2517 Right Triangles on Circle</a> (yukicoder contest 410 (2023-10-27) - C問題、diff <font color="deepskyblue">1212</font>)
-- <a href="https://yukicoder.me/problems/no/2715">No.2715 Unique Chimatagram</a> (yukicoder contest 426 (2024-04-05) - B問題、diff <font color="deepskyblue">1482</font>)
-- <a href="https://yukicoder.me/problems/no/2779">No.2779 Don't make Pair</a> (yukicoder contest 432 (2024-06-07) - G問題、diff <font color="green">951</font>)
-- <a href="https://yukicoder.me/problems/no/3134">No.3134 二分探索木</a> (yukicoder contest 466 オムニバスコンテスト (2025-05-02) - C問題、diff <font color="blue">1695</font>)
-- <a href="https://yukicoder.me/problems/no/3204">No.3204 Permuted Integer</a> (yukicoder contest 474 (2025-07-18) - B問題、diff <font color="green">1133</font>)
-- <a href="https://yukicoder.me/problems/no/3340">No.3340 Simple Graph Game</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - A問題、diff <font color="blue">1939</font>)
-- <a href="https://yukicoder.me/problems/no/3390">No.3390 Public or Private</a> (yukicoder contest 490 (2025-11-28) - D問題、diff <font color="deepskyblue">1585</font>)
-- <a href="https://yukicoder.me/problems/no/3422">No.3422 Sazanka's hobby</a> (yukicoder contest YNUCPC Contest 2 (2026-01-11) - D問題、diff <font color="green">1007</font>)
-
-##### ★★☆
-
-- <a href="https://yukicoder.me/problems/no/2073">No.2073 Concon Substrings (Swap Version)</a> (yukicoder contest 360 (2022-09-16) - D問題、diff <font color="blue">1802</font>)
-- <a href="https://yukicoder.me/problems/no/2142">No.2142 Segment Zero</a> (yukicoder contest 370 (2022-12-02) - C問題、diff <font color="blue">1632</font>)
-- <a href="https://yukicoder.me/problems/no/2510">No.2510 Six Cube Sum Counting</a> (yukicoder contest 409 (2023-10-20) - C問題、diff <font color="yellowgreen">2219</font>)
-- <a href="https://yukicoder.me/problems/no/2566">No.2566 美しい整数列</a> (第2回緑以下コンテスト (2023-12-02) - J問題、diff <font color="blue">1612</font>)
-- <a href="https://yukicoder.me/problems/no/2684">No.2684 折々の色</a> (yukicoder contest 422 (第１回 競技プログラミング講習会作問企画コンテスト) (2024-03-20) - F問題、diff <font color="blue">1790</font>)
-- <a href="https://yukicoder.me/problems/no/3236">No.3236 累乗数大好きbot</a> (yukicoder contest 478 オムニバス (2025-08-15) - E問題、diffデータなし)
-- <a href="https://yukicoder.me/problems/no/3409">No.3409 How Many Gift Boxes?</a> (Advent Calendar Contest 2025 (2025-12-01) - P問題、diff <font color="yellowgreen">2359</font>)
-- <a href="https://yukicoder.me/problems/no/3579">No.3579 区間積逆像</a> (yukicoder contest 503 (2026-07-03) - D問題、diff <font color="blue">1738</font>)
-- <a href="https://yukicoder.me/problems/no/3716">No.3716 Keep it Integer</a> (yukicoder contest 514 (2026-09-18) - C問題、diff <font color="blue">1739</font>)
-
-##### ★★★
-
-- <a href="https://yukicoder.me/problems/no/2769">No.2769 Number of Rhombi</a> (yukicoder contest 431 (2024-05-31) - E問題、diff <font color="yellowgreen">2003</font>)
-- <a href="https://yukicoder.me/problems/no/2977">No.2977 Kth Xor Pair</a> (Advent Calendar Contest 2024 (2024-12-01) - A問題、diff <font color="blue">1928</font>)
-- <a href="https://yukicoder.me/problems/no/2989">No.2989 Fibonacci Prize</a> (Advent Calendar Contest 2024 (2024-12-01) - M問題、diff <font color="orange">2478</font>)
-- <a href="https://yukicoder.me/problems/no/3366">No.3366 Reversible Tile:Revival</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - E問題、diff <font color="orange">2604</font>)
-- <a href="https://yukicoder.me/problems/no/3410">No.3410 Happiest Art</a> (Advent Calendar Contest 2025 (2025-12-01) - Q問題、diff <font color="orange">2706</font>)
-- <a href="https://yukicoder.me/problems/no/3552">No.3552 Triangular Coloring</a> (yukicoder contest 500 (2026-05-22) - F問題、diff <font color="yellowgreen">2178</font>)
-- <a href="https://yukicoder.me/problems/no/3868">No.3868 [Cherry Anniversary 6] 30本の並木道を彩る五色の櫻</a> (Advent Calendar Contest 2026 (2026-12-01) - J問題、diffデータなし)
-
-##### ★★★☆
-
-- <a href="https://yukicoder.me/problems/no/2809">No.2809 Sort Query</a> (yukicoder contest 436 ('09 Contest 002 day1) (2024-07-12) - G問題、diff <font color="yellowgreen">2364</font>)
-- <a href="https://yukicoder.me/problems/no/2956">No.2956 Substitute with Average</a> (yukicoder contest 452 (2024-11-08) - D問題、diff <font color="yellowgreen">2386</font>)
-- <a href="https://yukicoder.me/problems/no/3239">No.3239 Omnibus</a> (yukicoder contest 478 (2025-08-15) - H問題、diffデータなし)
-- <a href="https://yukicoder.me/problems/no/3250">No.3250 最小公倍数</a> (yukicoder contest 480 (Gemini Tester) (2025-08-29) - C問題、diff <font color="yellowgreen">2253</font>)
-
-　
-<h2 id="三角形の構築">171. 三角形の構築</h2>
+<h2 id="三角形の構築">176. 三角形の構築</h2>
 
 ### 難易度統計
 
@@ -6781,7 +6846,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2253">No.2253 Ignore Subtle Differences</a> (yukicoder contest 382 (2023-03-24) - B問題、diff <font color="blue">1768</font>)
 
 　
-<h2 id="指定領域ごとの制約を排他的なタイリングに緩和">172. 指定領域ごとの制約を排他的なタイリングに緩和</h2>
+<h2 id="指定領域ごとの制約を排他的なタイリングに緩和">177. 指定領域ごとの制約を排他的なタイリングに緩和</h2>
 
 ### 難易度統計
 
@@ -6806,13 +6871,13 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3729">No.3729 I Hate Hexagonal Tiling</a> (グリッド構築24題 (2026-09-19) - I問題、diff <font color="blue">1746</font>)
 
 　
-<h2 id="小数計算を整数に帰着">173. 小数計算を整数に帰着</h2>
+<h2 id="小数計算を整数に帰着">178. 小数計算を整数に帰着</h2>
 
 ### 難易度統計
 
 「小数計算を整数に帰着」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
 - 全体: ★2.2／diff <font color="blue">1620</font>
-- 2026年: ★3／diff <font color="yellowgreen">2153</font>
+- 2026年: ★2.7／diff <font color="yellowgreen">2153</font>
 - 2025年: ★2／diff <font color="deepskyblue">1533</font>
 - 2024年: ★2.4／diff <font color="blue">1698</font>
 - 2023年: ★2／diff <font color="deepskyblue">1485</font>
@@ -6857,6 +6922,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3018">No.3018 目隠し宝探し</a> (第1回 岩井星人アンソロジープログラミングコンテスト (2025-01-25) - I問題、diff <font color="blue">1709</font>)
 - <a href="https://yukicoder.me/problems/no/3166">No.3166 [Cherry 7th Tune *] 桜の守人</a> (yukicoder contest 468 Desire for Approval ~Ash blown by the draft leads to the door to a new beginning~ (2025-05-30) - D問題、diff <font color="blue">1674</font>)
 - <a href="https://yukicoder.me/problems/no/3180">No.3180 angles sum</a> (yukicoder contest 470 (2025-06-13) - D問題、diff <font color="blue">1667</font>)
+- <a href="https://yukicoder.me/problems/no/3882">No.3882 しかっケーキ</a> (Advent Calendar Contest 2026 (2026-12-01) - O問題、diffデータなし)
 
 ##### ★★★
 
@@ -6873,7 +6939,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3400">No.3400 Nana's Plus Permutation Game (7 + 7) ÷ 7</a> (Advent Calendar Contest 2025 (2025-12-01) - G問題、diff <font color="darkgoldenrod ">3296</font>)
 
 　
-<h2 id="操作・選択を数値に翻訳">174. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#操作・選択を数値に翻訳">操作・選択を数値に翻訳</a></h2>
+<h2 id="操作・選択を数値に翻訳">179. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#操作・選択を数値に翻訳">操作・選択を数値に翻訳</a></h2>
 
 ### 難易度統計
 
@@ -6983,7 +7049,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2918">No.2918 Divide Applicants Fairly</a> (単発出題、diffデータなし)
 
 　
-<h2 id="モンテカルロ法">175. モンテカルロ法</h2>
+<h2 id="モンテカルロ法">180. モンテカルロ法</h2>
 
 ### 難易度統計
 
@@ -7008,7 +7074,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3100">No.3100 Parallel Translated</a> (yukicoder contest 464 (2025-04-11) - B問題、diff <font color="blue">1777</font>)
 
 　
-<h2 id="分割の均等化">176. 分割の均等化</h2>
+<h2 id="分割の均等化">181. 分割の均等化</h2>
 
 ### 難易度統計
 
@@ -7051,7 +7117,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3348">No.3348 Tree Balance</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - I問題、diff <font color="darkgoldenrod ">3219</font>)
 
 　
-<h2 id="多変数演算に関する条件を$2$変数に帰着">177. 多変数演算に関する条件を$2$変数に帰着</h2>
+<h2 id="多変数演算に関する条件を$2$変数に帰着">182. 多変数演算に関する条件を$2$変数に帰着</h2>
 
 ### 難易度統計
 
@@ -7076,7 +7142,77 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2442">No.2442 線形写像</a> (yukicoder contest 402 (2023-08-25) - B問題、diff <font color="blue">1714</font>)
 
 　
-<h2 id="操作・質問の全探索による操作の構築・質問決定">178. 操作・質問の全探索による操作の構築・質問決定</h2>
+<h2 id="難易度インフレ問題">183. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#難易度インフレ問題">難易度インフレ問題</a></h2>
+
+### 難易度統計
+
+「[難易度インフレ問題](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#難易度インフレ問題)」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★2.2／diff <font color="blue">1664</font>
+- 2026年: ★2.3／diff <font color="blue">1721</font>
+- 2025年: ★2.2／diff <font color="blue">1800</font>
+- 2024年: ★2.2／diff <font color="deepskyblue">1577</font>
+- 2023年: ★2.2／diff <font color="deepskyblue">1485</font>
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「[難易度インフレ問題](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#難易度インフレ問題)」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★☆
+
+- <a href="https://yukicoder.me/problems/no/2565">No.2565 はじめてのおつかい</a> (第2回緑以下コンテスト (2023-12-02) - I問題、diff <font color="green">972</font>)
+- <a href="https://yukicoder.me/problems/no/2679">No.2679 MODice</a> (yukicoder contest 422 (第１回 競技プログラミング講習会作問企画コンテスト) (2024-03-20) - A問題、diff <font color="brown">721</font>)
+- <a href="https://yukicoder.me/problems/no/2693">No.2693 Sword</a> (yukicoder contest 423 (Asakatsu Presents 3) (2024-03-22) - C問題、diff <font color="deepskyblue">1211</font>)
+- <a href="https://yukicoder.me/problems/no/2879">No.2879 Range Flip Queries</a> (yukicoder contest 445（菁々祭プログラミングコンテスト2024） (2024-09-08) - B問題、diff <font color="green">989</font>)
+- <a href="https://yukicoder.me/problems/no/2924">No.2924 <===Super Spaceship String===></a> (yukicoder contest 第3回緑以下コンテスト (2024-10-12) - F問題、diff <font color="green">1008</font>)
+- <a href="https://yukicoder.me/problems/no/2946">No.2946 Puyo</a> (yukicoder contest 451 (並木中等プログラミングコンテスト 2024) (2024-10-25) - B問題、diff <font color="deepskyblue">1235</font>)
+- <a href="https://yukicoder.me/problems/no/3178">No.3178 free sort</a> (yukicoder contest 470 (2025-06-13) - B問題、diff <font color="green">1099</font>)
+- <a href="https://yukicoder.me/problems/no/3584">No.3584 Camouflage Mole</a> (yukicoder contest 504 (2026-07-10) - A問題、diff <font color="green">831</font>)
+- <a href="https://yukicoder.me/problems/no/3656">No.3656 Game Scores and Costs</a> (MMA Contest 022 (2026-08-30) - C問題、diff <font color="green">828</font>)
+- <a href="https://yukicoder.me/problems/no/3677">No.3677 Global Checksum</a> (yukicoder contest 512 BONSAI (2026-09-04) - A問題、diff <font color="yellowgreen">2042</font>)
+- <a href="https://yukicoder.me/problems/no/3847">No.3847 Triple Balls Removal</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - A問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3889">No.3889 Mr. Bible (Easy Version)</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - B問題、diffデータなし)
+
+##### ★★
+
+- <a href="https://yukicoder.me/problems/no/2739">No.2739 Time is money</a> (CPCTF 2024 : PPC (2024-04-20) - D問題、diff <font color="blue">1695</font>)
+- <a href="https://yukicoder.me/problems/no/3134">No.3134 二分探索木</a> (yukicoder contest 466 オムニバスコンテスト (2025-05-02) - C問題、diff <font color="blue">1695</font>)
+- <a href="https://yukicoder.me/problems/no/3158">No.3158 Collect Stamps</a> (KCPC新歓杯 -Happy Birthday physics0523- (2025-05-23) - D問題、diff <font color="green">1184</font>)
+- <a href="https://yukicoder.me/problems/no/3709">No.3709 Unknown Treasure</a> (yukicoder contest 513 ゆーてぃーお誕生日コンテスト2026 (2026-09-11) - D問題、diff <font color="green">984</font>)
+- <a href="https://yukicoder.me/problems/no/3831">No.3831 01 flip</a> (yukicoder contest 525 作問ハッカソンコンテスト 004 Day1 (2026-11-27) - C問題、diffデータなし)
+
+##### ★★☆
+
+- <a href="https://yukicoder.me/problems/no/2686">No.2686 商品券の使い道</a> (yukicoder contest 422 (第１回 競技プログラミング講習会作問企画コンテスト) (2024-03-20) - H問題、diff <font color="yellowgreen">2031</font>)
+- <a href="https://yukicoder.me/problems/no/2712">No.2712 Play more!</a> (yukicoder contest 425 (MMA Contest 018) (2024-03-31) - G問題、diff <font color="blue">1749</font>)
+- <a href="https://yukicoder.me/problems/no/2780">No.2780 The Bottle Imp</a> (yukicoder contest 432 (2024-06-07) - H問題、diff <font color="deepskyblue">1542</font>)
+- <a href="https://yukicoder.me/problems/no/2857">No.2857 Div Array</a> (yukicoder contest 442 (2024-08-25) - H問題、diff <font color="blue">1891</font>)
+- <a href="https://yukicoder.me/problems/no/3087">No.3087 University Coloring</a> (yukicoder contest 463 (2025-04-04) - E問題、diff <font color="deepskyblue">1350</font>)
+- <a href="https://yukicoder.me/problems/no/3343">No.3343 Distance Sum of Large Tree</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - D問題、diff <font color="orange">2407</font>)
+- <a href="https://yukicoder.me/problems/no/3364">No.3364 Push_back Operation</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - C問題、diff <font color="blue">1874</font>)
+- <a href="https://yukicoder.me/problems/no/3695">No.3695 同室と別室</a> (チーム機能テストコンテスト (2026-09-09) - C問題、diff <font color="green">1114</font>)
+- <a href="https://yukicoder.me/problems/no/3760">No.3760 Streaming Schedule</a> (yukicoder contest 517 (2026-10-09) - D問題、diff <font color="blue">1643</font>)
+- <a href="https://yukicoder.me/problems/no/3806">No.3806 Crossword Key with Cropping (Easy)</a> (yukicoder contest 522 Crossword Contest (2026-11-14) - E問題、diff <font color="blue">1880</font>)
+- <a href="https://yukicoder.me/problems/no/3825">No.3825 Jump</a> (TSG LIVE! 17 プログラミングコンテスト (2026-11-22) - E問題、diff <font color="yellowgreen">2275</font>)
+- <a href="https://yukicoder.me/problems/no/3834">No.3834 Random K Choose On Tree</a> (yukicoder contest 525 作問ハッカソンコンテスト 004 Day1 (2026-11-27) - F問題、diffデータなし)
+
+##### ★★★
+
+- <a href="https://yukicoder.me/problems/no/2456">No.2456 Stamp Art</a> (yukicoder contest 403 (2023-09-01) - G問題、diff <font color="blue">1998</font>)
+- <a href="https://yukicoder.me/problems/no/2604">No.2604 Initial Motion</a> (yukicoder contest 414 (2024-01-12) - F問題、diff <font color="yellowgreen">2048</font>)
+- <a href="https://yukicoder.me/problems/no/2697">No.2697 Range LIS Query</a> (yukicoder contest 423 (Asakatsu Presents 3) (2024-03-22) - G問題、diff <font color="yellowgreen">2100</font>)
+- <a href="https://yukicoder.me/problems/no/2713">No.2713 Just Solitaire</a> (yukicoder contest 425 (MMA Contest 018) (2024-03-31) - H問題、diff <font color="blue">1959</font>)
+- <a href="https://yukicoder.me/problems/no/2903">No.2903 A Round-the-World Trip with the Tent</a> (yukicoder contest 448 (2024-09-27) - B問題、diff <font color="blue">1900</font>)
+- <a href="https://yukicoder.me/problems/no/3270">No.3270 No Coprime Cycles</a> (yukicoder contest 482 (2025-09-12) - D問題、diff <font color="red">2992</font>)
+- <a href="https://yukicoder.me/problems/no/3442">No.3442 Good Vertex Connectivity</a> (yukicoder contest 492 (2026-02-06) - C問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3443">No.3443 Sum of (Tree Distances)^K 1</a> (yukicoder contest 492 (2026-02-06) - D問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3746">No.3746 Swap and LIS</a> (yukicoder contest 515 (2026-09-25) - A問題、diff <font color="yellowgreen">2161</font>)
+- <a href="https://yukicoder.me/problems/no/3781">No.3781 Erase One, Gain from the Other</a> (yukicoder contest 520 (2026-10-30) - C問題、diff <font color="orange">2645</font>)
+- <a href="https://yukicoder.me/problems/no/3826">No.3826 PRiSM Net</a> (TSG LIVE! 17 プログラミングコンテスト (2026-11-22) - F問題、diff <font color="orange">2530</font>)
+- <a href="https://yukicoder.me/problems/no/3868">No.3868 [Cherry Anniversary 6] 30本の並木道を彩る五色の櫻</a> (Advent Calendar Contest 2026 (2026-12-01) - J問題、diffデータなし)
+
+　
+<h2 id="操作・質問の全探索による操作の構築・質問決定">184. 操作・質問の全探索による操作の構築・質問決定</h2>
 
 ### 難易度統計
 
@@ -7101,7 +7237,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2819">No.2819 Binary Binary-Operator</a> (yukicoder contest 438 (2024-07-26) - A問題、diff <font color="deepskyblue">1596</font>)
 
 　
-<h2 id="素数分布の密性">179. 素数分布の密性</h2>
+<h2 id="素数分布の密性">185. 素数分布の密性</h2>
 
 ### 難易度統計
 
@@ -7126,7 +7262,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3485">No.3485 Find 495-like Number</a> (yukicoder contest 495 (2026-03-27) - E問題、diff <font color="blue">1801</font>)
 
 　
-<h2 id="等差数列との内積計算">180. 等差数列との内積計算</h2>
+<h2 id="等差数列との内積計算">186. 等差数列との内積計算</h2>
 
 ### 難易度統計
 
@@ -7151,7 +7287,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3377">No.3377 Sigma Index × A Problems</a> (yukicoder contest 489 (2025-11-21) - F問題、diff <font color="orange">2516</font>)
 
 　
-<h2 id="GCDによるLCM計算">181. GCDによるLCM計算</h2>
+<h2 id="GCDによるLCM計算">187. GCDによるLCM計算</h2>
 
 ### 難易度統計
 
@@ -7192,7 +7328,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3396">No.3396 ChRisTmas memory</a> (Advent Calendar Contest 2025 (2025-12-01) - C問題、diff <font color="red">2872</font>)
 
 　
-<h2 id="剰余計算を桁の線形和に帰着">182. 剰余計算を桁の線形和に帰着</h2>
+<h2 id="剰余計算を桁の線形和に帰着">188. 剰余計算を桁の線形和に帰着</h2>
 
 ### 難易度統計
 
@@ -7217,7 +7353,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2699">No.2699 Simple Math (Returned)</a> (yukicoder contest 424 (2024-03-29) - A問題、diff <font color="deepskyblue">1276</font>)
 
 　
-<h2 id="高階差分">183. 高階差分</h2>
+<h2 id="高階差分">189. 高階差分</h2>
 
 ### 難易度統計
 
@@ -7242,7 +7378,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2662">No.2662 Installing Cell Towers</a> (単発出題、diffデータなし)
 
 　
-<h2 id="小さいケースに帰着">184. 小さいケースに帰着</h2>
+<h2 id="小さいケースに帰着">190. 小さいケースに帰着</h2>
 
 ### 難易度統計
 
@@ -7267,7 +7403,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3271">No.3271 PQ Dot Product</a> (yukicoder contest 482 (2025-09-12) - E問題、diff <font color="red">2992</font>)
 
 　
-<h2 id="先頭・末尾削除更新">185. 先頭・末尾削除更新</h2>
+<h2 id="先頭・末尾削除更新">191. 先頭・末尾削除更新</h2>
 
 ### 難易度統計
 
@@ -7292,7 +7428,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3565">No.3565 Take from Excluded</a> (yukicoder contest 501 (2026-06-05) - A問題、diff <font color="orange">2453</font>)
 
 　
-<h2 id="門松列DP">186. 門松列DP</h2>
+<h2 id="門松列DP">192. 門松列DP</h2>
 
 ### 難易度統計
 
@@ -7321,7 +7457,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2943">No.2943 Sigma String of String Score Problem</a> (yukicoder contest 450 (2024-10-18) - G問題、diff <font color="blue">1957</font>)
 
 　
-<h2 id="解説なし問題">187. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#解説なし問題">解説なし問題</a></h2>
+<h2 id="解説なし問題">193. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#解説なし問題">解説なし問題</a></h2>
 
 ### 難易度統計
 
@@ -7351,7 +7487,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2476">No.2476 Knight Game</a> (Japan Alumni Group Summer Camp 2023 Day 2 (2023-09-17) - J問題、diffデータなし)
 
 　
-<h2 id="区間選択ナップサック最適化">188. 区間選択ナップサック最適化</h2>
+<h2 id="区間選択ナップサック最適化">194. 区間選択ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -7386,7 +7522,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3604">No.3604 Min of Max of Div of Sum</a> (yukicoder contest 507 オムニバス (2026-07-31) - B問題、diff <font color="blue">1707</font>)
 
 　
-<h2 id="あみだくじと置換の対応">189. あみだくじと置換の対応</h2>
+<h2 id="あみだくじと置換の対応">195. あみだくじと置換の対応</h2>
 
 ### 難易度統計
 
@@ -7416,7 +7552,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2690">No.2690 A present from B (Hard)</a> (単発出題、diffデータなし)
 
 　
-<h2 id="サンプルに帰着">190. サンプルに帰着</h2>
+<h2 id="サンプルに帰着">196. サンプルに帰着</h2>
 
 ### 難易度統計
 
@@ -7457,7 +7593,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2973">No.2973 シュニレルマン積分入門</a> (yukicoder contest 454 (2024-11-29) - E問題、diff <font color="orange">2567</font>)
 
 　
-<h2 id="最長歩道計算">191. 最長歩道計算</h2>
+<h2 id="最長歩道計算">197. 最長歩道計算</h2>
 
 ### 難易度統計
 
@@ -7485,7 +7621,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3660">No.3660 LIS on Tree</a> (MMA Contest 022 (2026-08-30) - G問題、diff <font color="green">1119</font>)
 
 　
-<h2 id="中間値の定理">192. 中間値の定理</h2>
+<h2 id="中間値の定理">198. 中間値の定理</h2>
 
 ### 難易度統計
 
@@ -7516,7 +7652,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2903">No.2903 A Round-the-World Trip with the Tent</a> (yukicoder contest 448 (2024-09-27) - B問題、diff <font color="blue">1900</font>)
 
 　
-<h2 id="重複選択可ナップサック最適化">193. 重複選択可ナップサック最適化</h2>
+<h2 id="重複選択可ナップサック最適化">199. 重複選択可ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -7555,7 +7691,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3400">No.3400 Nana's Plus Permutation Game (7 + 7) ÷ 7</a> (Advent Calendar Contest 2025 (2025-12-01) - G問題、diff <font color="darkgoldenrod ">3296</font>)
 
 　
-<h2 id="整数の構築">194. 整数の構築</h2>
+<h2 id="整数の構築">200. 整数の構築</h2>
 
 ### 難易度統計
 
@@ -7583,7 +7719,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3548">No.3548 SigMax Digits (Construction ver.)</a> (yukicoder contest 500 (2026-05-22) - B問題、diff <font color="blue">1650</font>)
 
 　
-<h2 id="setprecision・format">195. setprecision・format</h2>
+<h2 id="setprecision・format">201. setprecision・format</h2>
 
 ### 難易度統計
 
@@ -7612,7 +7748,86 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2831">No.2831 Cos Bomb Crasher</a> (yukicoder contest 439 (2024-08-02) - E問題、diff <font color="red">3143</font>)
 
 　
-<h2 id="分割の均等化・一極化による凸関数の和や積の最適化">196. 分割の均等化・一極化による凸関数の和や積の最適化</h2>
+<h2 id="連想配列">202. 連想配列</h2>
+
+### 難易度統計
+
+「連想配列」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★2.3／diff <font color="deepskyblue">1581</font>
+- 2026年: ★2.3／diff <font color="deepskyblue">1430</font>
+- 2025年: ★2.5／diff <font color="blue">1877</font>
+- 2024年: ★2.3／diff <font color="deepskyblue">1500</font>
+- 2023年: ★2.1／diff <font color="blue">1664</font>
+- 2022年: ★2.1／diff <font color="deepskyblue">1339</font>
+
+### レベル別問題一覧
+
+「連想配列」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★
+
+- <a href="https://yukicoder.me/problems/no/2707">No.2707 Bag of Words Encryption</a> (yukicoder contest 425 (MMA Contest 018) (2024-03-31) - B問題、diff <font color="gray">217</font>)
+- <a href="https://yukicoder.me/problems/no/2714">No.2714 Amaou</a> (yukicoder contest 426 (2024-04-05) - A問題、diff <font color="brown">595</font>)
+- <a href="https://yukicoder.me/problems/no/2778">No.2778 Is there Same letter?</a> (yukicoder contest 432 (2024-06-07) - F問題、diff <font color="gray">314</font>)
+
+##### ★☆
+
+- <a href="https://yukicoder.me/problems/no/2153">No.2153 何コーダーが何人？</a> (yukicoder contest 371 (Asakatsu Presents) (2022-12-09) - A問題、diff <font color="brown">566</font>)
+- <a href="https://yukicoder.me/problems/no/2590">No.2590 100000 Days of Christmas</a> (Advent Calendar Contest 2023 (2023-12-01) - R問題、diff <font color="yellowgreen">2185</font>)
+- <a href="https://yukicoder.me/problems/no/3197">No.3197 Frequency Counter</a> (yukicoder contest 473 第1回 生成AI作問コンテスト (2025-07-11) - C問題、diff <font color="brown">621</font>)
+- <a href="https://yukicoder.me/problems/no/3456">No.3456 Common Difference is D</a> (MMA Contest 021 (2026-02-28) - D問題、diff <font color="brown">700</font>)
+- <a href="https://yukicoder.me/problems/no/3576">No.3576 写像判定</a> (yukicoder contest 503 (2026-07-03) - A問題、diff <font color="deepskyblue">1264</font>)
+- <a href="https://yukicoder.me/problems/no/3641">No.3641 OHO SHI KA TSU（Waiting ver.）</a> (Paken新入生コンday2 (2026-08-25) - E問題、diff <font color="deepskyblue">1299</font>)
+- <a href="https://yukicoder.me/problems/no/3794">No.3794 Super Chat</a> (yukicoder contest 523 オムニバス (2026-11-13) - A問題、diff <font color="deepskyblue">1518</font>)
+
+##### ★★
+
+- <a href="https://yukicoder.me/problems/no/2090">No.2090 否定論理積と充足可能性</a> (yukicoder contest 362 (2022-09-30) - E問題、diff <font color="deepskyblue">1358</font>)
+- <a href="https://yukicoder.me/problems/no/2195">No.2195 AND Set</a> (yukicoder contest 374 (2023-01-20) - B問題、diff <font color="green">1093</font>)
+- <a href="https://yukicoder.me/problems/no/2517">No.2517 Right Triangles on Circle</a> (yukicoder contest 410 (2023-10-27) - C問題、diff <font color="deepskyblue">1212</font>)
+- <a href="https://yukicoder.me/problems/no/2715">No.2715 Unique Chimatagram</a> (yukicoder contest 426 (2024-04-05) - B問題、diff <font color="deepskyblue">1482</font>)
+- <a href="https://yukicoder.me/problems/no/2779">No.2779 Don't make Pair</a> (yukicoder contest 432 (2024-06-07) - G問題、diff <font color="green">951</font>)
+- <a href="https://yukicoder.me/problems/no/3134">No.3134 二分探索木</a> (yukicoder contest 466 オムニバスコンテスト (2025-05-02) - C問題、diff <font color="blue">1695</font>)
+- <a href="https://yukicoder.me/problems/no/3204">No.3204 Permuted Integer</a> (yukicoder contest 474 (2025-07-18) - B問題、diff <font color="green">1133</font>)
+- <a href="https://yukicoder.me/problems/no/3340">No.3340 Simple Graph Game</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - A問題、diff <font color="blue">1939</font>)
+- <a href="https://yukicoder.me/problems/no/3390">No.3390 Public or Private</a> (yukicoder contest 490 (2025-11-28) - D問題、diff <font color="deepskyblue">1585</font>)
+- <a href="https://yukicoder.me/problems/no/3422">No.3422 Sazanka's hobby</a> (yukicoder contest YNUCPC Contest 2 (2026-01-11) - D問題、diff <font color="green">1007</font>)
+
+##### ★★☆
+
+- <a href="https://yukicoder.me/problems/no/2073">No.2073 Concon Substrings (Swap Version)</a> (yukicoder contest 360 (2022-09-16) - D問題、diff <font color="blue">1802</font>)
+- <a href="https://yukicoder.me/problems/no/2142">No.2142 Segment Zero</a> (yukicoder contest 370 (2022-12-02) - C問題、diff <font color="blue">1632</font>)
+- <a href="https://yukicoder.me/problems/no/2510">No.2510 Six Cube Sum Counting</a> (yukicoder contest 409 (2023-10-20) - C問題、diff <font color="yellowgreen">2219</font>)
+- <a href="https://yukicoder.me/problems/no/2566">No.2566 美しい整数列</a> (第2回緑以下コンテスト (2023-12-02) - J問題、diff <font color="blue">1612</font>)
+- <a href="https://yukicoder.me/problems/no/2684">No.2684 折々の色</a> (yukicoder contest 422 (第１回 競技プログラミング講習会作問企画コンテスト) (2024-03-20) - F問題、diff <font color="blue">1790</font>)
+- <a href="https://yukicoder.me/problems/no/3236">No.3236 累乗数大好きbot</a> (yukicoder contest 478 オムニバス (2025-08-15) - E問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3409">No.3409 How Many Gift Boxes?</a> (Advent Calendar Contest 2025 (2025-12-01) - P問題、diff <font color="yellowgreen">2359</font>)
+- <a href="https://yukicoder.me/problems/no/3579">No.3579 区間積逆像</a> (yukicoder contest 503 (2026-07-03) - D問題、diff <font color="blue">1738</font>)
+- <a href="https://yukicoder.me/problems/no/3716">No.3716 Keep it Integer</a> (yukicoder contest 514 (2026-09-18) - C問題、diff <font color="blue">1739</font>)
+
+##### ★★★
+
+- <a href="https://yukicoder.me/problems/no/2769">No.2769 Number of Rhombi</a> (yukicoder contest 431 (2024-05-31) - E問題、diff <font color="yellowgreen">2003</font>)
+- <a href="https://yukicoder.me/problems/no/2977">No.2977 Kth Xor Pair</a> (Advent Calendar Contest 2024 (2024-12-01) - A問題、diff <font color="blue">1928</font>)
+- <a href="https://yukicoder.me/problems/no/2989">No.2989 Fibonacci Prize</a> (Advent Calendar Contest 2024 (2024-12-01) - M問題、diff <font color="orange">2478</font>)
+- <a href="https://yukicoder.me/problems/no/3366">No.3366 Reversible Tile:Revival</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - E問題、diff <font color="orange">2604</font>)
+- <a href="https://yukicoder.me/problems/no/3410">No.3410 Happiest Art</a> (Advent Calendar Contest 2025 (2025-12-01) - Q問題、diff <font color="orange">2706</font>)
+- <a href="https://yukicoder.me/problems/no/3552">No.3552 Triangular Coloring</a> (yukicoder contest 500 (2026-05-22) - F問題、diff <font color="yellowgreen">2178</font>)
+- <a href="https://yukicoder.me/problems/no/3868">No.3868 [Cherry Anniversary 6] 30本の並木道を彩る五色の櫻</a> (Advent Calendar Contest 2026 (2026-12-01) - J問題、diffデータなし)
+
+##### ★★★☆
+
+- <a href="https://yukicoder.me/problems/no/2809">No.2809 Sort Query</a> (yukicoder contest 436 ('09 Contest 002 day1) (2024-07-12) - G問題、diff <font color="yellowgreen">2364</font>)
+- <a href="https://yukicoder.me/problems/no/2956">No.2956 Substitute with Average</a> (yukicoder contest 452 (2024-11-08) - D問題、diff <font color="yellowgreen">2386</font>)
+- <a href="https://yukicoder.me/problems/no/3239">No.3239 Omnibus</a> (yukicoder contest 478 (2025-08-15) - H問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3250">No.3250 最小公倍数</a> (yukicoder contest 480 (Gemini Tester) (2025-08-29) - C問題、diff <font color="yellowgreen">2253</font>)
+
+##### ★★★★
+
+- <a href="https://yukicoder.me/problems/no/3884">No.3884 連立部分和充足問題</a> (Advent Calendar Contest 2026 (2026-12-01) - Q問題、diffデータなし)
+
+　
+<h2 id="分割の均等化・一極化による凸関数の和や積の最適化">203. 分割の均等化・一極化による凸関数の和や積の最適化</h2>
 
 ### 難易度統計
 
@@ -7649,7 +7864,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3585">No.3585 Make Ends Meet (Easy)</a> (yukicoder contest 504 (2026-07-10) - B問題、diff <font color="blue">1834</font>)
 
 　
-<h2 id="余事象に注目">197. 余事象に注目</h2>
+<h2 id="余事象に注目">204. 余事象に注目</h2>
 
 ### 難易度統計
 
@@ -7700,7 +7915,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3313">No.3313 Matryoshka</a> (yukicoder contest 486 オムニバス (2025-10-24) - F問題、diff <font color="yellowgreen">2308</font>)
 
 　
-<h2 id="単調関数の緩和計算">198. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#単調関数の緩和計算">単調関数の緩和計算</a></h2>
+<h2 id="単調関数の緩和計算">205. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#単調関数の緩和計算">単調関数の緩和計算</a></h2>
 
 ### 難易度統計
 
@@ -7730,7 +7945,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3269">No.3269 Leq-K Partition</a> (yukicoder contest 482 (2025-09-12) - C問題、diff <font color="orange">2412</font>)
 
 　
-<h2 id="bool値の充足可能性判定">199. bool値の充足可能性判定</h2>
+<h2 id="bool値の充足可能性判定">206. bool値の充足可能性判定</h2>
 
 ### 難易度統計
 
@@ -7765,7 +7980,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3031">No.3031 曲面の向き付け</a> (yukicoder contest 457 (2025-02-21) - E問題、diff <font color="blue">1985</font>)
 
 　
-<h2 id="巡回置換表示">200. 巡回置換表示</h2>
+<h2 id="巡回置換表示">207. 巡回置換表示</h2>
 
 ### 難易度統計
 
@@ -7810,7 +8025,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3798">No.3798 algo to goal</a> (yukicoder contest 523 オムニバス (2026-11-13) - E問題、diff <font color="blue">1811</font>)
 
 　
-<h2 id="貪欲法">201. 貪欲法</h2>
+<h2 id="貪欲法">208. 貪欲法</h2>
 
 ### 難易度統計
 
@@ -7875,6 +8090,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3512">No.3512 moesode</a> (yukicoder contest 497 聖光学院プログラミングコンテスト2026 day1 (2026-04-24) - B問題、diff <font color="deepskyblue">1505</font>)
 - <a href="https://yukicoder.me/problems/no/3558">No.3558 Dominoes, Black and White</a> (KCPC新歓杯2026 (2026-05-29) - D問題、diff <font color="blue">1683</font>)
 - <a href="https://yukicoder.me/problems/no/3622">No.3622 Perfect Matching of Crab</a> (yukicoder contest 509 (2026-08-14) - A問題、diff <font color="green">825</font>)
+- <a href="https://yukicoder.me/problems/no/3890">No.3890 Tackle and Warped Wall</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - C問題、diffデータなし)
 
 ##### ★★☆
 
@@ -7940,7 +8156,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2987">No.2987 Colorful University of Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - K問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="可逆変形による変形可能性を代表元の比較に帰着">202. 可逆変形による変形可能性を代表元の比較に帰着</h2>
+<h2 id="可逆変形による変形可能性を代表元の比較に帰着">209. 可逆変形による変形可能性を代表元の比較に帰着</h2>
 
 ### 難易度統計
 
@@ -7985,7 +8201,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3426">No.3426 Mod K Graph Increments (Hard)</a> (yukicoder contest YNUCPC Contest 2 (2026-01-11) - H問題、diff <font color="yellowgreen">2054</font>)
 
 　
-<h2 id="配列の構築">203. 配列の構築</h2>
+<h2 id="配列の構築">210. 配列の構築</h2>
 
 ### 難易度統計
 
@@ -8011,7 +8227,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3629">No.3629 Maximize Subsequense Mex</a> (yukicoder contest 509 (2026-08-14) - H問題、diff <font color="yellowgreen">2162</font>)
 
 　
-<h2 id="非自明な全探索">204. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#非自明な全探索">非自明な全探索</a></h2>
+<h2 id="非自明な全探索">211. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#非自明な全探索">非自明な全探索</a></h2>
 
 ### 難易度統計
 
@@ -8163,6 +8379,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3727">No.3727 Garden Master</a> (グリッド構築24題 (2026-09-19) - G問題、diff <font color="blue">1792</font>)
 - <a href="https://yukicoder.me/problems/no/3776">No.3776 Magic Square of Product</a> (yukicoder contest 519 (2026-10-23) - D問題、diff <font color="blue">1658</font>)
 - <a href="https://yukicoder.me/problems/no/3850">No.3850 作門ハッカソン</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - D問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3892">No.3892 Cliff Dimension</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - E問題、diffデータなし)
 
 ##### ★★★
 
@@ -8220,7 +8437,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2918">No.2918 Divide Applicants Fairly</a> (単発出題、diffデータなし)
 
 　
-<h2 id="累積積による冪乗・階乗計算">205. 累積積による冪乗・階乗計算</h2>
+<h2 id="累積積による冪乗・階乗計算">212. 累積積による冪乗・階乗計算</h2>
 
 ### 難易度統計
 
@@ -8326,75 +8543,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3852">No.3852 Partition into 2-edge paths</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - F問題、diffデータなし)
 
 　
-<h2 id="難易度インフレ問題">206. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#難易度インフレ問題">難易度インフレ問題</a></h2>
-
-### 難易度統計
-
-「[難易度インフレ問題](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#難易度インフレ問題)」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★2.3／diff <font color="blue">1652</font>
-- 2026年: ★2.4／diff <font color="blue">1689</font>
-- 2025年: ★2.2／diff <font color="blue">1800</font>
-- 2024年: ★2.2／diff <font color="deepskyblue">1577</font>
-- 2023年: ★2.2／diff <font color="deepskyblue">1485</font>
-- 2022年: ★データなし／diffデータなし
-
-### レベル別問題一覧
-
-「[難易度インフレ問題](https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#難易度インフレ問題)」を主たる解法に含む問題のレベルごとの一覧です。
-
-##### ★☆
-
-- <a href="https://yukicoder.me/problems/no/2565">No.2565 はじめてのおつかい</a> (第2回緑以下コンテスト (2023-12-02) - I問題、diff <font color="green">972</font>)
-- <a href="https://yukicoder.me/problems/no/2679">No.2679 MODice</a> (yukicoder contest 422 (第１回 競技プログラミング講習会作問企画コンテスト) (2024-03-20) - A問題、diff <font color="brown">721</font>)
-- <a href="https://yukicoder.me/problems/no/2693">No.2693 Sword</a> (yukicoder contest 423 (Asakatsu Presents 3) (2024-03-22) - C問題、diff <font color="deepskyblue">1211</font>)
-- <a href="https://yukicoder.me/problems/no/2879">No.2879 Range Flip Queries</a> (yukicoder contest 445（菁々祭プログラミングコンテスト2024） (2024-09-08) - B問題、diff <font color="green">989</font>)
-- <a href="https://yukicoder.me/problems/no/2924">No.2924 <===Super Spaceship String===></a> (yukicoder contest 第3回緑以下コンテスト (2024-10-12) - F問題、diff <font color="green">1008</font>)
-- <a href="https://yukicoder.me/problems/no/2946">No.2946 Puyo</a> (yukicoder contest 451 (並木中等プログラミングコンテスト 2024) (2024-10-25) - B問題、diff <font color="deepskyblue">1235</font>)
-- <a href="https://yukicoder.me/problems/no/3178">No.3178 free sort</a> (yukicoder contest 470 (2025-06-13) - B問題、diff <font color="green">1099</font>)
-- <a href="https://yukicoder.me/problems/no/3584">No.3584 Camouflage Mole</a> (yukicoder contest 504 (2026-07-10) - A問題、diff <font color="green">831</font>)
-- <a href="https://yukicoder.me/problems/no/3656">No.3656 Game Scores and Costs</a> (MMA Contest 022 (2026-08-30) - C問題、diff <font color="green">828</font>)
-- <a href="https://yukicoder.me/problems/no/3847">No.3847 Triple Balls Removal</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - A問題、diffデータなし)
-
-##### ★★
-
-- <a href="https://yukicoder.me/problems/no/2739">No.2739 Time is money</a> (CPCTF 2024 : PPC (2024-04-20) - D問題、diff <font color="blue">1695</font>)
-- <a href="https://yukicoder.me/problems/no/3134">No.3134 二分探索木</a> (yukicoder contest 466 オムニバスコンテスト (2025-05-02) - C問題、diff <font color="blue">1695</font>)
-- <a href="https://yukicoder.me/problems/no/3158">No.3158 Collect Stamps</a> (KCPC新歓杯 -Happy Birthday physics0523- (2025-05-23) - D問題、diff <font color="green">1184</font>)
-- <a href="https://yukicoder.me/problems/no/3709">No.3709 Unknown Treasure</a> (yukicoder contest 513 ゆーてぃーお誕生日コンテスト2026 (2026-09-11) - D問題、diff <font color="green">984</font>)
-- <a href="https://yukicoder.me/problems/no/3831">No.3831 01 flip</a> (yukicoder contest 525 作問ハッカソンコンテスト 004 Day1 (2026-11-27) - C問題、diffデータなし)
-
-##### ★★☆
-
-- <a href="https://yukicoder.me/problems/no/2686">No.2686 商品券の使い道</a> (yukicoder contest 422 (第１回 競技プログラミング講習会作問企画コンテスト) (2024-03-20) - H問題、diff <font color="yellowgreen">2031</font>)
-- <a href="https://yukicoder.me/problems/no/2712">No.2712 Play more!</a> (yukicoder contest 425 (MMA Contest 018) (2024-03-31) - G問題、diff <font color="blue">1749</font>)
-- <a href="https://yukicoder.me/problems/no/2780">No.2780 The Bottle Imp</a> (yukicoder contest 432 (2024-06-07) - H問題、diff <font color="deepskyblue">1542</font>)
-- <a href="https://yukicoder.me/problems/no/2857">No.2857 Div Array</a> (yukicoder contest 442 (2024-08-25) - H問題、diff <font color="blue">1891</font>)
-- <a href="https://yukicoder.me/problems/no/3087">No.3087 University Coloring</a> (yukicoder contest 463 (2025-04-04) - E問題、diff <font color="deepskyblue">1350</font>)
-- <a href="https://yukicoder.me/problems/no/3343">No.3343 Distance Sum of Large Tree</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - D問題、diff <font color="orange">2407</font>)
-- <a href="https://yukicoder.me/problems/no/3364">No.3364 Push_back Operation</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - C問題、diff <font color="blue">1874</font>)
-- <a href="https://yukicoder.me/problems/no/3695">No.3695 同室と別室</a> (チーム機能テストコンテスト (2026-09-09) - C問題、diff <font color="green">1114</font>)
-- <a href="https://yukicoder.me/problems/no/3760">No.3760 Streaming Schedule</a> (yukicoder contest 517 (2026-10-09) - D問題、diff <font color="blue">1643</font>)
-- <a href="https://yukicoder.me/problems/no/3806">No.3806 Crossword Key with Cropping (Easy)</a> (yukicoder contest 522 Crossword Contest (2026-11-14) - E問題、diff <font color="blue">1880</font>)
-- <a href="https://yukicoder.me/problems/no/3825">No.3825 Jump</a> (TSG LIVE! 17 プログラミングコンテスト (2026-11-22) - E問題、diff <font color="yellowgreen">2275</font>)
-- <a href="https://yukicoder.me/problems/no/3834">No.3834 Random K Choose On Tree</a> (yukicoder contest 525 作問ハッカソンコンテスト 004 Day1 (2026-11-27) - F問題、diffデータなし)
-
-##### ★★★
-
-- <a href="https://yukicoder.me/problems/no/2456">No.2456 Stamp Art</a> (yukicoder contest 403 (2023-09-01) - G問題、diff <font color="blue">1998</font>)
-- <a href="https://yukicoder.me/problems/no/2604">No.2604 Initial Motion</a> (yukicoder contest 414 (2024-01-12) - F問題、diff <font color="yellowgreen">2048</font>)
-- <a href="https://yukicoder.me/problems/no/2697">No.2697 Range LIS Query</a> (yukicoder contest 423 (Asakatsu Presents 3) (2024-03-22) - G問題、diff <font color="yellowgreen">2100</font>)
-- <a href="https://yukicoder.me/problems/no/2713">No.2713 Just Solitaire</a> (yukicoder contest 425 (MMA Contest 018) (2024-03-31) - H問題、diff <font color="blue">1959</font>)
-- <a href="https://yukicoder.me/problems/no/2903">No.2903 A Round-the-World Trip with the Tent</a> (yukicoder contest 448 (2024-09-27) - B問題、diff <font color="blue">1900</font>)
-- <a href="https://yukicoder.me/problems/no/3270">No.3270 No Coprime Cycles</a> (yukicoder contest 482 (2025-09-12) - D問題、diff <font color="red">2992</font>)
-- <a href="https://yukicoder.me/problems/no/3442">No.3442 Good Vertex Connectivity</a> (yukicoder contest 492 (2026-02-06) - C問題、diffデータなし)
-- <a href="https://yukicoder.me/problems/no/3443">No.3443 Sum of (Tree Distances)^K 1</a> (yukicoder contest 492 (2026-02-06) - D問題、diffデータなし)
-- <a href="https://yukicoder.me/problems/no/3746">No.3746 Swap and LIS</a> (yukicoder contest 515 (2026-09-25) - A問題、diff <font color="yellowgreen">2161</font>)
-- <a href="https://yukicoder.me/problems/no/3781">No.3781 Erase One, Gain from the Other</a> (yukicoder contest 520 (2026-10-30) - C問題、diff <font color="orange">2645</font>)
-- <a href="https://yukicoder.me/problems/no/3826">No.3826 PRiSM Net</a> (TSG LIVE! 17 プログラミングコンテスト (2026-11-22) - F問題、diff <font color="orange">2530</font>)
-- <a href="https://yukicoder.me/problems/no/3868">No.3868 [Cherry Anniversary 6] 30本の並木道を彩る五色の櫻</a> (Advent Calendar Contest 2026 (2026-12-01) - J問題、diffデータなし)
-
-　
-<h2 id="グラフの構築">207. グラフの構築</h2>
+<h2 id="グラフの構築">213. グラフの構築</h2>
 
 ### 難易度統計
 
@@ -8440,7 +8589,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2998">No.2998 Rainbow Christmas Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - V問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="始切片選択ナップサック最適化">208. 始切片選択ナップサック最適化</h2>
+<h2 id="始切片選択ナップサック最適化">214. 始切片選択ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -8466,7 +8615,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2746">No.2746 Bicolor Pyramid</a> (CPCTF 2024 : PPC (2024-04-20) - K問題、diff <font color="orange">2423</font>)
 
 　
-<h2 id="サンプルから推測">209. サンプルから推測</h2>
+<h2 id="サンプルから推測">215. サンプルから推測</h2>
 
 ### 難易度統計
 
@@ -8509,7 +8658,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2837">No.2837 Flip Triomino</a> (yukicoder contest 440 (2024-08-09) - C問題、diff <font color="yellowgreen">2099</font>)
 
 　
-<h2 id="連長圧縮">210. 連長圧縮</h2>
+<h2 id="連長圧縮">216. 連長圧縮</h2>
 
 ### 難易度統計
 
@@ -8544,7 +8693,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3854">No.3854 Range Update after Range Frequency</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - H問題、diffデータなし)
 
 　
-<h2 id="対称群の構造に注目">211. 対称群の構造に注目</h2>
+<h2 id="対称群の構造に注目">217. 対称群の構造に注目</h2>
 
 ### 難易度統計
 
@@ -8594,7 +8743,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3798">No.3798 algo to goal</a> (yukicoder contest 523 オムニバス (2026-11-13) - E問題、diff <font color="blue">1811</font>)
 
 　
-<h2 id="入れ子の深さを記録する走査">212. 入れ子の深さを記録する走査</h2>
+<h2 id="入れ子の深さを記録する走査">218. 入れ子の深さを記録する走査</h2>
 
 ### 難易度統計
 
@@ -8639,7 +8788,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3148">No.3148 Min-Cost Destruction of Parentheses</a> (yukicoder contest 467 (2025-05-16) - I問題、diff <font color="orange">2565</font>)
 
 　
-<h2 id="二・多項係数を組み合わせに翻訳">213. 二・多項係数を組み合わせに翻訳</h2>
+<h2 id="二・多項係数を組み合わせに翻訳">219. 二・多項係数を組み合わせに翻訳</h2>
 
 ### 難易度統計
 
@@ -8665,7 +8814,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2616">No.2616 中央番目の中央値</a> (yukicoder contest 416 (2024-01-26) - C問題、diff <font color="yellowgreen">2143</font>)
 
 　
-<h2 id="整数のリアクティブによる特定">214. 整数のリアクティブによる特定</h2>
+<h2 id="整数のリアクティブによる特定">220. 整数のリアクティブによる特定</h2>
 
 ### 難易度統計
 
@@ -8707,7 +8856,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3522">No.3522 冪乗乗</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - E問題、diff <font color="yellowgreen">2111</font>)
 
 　
-<h2 id="累積積">215. 累積積</h2>
+<h2 id="累積積">221. 累積積</h2>
 
 ### 難易度統計
 
@@ -8733,7 +8882,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3579">No.3579 区間積逆像</a> (yukicoder contest 503 (2026-07-03) - D問題、diff <font color="blue">1738</font>)
 
 　
-<h2 id="ルジャンドルの公式">216. ルジャンドルの公式</h2>
+<h2 id="ルジャンドルの公式">222. ルジャンドルの公式</h2>
 
 ### 難易度統計
 
@@ -8763,7 +8912,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2902">No.2902 ZERO!!</a> (yukicoder contest 448 (2024-09-27) - A問題、diff <font color="deepskyblue">1406</font>)
 
 　
-<h2 id="小数型">217. 小数型</h2>
+<h2 id="小数型">223. 小数型</h2>
 
 ### 難易度統計
 
@@ -8804,6 +8953,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2462">No.2462 七人カノン</a> (yukicoder contest 404 (2023-09-08) - C問題、diff <font color="deepskyblue">1358</font>)
 - <a href="https://yukicoder.me/problems/no/3344">No.3344 Common Tangent Line</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - E問題、diff <font color="orange">2509</font>)
 - <a href="https://yukicoder.me/problems/no/3483">No.3483 A Forbidden Fruit</a> (yukicoder contest 495 (2026-03-27) - C問題、diff <font color="blue">1914</font>)
+- <a href="https://yukicoder.me/problems/no/3882">No.3882 しかっケーキ</a> (Advent Calendar Contest 2026 (2026-12-01) - O問題、diffデータなし)
 
 ##### ★★★
 
@@ -8821,7 +8971,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2447">No.2447 行列累乗根</a> (yukicoder contest 402 (2023-08-25) - G問題、diff <font color="red">3053</font>)
 
 　
-<h2 id="左右から走査">218. 左右から走査</h2>
+<h2 id="左右から走査">224. 左右から走査</h2>
 
 ### 難易度統計
 
@@ -8858,7 +9008,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3604">No.3604 Min of Max of Div of Sum</a> (yukicoder contest 507 オムニバス (2026-07-31) - B問題、diff <font color="blue">1707</font>)
 
 　
-<h2 id="01列・部分集合の構築">219. 01列・部分集合の構築</h2>
+<h2 id="01列・部分集合の構築">225. 01列・部分集合の構築</h2>
 
 ### 難易度統計
 
@@ -8888,7 +9038,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2900">No.2900 Star Divine</a> (yukicoder contest 447 オムニバス (2024-09-20) - G問題、diff <font color="orange">2799</font>)
 
 　
-<h2 id="多次元の最適化を一次元の最適化に帰着">220. 多次元の最適化を一次元の最適化に帰着</h2>
+<h2 id="多次元の最適化を一次元の最適化に帰着">226. 多次元の最適化を一次元の最適化に帰着</h2>
 
 ### 難易度統計
 
@@ -8914,7 +9064,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2962">No.2962 Sum Bomb Bomber</a> (yukicoder contest 453 (2024-11-16) - C問題、diff <font color="deepskyblue">1579</font>)
 
 　
-<h2 id="連立一次不等式の解の構築">221. 連立一次不等式の解の構築</h2>
+<h2 id="連立一次不等式の解の構築">227. 連立一次不等式の解の構築</h2>
 
 ### 難易度統計
 
@@ -8940,7 +9090,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3438">No.3438 [Cherry 8th Tune D] 競プロは向いてない</a> (yukicoder contest 491 Go on Back!! (2026-01-23) - F問題、diff <font color="yellowgreen">2343</font>)
 
 　
-<h2 id="可負価値ナップサック最適化">222. 可負価値ナップサック最適化</h2>
+<h2 id="可負価値ナップサック最適化">228. 可負価値ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -8971,7 +9121,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3604">No.3604 Min of Max of Div of Sum</a> (yukicoder contest 507 オムニバス (2026-07-31) - B問題、diff <font color="blue">1707</font>)
 
 　
-<h2 id="bitごとに計算">223. bitごとに計算</h2>
+<h2 id="bitごとに計算">229. bitごとに計算</h2>
 
 ### 難易度統計
 
@@ -9011,6 +9161,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3473">No.3473 AtCoder < CMS</a> (yukicoder contest 494 オムニバス (2026-03-20) - A問題、diff <font color="blue">1674</font>)
 - <a href="https://yukicoder.me/problems/no/3528">No.3528 Happy XOR Candy</a> (yukicoder contest 聖光学院プログラミングコンテスト2026 day2 (2026-05-04) - C問題、diff <font color="deepskyblue">1453</font>)
 - <a href="https://yukicoder.me/problems/no/3662">No.3662 yuu Hates Sigma Problem</a> (MMA Contest 022 (2026-08-30) - I問題、diff <font color="green">1055</font>)
+- <a href="https://yukicoder.me/problems/no/3893">No.3893 Technique, Bit by Bit</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - F問題、diffデータなし)
 
 ##### ★★★
 
@@ -9027,13 +9178,13 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2212">No.2212 One XOR Matrix</a> (yukicoder contest 376 (2023-02-10) - E問題、diff <font color="blue">1971</font>)
 
 　
-<h2 id="多点BFS">224. 多点BFS</h2>
+<h2 id="多点BFS">230. 多点BFS</h2>
 
 ### 難易度統計
 
 「多点BFS」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
 - 全体: ★2.4／diff <font color="blue">1615</font>
-- 2026年: ★2.3／diff <font color="deepskyblue">1385</font>
+- 2026年: ★2.4／diff <font color="deepskyblue">1385</font>
 - 2025年: ★3／diff <font color="blue">1896</font>
 - 2024年: ★2.4／diff <font color="yellowgreen">2002</font>
 - 2023年: ★2.3／diff <font color="deepskyblue">1280</font>
@@ -9071,6 +9222,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3491">No.3491 右結合的総乗</a> (yukicoder contest 496 (2026-04-03) - D問題、diff <font color="blue">1636</font>)
 - <a href="https://yukicoder.me/problems/no/3695">No.3695 同室と別室</a> (チーム機能テストコンテスト (2026-09-09) - C問題、diff <font color="green">1114</font>)
 - <a href="https://yukicoder.me/problems/no/3842">No.3842 マス目分割</a> (Mini^2 Contest (2026-11-30) - B問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3893">No.3893 Technique, Bit by Bit</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - F問題、diffデータなし)
 
 ##### ★★★
 
@@ -9082,13 +9234,14 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3031">No.3031 曲面の向き付け</a> (yukicoder contest 457 (2025-02-21) - E問題、diff <font color="blue">1985</font>)
 - <a href="https://yukicoder.me/problems/no/3222">No.3222 Let the World Forget Me</a> (yukicoder contest 476 (2025-08-01) - G問題、diff <font color="blue">1723</font>)
 - <a href="https://yukicoder.me/problems/no/3580">No.3580 二成分の和</a> (yukicoder contest 503 (2026-07-03) - E問題、diff <font color="yellowgreen">2160</font>)
+- <a href="https://yukicoder.me/problems/no/3894">No.3894 Cheering Run</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - G問題、diffデータなし)
 
 ##### ★★★☆
 
 - <a href="https://yukicoder.me/problems/no/3009">No.3009 Union-Find でつながろう！</a> (yukicoder contest 455 (2025-01-17) - H問題、diff <font color="orange">2777</font>)
 
 　
-<h2 id="ナップサック最適化">225. ナップサック最適化</h2>
+<h2 id="ナップサック最適化">231. ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -9175,7 +9328,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3400">No.3400 Nana's Plus Permutation Game (7 + 7) ÷ 7</a> (Advent Calendar Contest 2025 (2025-12-01) - G問題、diff <font color="darkgoldenrod ">3296</font>)
 
 　
-<h2 id="グリッド上の経路数え上げ">226. グリッド上の経路数え上げ</h2>
+<h2 id="グリッド上の経路数え上げ">232. グリッド上の経路数え上げ</h2>
 
 ### 難易度統計
 
@@ -9216,13 +9369,13 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3600">No.3600 Moving Queen Many Times</a> (yukicoder contest 506 裏・クイーンコンテスト (2026-07-24) - F問題、diff <font color="yellowgreen">2032</font>)
 
 　
-<h2 id="幅優先探索">227. 幅優先探索</h2>
+<h2 id="幅優先探索">233. 幅優先探索</h2>
 
 ### 難易度統計
 
 「幅優先探索」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
 - 全体: ★2.4／diff <font color="blue">1626</font>
-- 2026年: ★2.3／diff <font color="deepskyblue">1383</font>
+- 2026年: ★2.4／diff <font color="deepskyblue">1383</font>
 - 2025年: ★2.7／diff <font color="blue">1692</font>
 - 2024年: ★2.4／diff <font color="blue">1935</font>
 - 2023年: ★2.4／diff <font color="deepskyblue">1417</font>
@@ -9278,6 +9431,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3491">No.3491 右結合的総乗</a> (yukicoder contest 496 (2026-04-03) - D問題、diff <font color="blue">1636</font>)
 - <a href="https://yukicoder.me/problems/no/3695">No.3695 同室と別室</a> (チーム機能テストコンテスト (2026-09-09) - C問題、diff <font color="green">1114</font>)
 - <a href="https://yukicoder.me/problems/no/3842">No.3842 マス目分割</a> (Mini^2 Contest (2026-11-30) - B問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3893">No.3893 Technique, Bit by Bit</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - F問題、diffデータなし)
 
 ##### ★★★
 
@@ -9295,6 +9449,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3222">No.3222 Let the World Forget Me</a> (yukicoder contest 476 (2025-08-01) - G問題、diff <font color="blue">1723</font>)
 - <a href="https://yukicoder.me/problems/no/3463">No.3463 Beltway</a> (MMA Contest 021 (2026-02-28) - K問題、diff <font color="blue">1722</font>)
 - <a href="https://yukicoder.me/problems/no/3580">No.3580 二成分の和</a> (yukicoder contest 503 (2026-07-03) - E問題、diff <font color="yellowgreen">2160</font>)
+- <a href="https://yukicoder.me/problems/no/3894">No.3894 Cheering Run</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - G問題、diffデータなし)
 
 ##### ★★★☆
 
@@ -9302,7 +9457,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3009">No.3009 Union-Find でつながろう！</a> (yukicoder contest 455 (2025-01-17) - H問題、diff <font color="orange">2777</font>)
 
 　
-<h2 id="bit全探索">228. bit全探索</h2>
+<h2 id="bit全探索">234. bit全探索</h2>
 
 ### 難易度統計
 
@@ -9362,7 +9517,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3663">No.3663 LCM Decomposition</a> (MMA Contest 022 (2026-08-30) - J問題、diff <font color="blue">1894</font>)
 
 　
-<h2 id="lower_bound・upper_bound取得">229. lower_bound・upper_bound取得</h2>
+<h2 id="lower_bound・upper_bound取得">235. lower_bound・upper_bound取得</h2>
 
 ### 難易度統計
 
@@ -9400,7 +9555,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3348">No.3348 Tree Balance</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - I問題、diff <font color="darkgoldenrod ">3219</font>)
 
 　
-<h2 id="試し割り法">230. 試し割り法</h2>
+<h2 id="試し割り法">236. 試し割り法</h2>
 
 ### 難易度統計
 
@@ -9471,7 +9626,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="極小互換表示">231. 極小互換表示</h2>
+<h2 id="極小互換表示">237. 極小互換表示</h2>
 
 ### 難易度統計
 
@@ -9502,7 +9657,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3798">No.3798 algo to goal</a> (yukicoder contest 523 オムニバス (2026-11-13) - E問題、diff <font color="blue">1811</font>)
 
 　
-<h2 id="ソート">232. ソート</h2>
+<h2 id="ソート">238. ソート</h2>
 
 ### 難易度統計
 
@@ -9581,6 +9736,8 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3750">No.3750 Mischievous Resident (Easy)</a> (yukicoder contest 516 (2026-10-02) - A問題、diff <font color="deepskyblue">1381</font>)
 - <a href="https://yukicoder.me/problems/no/3758">No.3758 Fan Meeting</a> (yukicoder contest 517 (2026-10-09) - B問題、diff <font color="blue">1602</font>)
 - <a href="https://yukicoder.me/problems/no/3775">No.3775 Distant  Swap</a> (yukicoder contest 519 (2026-10-23) - C問題、diff <font color="green">1041</font>)
+- <a href="https://yukicoder.me/problems/no/3890">No.3890 Tackle and Warped Wall</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - C問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3891">No.3891 Wall Lifting</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - D問題、diffデータなし)
 
 ##### ★★☆
 
@@ -9627,6 +9784,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3808">No.3808 Welcome to Mid Difficulty Problems</a> (yukicoder contest 524 (2026-11-20) - A問題、diff <font color="deepskyblue">1285</font>)
 - <a href="https://yukicoder.me/problems/no/3842">No.3842 マス目分割</a> (Mini^2 Contest (2026-11-30) - B問題、diffデータなし)
 - <a href="https://yukicoder.me/problems/no/3851">No.3851 Dreams</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - E問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3882">No.3882 しかっケーキ</a> (Advent Calendar Contest 2026 (2026-12-01) - O問題、diffデータなし)
 
 ##### ★★★
 
@@ -9669,6 +9827,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3646">No.3646 Decrement.</a> (Paken新入生コンday2 (2026-08-25) - J問題、diff <font color="blue">1607</font>)
 - <a href="https://yukicoder.me/problems/no/3761">No.3761 Moonlit Battle</a> (yukicoder contest 517 (2026-10-09) - E問題、diff <font color="yellowgreen">2346</font>)
 - <a href="https://yukicoder.me/problems/no/3798">No.3798 algo to goal</a> (yukicoder contest 523 オムニバス (2026-11-13) - E問題、diff <font color="blue">1811</font>)
+- <a href="https://yukicoder.me/problems/no/3894">No.3894 Cheering Run</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - G問題、diffデータなし)
 
 ##### ★★★☆
 
@@ -9691,7 +9850,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2160">No.2160 みたりのDominator</a> (Advent Calendar Contest 2022 (2022-12-01) - K問題、diff <font color="darkgoldenrod ">3382</font>)
 
 　
-<h2 id="オーバーフロー回避">233. オーバーフロー回避</h2>
+<h2 id="オーバーフロー回避">239. オーバーフロー回避</h2>
 
 ### 難易度統計
 
@@ -9742,7 +9901,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="位取り記法表示">234. 位取り記法表示</h2>
+<h2 id="位取り記法表示">240. 位取り記法表示</h2>
 
 ### 難易度統計
 
@@ -9823,7 +9982,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2589">No.2589 Prepare Integers</a> (Advent Calendar Contest 2023 (2023-12-01) - Q問題、diff <font color="darkgoldenrod ">3503</font>)
 
 　
-<h2 id="ナップサックDP">235. ナップサックDP</h2>
+<h2 id="ナップサックDP">241. ナップサックDP</h2>
 
 ### 難易度統計
 
@@ -9880,7 +10039,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3400">No.3400 Nana's Plus Permutation Game (7 + 7) ÷ 7</a> (Advent Calendar Contest 2025 (2025-12-01) - G問題、diff <font color="darkgoldenrod ">3296</font>)
 
 　
-<h2 id="位取り記法表示で全探索">236. 位取り記法表示で全探索</h2>
+<h2 id="位取り記法表示で全探索">242. 位取り記法表示で全探索</h2>
 
 ### 難易度統計
 
@@ -9912,7 +10071,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2178">No.2178 Payable Magic Items</a> (yukicoder contest 372 (2023-01-06) - D問題、diff <font color="blue">1989</font>)
 
 　
-<h2 id="移動者の状態や選択履歴を頂点情報に追加">237. 移動者の状態や選択履歴を頂点情報に追加</h2>
+<h2 id="移動者の状態や選択履歴を頂点情報に追加">243. 移動者の状態や選択履歴を頂点情報に追加</h2>
 
 ### 難易度統計
 
@@ -9959,7 +10118,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3634">No.3634 Made to order</a> (yukicoder contest 510 数学まみれコンテスト (2026-08-21) - E問題、diff <font color="blue">1810</font>)
 
 　
-<h2 id="到達可能性判定">238. 到達可能性判定</h2>
+<h2 id="到達可能性判定">244. 到達可能性判定</h2>
 
 ### 難易度統計
 
@@ -10001,7 +10160,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3034">No.3034 コーエン-マコーレー抽象単体複体</a> (yukicoder contest 457 (2025-02-21) - H問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="ド・モルガンの法則">239. ド・モルガンの法則</h2>
+<h2 id="ド・モルガンの法則">245. ド・モルガンの法則</h2>
 
 ### 難易度統計
 
@@ -10042,7 +10201,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3119">No.3119 A Little Cheat</a> (CPCTF 2025 : PPC (2025-04-18) - M問題、diff <font color="yellowgreen">2315</font>)
 
 　
-<h2 id="フェルマーの小定理による逆元計算">240. フェルマーの小定理による逆元計算</h2>
+<h2 id="フェルマーの小定理による逆元計算">246. フェルマーの小定理による逆元計算</h2>
 
 ### 難易度統計
 
@@ -10091,7 +10250,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3551">No.3551 Regions by Random Points 2</a> (yukicoder contest 500 (2026-05-22) - E問題、diff <font color="blue">1768</font>)
 
 　
-<h2 id="等差数列の累積和計算">241. 等差数列の累積和計算</h2>
+<h2 id="等差数列の累積和計算">247. 等差数列の累積和計算</h2>
 
 ### 難易度統計
 
@@ -10141,7 +10300,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3628">No.3628 Sum of Superfibonacci Numbers</a> (yukicoder contest 509 (2026-08-14) - G問題、diff <font color="orange">2505</font>)
 
 　
-<h2 id="変数決め打ち">242. 変数決め打ち</h2>
+<h2 id="変数決め打ち">248. 変数決め打ち</h2>
 
 ### 難易度統計
 
@@ -10268,7 +10427,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3206">No.3206 う　し　た　ウ　ニ　木　あ　く　ん　笑</a> (yukicoder contest 474 (2025-07-18) - D問題、diff <font color="blue">1774</font>)
 
 　
-<h2 id="先頭・末尾挿入更新">243. 先頭・末尾挿入更新</h2>
+<h2 id="先頭・末尾挿入更新">249. 先頭・末尾挿入更新</h2>
 
 ### 難易度統計
 
@@ -10302,7 +10461,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3565">No.3565 Take from Excluded</a> (yukicoder contest 501 (2026-06-05) - A問題、diff <font color="orange">2453</font>)
 
 　
-<h2 id="01列と非負整数の対応">244. 01列と非負整数の対応</h2>
+<h2 id="01列と非負整数の対応">250. 01列と非負整数の対応</h2>
 
 ### 難易度統計
 
@@ -10375,7 +10534,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2981">No.2981 Pack Tree into Grid</a> (Advent Calendar Contest 2024 (2024-12-01) - E問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="最小公倍数計算">245. 最小公倍数計算</h2>
+<h2 id="最小公倍数計算">251. 最小公倍数計算</h2>
 
 ### 難易度統計
 
@@ -10418,7 +10577,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3396">No.3396 ChRisTmas memory</a> (Advent Calendar Contest 2025 (2025-12-01) - C問題、diff <font color="red">2872</font>)
 
 　
-<h2 id="決め打ちによる構築">246. 決め打ちによる構築</h2>
+<h2 id="決め打ちによる構築">252. 決め打ちによる構築</h2>
 
 ### 難易度統計
 
@@ -10459,7 +10618,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3334">No.3334 I hate Image Convolution</a> (yukicoder contest 487 (2025-11-07) - A問題、diff <font color="yellowgreen">2280</font>)
 
 　
-<h2 id="円環の倍化実装">247. 円環の倍化実装</h2>
+<h2 id="円環の倍化実装">253. 円環の倍化実装</h2>
 
 ### 難易度統計
 
@@ -10495,7 +10654,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3147">No.3147 Parentheses Modification and Rotation (RM Ver.)	</a> (yukicoder contest 467 (2025-05-16) - H問題、diff <font color="yellowgreen">2154</font>)
 
 　
-<h2 id="最適化を各寄与の最適化に緩和">248. 最適化を各寄与の最適化に緩和</h2>
+<h2 id="最適化を各寄与の最適化に緩和">254. 最適化を各寄与の最適化に緩和</h2>
 
 ### 難易度統計
 
@@ -10526,7 +10685,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2957">No.2957 Combo Deck Builder</a> (yukicoder contest 452 (2024-11-08) - E問題、diff <font color="orange">2585</font>)
 
 　
-<h2 id="周期性">249. 周期性</h2>
+<h2 id="周期性">255. 周期性</h2>
 
 ### 難易度統計
 
@@ -10583,6 +10742,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3310">No.3310 mod998</a> (yukicoder contest 486 オムニバス (2025-10-24) - C問題、diff <font color="yellowgreen">2098</font>)
 - <a href="https://yukicoder.me/problems/no/3651">No.3651 K-th Sum of Divisors</a> (yukicoder contest 511 (Div.2) (2026-08-28) - E問題、diff <font color="deepskyblue">1434</font>)
 - <a href="https://yukicoder.me/problems/no/3833">No.3833 Encounter</a> (yukicoder contest 525 作問ハッカソンコンテスト 004 Day1 (2026-11-27) - E問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3892">No.3892 Cliff Dimension</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - E問題、diffデータなし)
 
 ##### ★★★
 
@@ -10617,7 +10777,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2995">No.2995 The Ruler Sequence Concatenation</a> (Advent Calendar Contest 2024 (2024-12-01) - S問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="breakに関する考察">250. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#breakに関する考察">breakに関する考察</a></h2>
+<h2 id="breakに関する考察">256. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#breakに関する考察">breakに関する考察</a></h2>
 
 ### 難易度統計
 
@@ -10668,7 +10828,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2539">No.2539 スライムゲーム</a> (yukicoder contest 412 (2023-11-10) - G問題、diff <font color="red">3014</font>)
 
 　
-<h2 id="グラフの状態や目的地の変化を有向辺に翻訳">251. グラフの状態や目的地の変化を有向辺に翻訳</h2>
+<h2 id="グラフの状態や目的地の変化を有向辺に翻訳">257. グラフの状態や目的地の変化を有向辺に翻訳</h2>
 
 ### 難易度統計
 
@@ -10699,7 +10859,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2832">No.2832 Nana's Fickle Adventure</a> (yukicoder contest 439 (2024-08-02) - F問題、diff <font color="red">2812</font>)
 
 　
-<h2 id="辞書式順序を位取り記法で翻訳">252. 辞書式順序を位取り記法で翻訳</h2>
+<h2 id="辞書式順序を位取り記法で翻訳">258. 辞書式順序を位取り記法で翻訳</h2>
 
 ### 難易度統計
 
@@ -10733,7 +10893,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3346">No.3346 Tree to DAG</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - G問題、diff <font color="red">2867</font>)
 
 　
-<h2 id="着席不可能な座席を再帰的に決定">253. 着席不可能な座席を再帰的に決定</h2>
+<h2 id="着席不可能な座席を再帰的に決定">259. 着席不可能な座席を再帰的に決定</h2>
 
 ### 難易度統計
 
@@ -10754,7 +10914,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2486">No.2486 Don't come next to me</a> (yukicoder contest 406 技術室奥プログラミングコンテスト#7 Day2 (2023-09-29) - A問題、diff <font color="brown">712</font>)
 
 　
-<h2 id="区間kth取得">254. 区間kth取得</h2>
+<h2 id="区間kth取得">260. 区間kth取得</h2>
 
 ### 難易度統計
 
@@ -10775,7 +10935,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3614">No.3614 Breaking door keys（LITTLE BREAK ver.）</a> (Paken新入生コンday1 (2026-08-06) - F問題、diff <font color="green">914</font>)
 
 　
-<h2 id="最近点計算">255. 最近点計算</h2>
+<h2 id="最近点計算">261. 最近点計算</h2>
 
 ### 難易度統計
 
@@ -10805,7 +10965,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2909">No.2909 Imaginary Summer</a> (単発出題、diffデータなし)
 
 　
-<h2 id="非負凸単調関数の積の凸性">256. 非負凸単調関数の積の凸性</h2>
+<h2 id="非負凸単調関数の積の凸性">262. 非負凸単調関数の積の凸性</h2>
 
 ### 難易度統計
 
@@ -10826,7 +10986,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3643">No.3643 Not a Bad Apple!!</a> (Paken新入生コンday2 (2026-08-25) - G問題、diff <font color="green">1111</font>)
 
 　
-<h2 id="メビウス関数の総和の自明性">257. メビウス関数の総和の自明性</h2>
+<h2 id="メビウス関数の総和の自明性">263. メビウス関数の総和の自明性</h2>
 
 ### 難易度統計
 
@@ -10847,7 +11007,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3690">No.3690 Only One</a> (μ関数入門コース (2026-09-06) - D問題、diff <font color="green">1120</font>)
 
 　
-<h2 id="可逆元倍による順列の構築">258. 可逆元倍による順列の構築</h2>
+<h2 id="可逆元倍による順列の構築">264. 可逆元倍による順列の構築</h2>
 
 ### 難易度統計
 
@@ -10868,7 +11028,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3267">No.3267 PQ Straight</a> (yukicoder contest 482 (2025-09-12) - A問題、diff <font color="green">1184</font>)
 
 　
-<h2 id="着席問題">259. 着席問題</h2>
+<h2 id="着席問題">265. 着席問題</h2>
 
 ### 難易度統計
 
@@ -10890,7 +11050,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3777">No.3777 Train Seats</a> (yukicoder contest 519 (2026-10-23) - E問題、diff <font color="blue">1658</font>)
 
 　
-<h2 id="ディオファントス方程式の可証性判定">260. ディオファントス方程式の可証性判定</h2>
+<h2 id="ディオファントス方程式の可証性判定">266. ディオファントス方程式の可証性判定</h2>
 
 ### 難易度統計
 
@@ -10911,7 +11071,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3482">No.3482 Quod Erat Demonstrandum</a> (yukicoder contest 495 (2026-03-27) - B問題、diff <font color="deepskyblue">1205</font>)
 
 　
-<h2 id="２成分の片方のみを変更する操作の一意性に注目">261. ２成分の片方のみを変更する操作の一意性に注目</h2>
+<h2 id="２成分の片方のみを変更する操作の一意性に注目">267. ２成分の片方のみを変更する操作の一意性に注目</h2>
 
 ### 難易度統計
 
@@ -10932,7 +11092,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3779">No.3779 L or R</a> (yukicoder contest 520 (2026-10-30) - A問題、diff <font color="deepskyblue">1220</font>)
 
 　
-<h2 id="大半の成分を変更する操作の差で少数の成分を変更">262. 大半の成分を変更する操作の差で少数の成分を変更</h2>
+<h2 id="大半の成分を変更する操作の差で少数の成分を変更">268. 大半の成分を変更する操作の差で少数の成分を変更</h2>
 
 ### 難易度統計
 
@@ -10953,7 +11113,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3779">No.3779 L or R</a> (yukicoder contest 520 (2026-10-30) - A問題、diff <font color="deepskyblue">1220</font>)
 
 　
-<h2 id="価値１ナップサック最適化">263. 価値１ナップサック最適化</h2>
+<h2 id="価値１ナップサック最適化">269. 価値１ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -10974,28 +11134,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3808">No.3808 Welcome to Mid Difficulty Problems</a> (yukicoder contest 524 (2026-11-20) - A問題、diff <font color="deepskyblue">1285</font>)
 
 　
-<h2 id="価値の種類数が少ないナップサック最適化">264. 価値の種類数が少ないナップサック最適化</h2>
-
-### 難易度統計
-
-「価値の種類数が少ないナップサック最適化」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★2.5／diff <font color="deepskyblue">1285</font>
-- 2026年: ★2.5／diff <font color="deepskyblue">1285</font>
-- 2025年: ★データなし／diffデータなし
-- 2024年: ★データなし／diffデータなし
-- 2023年: ★データなし／diffデータなし
-- 2022年: ★データなし／diffデータなし
-
-### レベル別問題一覧
-
-「価値の種類数が少ないナップサック最適化」を主たる解法に含む問題のレベルごとの一覧です。
-
-##### ★★☆
-
-- <a href="https://yukicoder.me/problems/no/3808">No.3808 Welcome to Mid Difficulty Problems</a> (yukicoder contest 524 (2026-11-20) - A問題、diff <font color="deepskyblue">1285</font>)
-
-　
-<h2 id="始切片の転倒数による順列の特定">265. 始切片の転倒数による順列の特定</h2>
+<h2 id="始切片の転倒数による順列の特定">270. 始切片の転倒数による順列の特定</h2>
 
 ### 難易度統計
 
@@ -11016,7 +11155,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3590">No.3590 I Love Inversions</a> (yukicoder contest 505 (2026-07-17) - A問題、diff <font color="deepskyblue">1311</font>)
 
 　
-<h2 id="階差数列の二分探索">266. 階差数列の二分探索</h2>
+<h2 id="階差数列の二分探索">271. 階差数列の二分探索</h2>
 
 ### 難易度統計
 
@@ -11038,7 +11177,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3643">No.3643 Not a Bad Apple!!</a> (Paken新入生コンday2 (2026-08-25) - G問題、diff <font color="green">1111</font>)
 
 　
-<h2 id="凸関数の最適化を階差・階比数列の変化に帰着">267. 凸関数の最適化を階差・階比数列の変化に帰着</h2>
+<h2 id="凸関数の最適化を階差・階比数列の変化に帰着">272. 凸関数の最適化を階差・階比数列の変化に帰着</h2>
 
 ### 難易度統計
 
@@ -11060,7 +11199,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3643">No.3643 Not a Bad Apple!!</a> (Paken新入生コンday2 (2026-08-25) - G問題、diff <font color="green">1111</font>)
 
 　
-<h2 id="複数配列への範囲加算更新を１つの配列に纏め上げ">268. 複数配列への範囲加算更新を１つの配列に纏め上げ</h2>
+<h2 id="複数配列への範囲加算更新を１つの配列に纏め上げ">273. 複数配列への範囲加算更新を１つの配列に纏め上げ</h2>
 
 ### 難易度統計
 
@@ -11081,7 +11220,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2462">No.2462 七人カノン</a> (yukicoder contest 404 (2023-09-08) - C問題、diff <font color="deepskyblue">1358</font>)
 
 　
-<h2 id="ナップサック最適化操作・選択を数値に翻訳">269. ナップサック最適化操作・選択を数値に翻訳</h2>
+<h2 id="ナップサック最適化操作・選択を数値に翻訳">274. ナップサック最適化操作・選択を数値に翻訳</h2>
 
 ### 難易度統計
 
@@ -11102,7 +11241,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3173">No.3173 じゃんけんの勝ちの回数</a> (yukicoder contest 469 (2025-06-06) - C問題、diff <font color="deepskyblue">1396</font>)
 
 　
-<h2 id="制限付き並び替えの不変量に注目">270. 制限付き並び替えの不変量に注目</h2>
+<h2 id="制限付き並び替えの不変量に注目">275. 制限付き並び替えの不変量に注目</h2>
 
 ### 難易度統計
 
@@ -11127,7 +11266,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3798">No.3798 algo to goal</a> (yukicoder contest 523 オムニバス (2026-11-13) - E問題、diff <font color="blue">1811</font>)
 
 　
-<h2 id="符号全探索による絶対値計算">271. 符号全探索による絶対値計算</h2>
+<h2 id="符号全探索による絶対値計算">276. 符号全探索による絶対値計算</h2>
 
 ### 難易度統計
 
@@ -11149,7 +11288,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3185">No.3185 Three Abs</a> (yukicoder contest 471 (2025-06-20) - C問題、diff <font color="deepskyblue">1401</font>)
 
 　
-<h2 id="可負コストナップサック最適化">272. 可負コストナップサック最適化</h2>
+<h2 id="可負コストナップサック最適化">277. 可負コストナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -11171,7 +11310,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2866">No.2866 yuusaan's Knapsack</a> (yukicoder contest 443 (2024-08-30) - E問題、diff <font color="blue">1611</font>)
 
 　
-<h2 id="挿入ソート">273. 挿入ソート</h2>
+<h2 id="挿入ソート">278. 挿入ソート</h2>
 
 ### 難易度統計
 
@@ -11192,7 +11331,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2210">No.2210 equence Squence Seuence</a> (yukicoder contest 376 (2023-02-10) - C問題、diff <font color="deepskyblue">1489</font>)
 
 　
-<h2 id="二次元累積和">274. 二次元累積和</h2>
+<h2 id="二次元累積和">279. 二次元累積和</h2>
 
 ### 難易度統計
 
@@ -11217,7 +11356,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2456">No.2456 Stamp Art</a> (yukicoder contest 403 (2023-09-01) - G問題、diff <font color="blue">1998</font>)
 
 　
-<h2 id="コスト上限以内の達成可能性判定をコスト最小値計算に帰着">275. コスト上限以内の達成可能性判定をコスト最小値計算に帰着</h2>
+<h2 id="コスト上限以内の達成可能性判定をコスト最小値計算に帰着">280. コスト上限以内の達成可能性判定をコスト最小値計算に帰着</h2>
 
 ### 難易度統計
 
@@ -11247,7 +11386,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3585">No.3585 Make Ends Meet (Easy)</a> (yukicoder contest 504 (2026-07-10) - B問題、diff <font color="blue">1834</font>)
 
 　
-<h2 id="イベントソートによる移動停止時間処理">276. イベントソートによる移動停止時間処理</h2>
+<h2 id="イベントソートによる移動停止時間処理">281. イベントソートによる移動停止時間処理</h2>
 
 ### 難易度統計
 
@@ -11268,7 +11407,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3712">No.3712 Urban Train</a> (yukicoder contest 513 ゆーてぃーお誕生日コンテスト2026 (2026-09-11) - G問題、diff <font color="deepskyblue">1512</font>)
 
 　
-<h2 id="部分和と補部分和の差の最大・最小化">277. 部分和と補部分和の差の最大・最小化</h2>
+<h2 id="部分和と補部分和の差の最大・最小化">282. 部分和と補部分和の差の最大・最小化</h2>
 
 ### 難易度統計
 
@@ -11298,7 +11437,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3697">No.3697 実力を揃える</a> (チーム機能テストコンテスト (2026-09-09) - E問題、diff <font color="deepskyblue">1452</font>)
 
 　
-<h2 id="★2.5以下のトポロジカルソート">278. ★2.5以下のトポロジカルソート</h2>
+<h2 id="★2.5以下のトポロジカルソート">283. ★2.5以下のトポロジカルソート</h2>
 
 ### 難易度統計
 
@@ -11319,7 +11458,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2780">No.2780 The Bottle Imp</a> (yukicoder contest 432 (2024-06-07) - H問題、diff <font color="deepskyblue">1542</font>)
 
 　
-<h2 id="トポロジカルソート要求">279. トポロジカルソート要求</h2>
+<h2 id="トポロジカルソート要求">284. トポロジカルソート要求</h2>
 
 ### 難易度統計
 
@@ -11340,7 +11479,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2780">No.2780 The Bottle Imp</a> (yukicoder contest 432 (2024-06-07) - H問題、diff <font color="deepskyblue">1542</font>)
 
 　
-<h2 id="完全数埋め込み">280. 完全数埋め込み</h2>
+<h2 id="完全数埋め込み">285. 完全数埋め込み</h2>
 
 ### 難易度統計
 
@@ -11361,7 +11500,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3536">No.3536 LCM+ELEMENT=SUM</a> (yukicoder 499 contest (2026-05-08) - D問題、diff <font color="deepskyblue">1544</font>)
 
 　
-<h2 id="有名数を用いた構築">281. 有名数を用いた構築</h2>
+<h2 id="有名数を用いた構築">286. 有名数を用いた構築</h2>
 
 ### 難易度統計
 
@@ -11382,7 +11521,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3536">No.3536 LCM+ELEMENT=SUM</a> (yukicoder 499 contest (2026-05-08) - D問題、diff <font color="deepskyblue">1544</font>)
 
 　
-<h2 id="区間長総和取得">282. 区間長総和取得</h2>
+<h2 id="区間長総和取得">287. 区間長総和取得</h2>
 
 ### 難易度統計
 
@@ -11403,7 +11542,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3017">No.3017 交互浴</a> (第1回 岩井星人アンソロジープログラミングコンテスト (2025-01-25) - H問題、diff <font color="deepskyblue">1549</font>)
 
 　
-<h2 id="転倒数の期待値計算">283. 転倒数の期待値計算</h2>
+<h2 id="転倒数の期待値計算">288. 転倒数の期待値計算</h2>
 
 ### 難易度統計
 
@@ -11424,7 +11563,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3578">No.3578 隣接転倒数</a> (yukicoder contest 503 (2026-07-03) - C問題、diff <font color="deepskyblue">1556</font>)
 
 　
-<h2 id="XOR・反転が2回で戻ることに注目">284. XOR・反転が2回で戻ることに注目</h2>
+<h2 id="XOR・反転が2回で戻ることに注目">289. XOR・反転が2回で戻ることに注目</h2>
 
 ### 難易度統計
 
@@ -11450,7 +11589,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3117">No.3117 Reversible Tile</a> (CPCTF 2025 : PPC (2025-04-18) - K問題、diff <font color="yellowgreen">2236</font>)
 
 　
-<h2 id="置換の符号計算">285. 置換の符号計算</h2>
+<h2 id="置換の符号計算">290. 置換の符号計算</h2>
 
 ### 難易度統計
 
@@ -11479,7 +11618,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3798">No.3798 algo to goal</a> (yukicoder contest 523 オムニバス (2026-11-13) - E問題、diff <font color="blue">1811</font>)
 
 　
-<h2 id="三分探索">286. 三分探索</h2>
+<h2 id="三分探索">291. 三分探索</h2>
 
 ### 難易度統計
 
@@ -11500,7 +11639,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2962">No.2962 Sum Bomb Bomber</a> (yukicoder contest 453 (2024-11-16) - C問題、diff <font color="deepskyblue">1579</font>)
 
 　
-<h2 id="遷移の収束">287. 遷移の収束</h2>
+<h2 id="遷移の収束">292. 遷移の収束</h2>
 
 ### 難易度統計
 
@@ -11538,7 +11677,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2193">No.2193 メガの下１桁</a> (yukicoder contest 373 (2023-01-13) - J問題、diff <font color="orange">2749</font>)
 
 　
-<h2 id="strategy stealing argument">288. strategy stealing argument</h2>
+<h2 id="strategy stealing argument">293. strategy stealing argument</h2>
 
 ### 難易度統計
 
@@ -11559,7 +11698,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2722">No.2722 Kenken Fight</a> (yukicoder contest 427 (ゲーム問題コンテスト) (2024-04-12) - B問題、diff <font color="deepskyblue">1588</font>)
 
 　
-<h2 id="関係を集合・配列で管理">289. 関係を集合・配列で管理</h2>
+<h2 id="関係を集合・配列で管理">294. 関係を集合・配列で管理</h2>
 
 ### 難易度統計
 
@@ -11588,7 +11727,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3277">No.3277 Forever Monotonic Number</a> (yukicoder contest  483（オムニバス） (2025-09-19) - D問題、diff <font color="yellowgreen">2054</font>)
 
 　
-<h2 id="bool値のリアクティブによる特定">290. bool値のリアクティブによる特定</h2>
+<h2 id="bool値のリアクティブによる特定">295. bool値のリアクティブによる特定</h2>
 
 ### 難易度統計
 
@@ -11609,7 +11748,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2819">No.2819 Binary Binary-Operator</a> (yukicoder contest 438 (2024-07-26) - A問題、diff <font color="deepskyblue">1596</font>)
 
 　
-<h2 id="実験周期性">291. 実験周期性</h2>
+<h2 id="実験周期性">296. 実験周期性</h2>
 
 ### 難易度統計
 
@@ -11630,7 +11769,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2819">No.2819 Binary Binary-Operator</a> (yukicoder contest 438 (2024-07-26) - A問題、diff <font color="deepskyblue">1596</font>)
 
 　
-<h2 id="閉じた括弧列の構築">292. 閉じた括弧列の構築</h2>
+<h2 id="閉じた括弧列の構築">297. 閉じた括弧列の構築</h2>
 
 ### 難易度統計
 
@@ -11651,7 +11790,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2143">No.2143 Only One Bracket</a> (yukicoder contest 370 (2022-12-02) - D問題、diff <font color="blue">1606</font>)
 
 　
-<h2 id="二部グラフ判定">293. 二部グラフ判定</h2>
+<h2 id="二部グラフ判定">298. 二部グラフ判定</h2>
 
 ### 難易度統計
 
@@ -11693,7 +11832,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3426">No.3426 Mod K Graph Increments (Hard)</a> (yukicoder contest YNUCPC Contest 2 (2026-01-11) - H問題、diff <font color="yellowgreen">2054</font>)
 
 　
-<h2 id="倍数包除原理">294. 倍数包除原理</h2>
+<h2 id="倍数包除原理">299. 倍数包除原理</h2>
 
 ### 難易度統計
 
@@ -11714,7 +11853,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2211">No.2211 Frequency Table of GCD</a> (yukicoder contest 376 (2023-02-10) - D問題、diff <font color="blue">1607</font>)
 
 　
-<h2 id="可負コストナップサック割り当て数え上げ">295. 可負コストナップサック割り当て数え上げ</h2>
+<h2 id="可負コストナップサック割り当て数え上げ">300. 可負コストナップサック割り当て数え上げ</h2>
 
 ### 難易度統計
 
@@ -11735,7 +11874,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2866">No.2866 yuusaan's Knapsack</a> (yukicoder contest 443 (2024-08-30) - E問題、diff <font color="blue">1611</font>)
 
 　
-<h2 id="可負価値ナップサック割り当て数え上げ">296. 可負価値ナップサック割り当て数え上げ</h2>
+<h2 id="可負価値ナップサック割り当て数え上げ">301. 可負価値ナップサック割り当て数え上げ</h2>
 
 ### 難易度統計
 
@@ -11756,7 +11895,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2866">No.2866 yuusaan's Knapsack</a> (yukicoder contest 443 (2024-08-30) - E問題、diff <font color="blue">1611</font>)
 
 　
-<h2 id="エラトステネスの篩による素数判定">297. エラトステネスの篩による素数判定</h2>
+<h2 id="エラトステネスの篩による素数判定">302. エラトステネスの篩による素数判定</h2>
 
 ### 難易度統計
 
@@ -11788,7 +11927,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3478">No.3478 XOR-Folding Primes</a> (yukicoder contest 494 オムニバス (2026-03-20) - F問題、diff <font color="yellowgreen">2115</font>)
 
 　
-<h2 id="複数区間選択ナップサック最適化">298. 複数区間選択ナップサック最適化</h2>
+<h2 id="複数区間選択ナップサック最適化">303. 複数区間選択ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -11809,7 +11948,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3513">No.3513 Greedy Yokan Party </a> (yukicoder contest 497 聖光学院プログラミングコンテスト2026 day1 (2026-04-24) - C問題、diff <font color="blue">1637</font>)
 
 　
-<h2 id="区間の重複度計算">299. 区間の重複度計算</h2>
+<h2 id="区間の重複度計算">304. 区間の重複度計算</h2>
 
 ### 難易度統計
 
@@ -11840,7 +11979,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2133">No.2133 Take it easy!</a> (yukicoder contest 369 (2022-11-25) - D問題、diff <font color="orange">2649</font>)
 
 　
-<h2 id="ディオファントス方程式の因数分解">300. ディオファントス方程式の因数分解</h2>
+<h2 id="ディオファントス方程式の因数分解">305. ディオファントス方程式の因数分解</h2>
 
 ### 難易度統計
 
@@ -11869,7 +12008,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3332">No.3332 Consecutive Power Sum (Small)</a> (wasd314 さんの単発問題コンテスト (2025-11-02) - B問題、diff <font color="deepskyblue">1247</font>)
 
 　
-<h2 id="等比級数計算">301. 等比級数計算</h2>
+<h2 id="等比級数計算">306. 等比級数計算</h2>
 
 ### 難易度統計
 
@@ -11890,7 +12029,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3682">No.3682 きあいのハチマキ</a> (第3回 岩井星人アンソロジープログラミングコンテスト (2026-09-05) - H問題、diff <font color="blue">1646</font>)
 
 　
-<h2 id="解法場合分け変数決め打ち">302. 解法場合分け変数決め打ち</h2>
+<h2 id="解法場合分け変数決め打ち">307. 解法場合分け変数決め打ち</h2>
 
 ### 難易度統計
 
@@ -11911,7 +12050,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3548">No.3548 SigMax Digits (Construction ver.)</a> (yukicoder contest 500 (2026-05-22) - B問題、diff <font color="blue">1650</font>)
 
 　
-<h2 id="尺取り法">303. 尺取り法</h2>
+<h2 id="尺取り法">308. 尺取り法</h2>
 
 ### 難易度統計
 
@@ -11974,7 +12113,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2161">No.2161 Black Market</a> (Advent Calendar Contest 2022 (2022-12-01) - L問題、diff <font color="orange">2595</font>)
 
 　
-<h2 id="商・剰余の差分計算を約数列挙に帰着">304. 商・剰余の差分計算を約数列挙に帰着</h2>
+<h2 id="商・剰余の差分計算を約数列挙に帰着">309. 商・剰余の差分計算を約数列挙に帰着</h2>
 
 ### 難易度統計
 
@@ -11996,7 +12135,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2940">No.2940 Sigma Sigma Div Floor Problem</a> (yukicoder contest 450 (2024-10-18) - D問題、diff <font color="blue">1661</font>)
 
 　
-<h2 id="着席手順を座席集合の指定と順列に分解">305. 着席手順を座席集合の指定と順列に分解</h2>
+<h2 id="着席手順を座席集合の指定と順列に分解">310. 着席手順を座席集合の指定と順列に分解</h2>
 
 ### 難易度統計
 
@@ -12017,7 +12156,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3777">No.3777 Train Seats</a> (yukicoder contest 519 (2026-10-23) - E問題、diff <font color="blue">1658</font>)
 
 　
-<h2 id="トーナメントによる最大・最小値計算">306. トーナメントによる最大・最小値計算</h2>
+<h2 id="トーナメントによる最大・最小値計算">311. トーナメントによる最大・最小値計算</h2>
 
 ### 難易度統計
 
@@ -12038,7 +12177,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2978">No.2978 Lexicographically Smallest and Largest Subarray</a> (Advent Calendar Contest 2024 (2024-12-01) - B問題、diff <font color="blue">1659</font>)
 
 　
-<h2 id="最大・最小値のリアクティブによる特定">307. 最大・最小値のリアクティブによる特定</h2>
+<h2 id="最大・最小値のリアクティブによる特定">312. 最大・最小値のリアクティブによる特定</h2>
 
 ### 難易度統計
 
@@ -12059,7 +12198,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2978">No.2978 Lexicographically Smallest and Largest Subarray</a> (Advent Calendar Contest 2024 (2024-12-01) - B問題、diff <font color="blue">1659</font>)
 
 　
-<h2 id="倍数計数クエリを約数列挙に帰着">308. 倍数計数クエリを約数列挙に帰着</h2>
+<h2 id="倍数計数クエリを約数列挙に帰着">313. 倍数計数クエリを約数列挙に帰着</h2>
 
 ### 難易度統計
 
@@ -12080,7 +12219,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2758">No.2758 RDQ</a> (yukicoder contest 430 (2024-05-17) - B問題、diff <font color="blue">1659</font>)
 
 　
-<h2 id="位取り記法による構築">309. 位取り記法による構築</h2>
+<h2 id="位取り記法による構築">314. 位取り記法による構築</h2>
 
 ### 難易度統計
 
@@ -12112,7 +12251,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2198">No.2198 Concon Substrings (COuNt-CONstruct Version)</a> (yukicoder contest 374 (2023-01-20) - E問題、diff <font color="yellowgreen">2050</font>)
 
 　
-<h2 id="マッチ度ごとに管理">310. マッチ度ごとに管理</h2>
+<h2 id="マッチ度ごとに管理">315. マッチ度ごとに管理</h2>
 
 ### 難易度統計
 
@@ -12159,7 +12298,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2992">No.2992 Range ABCD String Query</a> (Advent Calendar Contest 2024 (2024-12-01) - P問題、diff <font color="orange">2478</font>)
 
 　
-<h2 id="mex取得">311. mex取得</h2>
+<h2 id="mex取得">316. mex取得</h2>
 
 ### 難易度統計
 
@@ -12188,7 +12327,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2220">No.2220 Range Insert & Point Mex</a> (yukicoder contest 377 (2023-02-17) - E問題、diff <font color="blue">1927</font>)
 
 　
-<h2 id=",冪乗計算">312. ,冪乗計算</h2>
+<h2 id=",冪乗計算">317. ,冪乗計算</h2>
 
 ### 難易度統計
 
@@ -12209,7 +12348,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3473">No.3473 AtCoder < CMS</a> (yukicoder contest 494 オムニバス (2026-03-20) - A問題、diff <font color="blue">1674</font>)
 
 　
-<h2 id="握手補題">313. 握手補題</h2>
+<h2 id="握手補題">318. 握手補題</h2>
 
 ### 難易度統計
 
@@ -12230,7 +12369,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3220">No.3220 Forest Creation</a> (yukicoder contest 476 (2025-08-01) - E問題、diff <font color="blue">1683</font>)
 
 　
-<h2 id="累積和">314. 累積和</h2>
+<h2 id="累積和">319. 累積和</h2>
 
 ### 難易度統計
 
@@ -12326,7 +12465,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2956">No.2956 Substitute with Average</a> (yukicoder contest 452 (2024-11-08) - D問題、diff <font color="yellowgreen">2386</font>)
 
 　
-<h2 id="連結成分取得">315. 連結成分取得</h2>
+<h2 id="連結成分取得">320. 連結成分取得</h2>
 
 ### 難易度統計
 
@@ -12391,13 +12530,14 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3517">No.3517 Snake Kunekune Graph</a> (yukicoder contest 497 聖光学院プログラミングコンテスト2026 day1 (2026-04-24) - G問題、diff <font color="orange">2604</font>)
 - <a href="https://yukicoder.me/problems/no/3580">No.3580 二成分の和</a> (yukicoder contest 503 (2026-07-03) - E問題、diff <font color="yellowgreen">2160</font>)
 - <a href="https://yukicoder.me/problems/no/3810">No.3810 Binary Shortest Path Query</a> (yukicoder contest 524 (2026-11-20) - C問題、diff <font color="blue">1969</font>)
+- <a href="https://yukicoder.me/problems/no/3894">No.3894 Cheering Run</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - G問題、diffデータなし)
 
 ##### ★★★☆
 
 - <a href="https://yukicoder.me/problems/no/3009">No.3009 Union-Find でつながろう！</a> (yukicoder contest 455 (2025-01-17) - H問題、diff <font color="orange">2777</font>)
 
 　
-<h2 id="素集合データ構造">316. 素集合データ構造</h2>
+<h2 id="素集合データ構造">321. 素集合データ構造</h2>
 
 ### 難易度統計
 
@@ -12460,6 +12600,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3200">No.3200 Sinking Islands</a> (yukicoder contest 473 第1回 生成AI作問コンテスト (2025-07-11) - F問題、diff <font color="green">1192</font>)
 - <a href="https://yukicoder.me/problems/no/3369">No.3369 Find MyakuMyaku</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - H問題、diff <font color="orange">2449</font>)
 - <a href="https://yukicoder.me/problems/no/3580">No.3580 二成分の和</a> (yukicoder contest 503 (2026-07-03) - E問題、diff <font color="yellowgreen">2160</font>)
+- <a href="https://yukicoder.me/problems/no/3894">No.3894 Cheering Run</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - G問題、diffデータなし)
 
 ##### ★★★☆
 
@@ -12470,7 +12611,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3034">No.3034 コーエン-マコーレー抽象単体複体</a> (yukicoder contest 457 (2025-02-21) - H問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="01グリッド全探索">317. 01グリッド全探索</h2>
+<h2 id="01グリッド全探索">322. 01グリッド全探索</h2>
 
 ### 難易度統計
 
@@ -12491,7 +12632,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3725">No.3725 Exploit Wall</a> (グリッド構築24題 (2026-09-19) - E問題、diff <font color="blue">1699</font>)
 
 　
-<h2 id="冪乗による根号消去">318. 冪乗による根号消去</h2>
+<h2 id="冪乗による根号消去">323. 冪乗による根号消去</h2>
 
 ### 難易度統計
 
@@ -12520,7 +12661,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2602">No.2602 Real Collider</a> (yukicoder contest 414 (2024-01-12) - D問題、diff <font color="orange">2419</font>)
 
 　
-<h2 id="エラトステネスの篩">319. エラトステネスの篩</h2>
+<h2 id="エラトステネスの篩">324. エラトステネスの篩</h2>
 
 ### 難易度統計
 
@@ -12578,7 +12719,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2725">No.2725 Coprime Game 2</a> (yukicoder contest 427 (ゲーム問題コンテスト) (2024-04-12) - E問題、diff <font color="blue">1944</font>)
 
 　
-<h2 id="集合管理">320. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#集合管理">集合管理</a></h2>
+<h2 id="集合管理">325. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#集合管理">集合管理</a></h2>
 
 ### 難易度統計
 
@@ -12657,6 +12798,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3537">No.3537 Thank You!</a> (yukicoder 499 contest (2026-05-08) - E問題、diff <font color="blue">1811</font>)
 - <a href="https://yukicoder.me/problems/no/3590">No.3590 I Love Inversions</a> (yukicoder contest 505 (2026-07-17) - A問題、diff <font color="deepskyblue">1311</font>)
 - <a href="https://yukicoder.me/problems/no/3712">No.3712 Urban Train</a> (yukicoder contest 513 ゆーてぃーお誕生日コンテスト2026 (2026-09-11) - G問題、diff <font color="deepskyblue">1512</font>)
+- <a href="https://yukicoder.me/problems/no/3882">No.3882 しかっケーキ</a> (Advent Calendar Contest 2026 (2026-12-01) - O問題、diffデータなし)
 
 ##### ★★★
 
@@ -12718,7 +12860,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3494">No.3494 一点挿入区間和取得</a> (yukicoder contest 496 (2026-04-03) - G問題、diff <font color="yellowgreen">2083</font>)
 
 　
-<h2 id="階乗計算">321. 階乗計算</h2>
+<h2 id="階乗計算">326. 階乗計算</h2>
 
 ### 難易度統計
 
@@ -12788,7 +12930,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3852">No.3852 Partition into 2-edge paths</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - F問題、diffデータなし)
 
 　
-<h2 id="累積和・累積積の逆像数え上げ">322. 累積和・累積積の逆像数え上げ</h2>
+<h2 id="累積和・累積積の逆像数え上げ">327. 累積和・累積積の逆像数え上げ</h2>
 
 ### 難易度統計
 
@@ -12809,7 +12951,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3579">No.3579 区間積逆像</a> (yukicoder contest 503 (2026-07-03) - D問題、diff <font color="blue">1738</font>)
 
 　
-<h2 id="階乗による二項係数計算">323. 階乗による二項係数計算</h2>
+<h2 id="階乗による二項係数計算">328. 階乗による二項係数計算</h2>
 
 ### 難易度統計
 
@@ -12866,7 +13008,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3826">No.3826 PRiSM Net</a> (TSG LIVE! 17 プログラミングコンテスト (2026-11-22) - F問題、diff <font color="orange">2530</font>)
 
 　
-<h2 id="多次元コストを一次元に翻訳">324. 多次元コストを一次元に翻訳</h2>
+<h2 id="多次元コストを一次元に翻訳">329. 多次元コストを一次元に翻訳</h2>
 
 ### 難易度統計
 
@@ -12897,7 +13039,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3746">No.3746 Swap and LIS</a> (yukicoder contest 515 (2026-09-25) - A問題、diff <font color="yellowgreen">2161</font>)
 
 　
-<h2 id="法B係数連立一次方程式の解の存在判定">325. 法B係数連立一次方程式の解の存在判定</h2>
+<h2 id="法B係数連立一次方程式の解の存在判定">330. 法B係数連立一次方程式の解の存在判定</h2>
 
 ### 難易度統計
 
@@ -12935,7 +13077,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3580">No.3580 二成分の和</a> (yukicoder contest 503 (2026-07-03) - E問題、diff <font color="yellowgreen">2160</font>)
 
 　
-<h2 id="DAG上の経路数え上げ">326. DAG上の経路数え上げ</h2>
+<h2 id="DAG上の経路数え上げ">331. DAG上の経路数え上げ</h2>
 
 ### 難易度統計
 
@@ -12971,7 +13113,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2966">No.2966 Simple Plus Minus Problem</a> (yukicoder contest 453 (2024-11-16) - G問題、diff <font color="yellowgreen">2130</font>)
 
 　
-<h2 id="操作・遷移の纏め上げ">327. 操作・遷移の纏め上げ</h2>
+<h2 id="操作・遷移の纏め上げ">332. 操作・遷移の纏め上げ</h2>
 
 ### 難易度統計
 
@@ -13034,7 +13176,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2995">No.2995 The Ruler Sequence Concatenation</a> (Advent Calendar Contest 2024 (2024-12-01) - S問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="部分集合DP">328. 部分集合DP</h2>
+<h2 id="部分集合DP">333. 部分集合DP</h2>
 
 ### 難易度統計
 
@@ -13056,7 +13198,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2955">No.2955 Pizza Delivery Plan</a> (yukicoder contest 452 (2024-11-08) - C問題、diff <font color="blue">1728</font>)
 
 　
-<h2 id="外積による三角形の面積計算">329. 外積による三角形の面積計算</h2>
+<h2 id="外積による三角形の面積計算">334. 外積による三角形の面積計算</h2>
 
 ### 難易度統計
 
@@ -13086,7 +13228,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3437">No.3437 [Cherry 8th Tune C] Silhouette</a> (yukicoder contest 491 Go on Back!! (2026-01-23) - E問題、diff <font color="yellowgreen">2163</font>)
 
 　
-<h2 id="写像・配列を像・頻度表で管理">330. 写像・配列を像・頻度表で管理</h2>
+<h2 id="写像・配列を像・頻度表で管理">335. 写像・配列を像・頻度表で管理</h2>
 
 ### 難易度統計
 
@@ -13150,7 +13292,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2918">No.2918 Divide Applicants Fairly</a> (単発出題、diffデータなし)
 
 　
-<h2 id="階乗逆元計算">331. 階乗逆元計算</h2>
+<h2 id="階乗逆元計算">336. 階乗逆元計算</h2>
 
 ### 難易度統計
 
@@ -13219,7 +13361,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3852">No.3852 Partition into 2-edge paths</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - F問題、diffデータなし)
 
 　
-<h2 id="Vieta Jumping">332. Vieta Jumping</h2>
+<h2 id="Vieta Jumping">337. Vieta Jumping</h2>
 
 ### 難易度統計
 
@@ -13240,7 +13382,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2253">No.2253 Ignore Subtle Differences</a> (yukicoder contest 382 (2023-03-24) - B問題、diff <font color="blue">1768</font>)
 
 　
-<h2 id="経路数え上げ">333. 経路数え上げ</h2>
+<h2 id="経路数え上げ">338. 経路数え上げ</h2>
 
 ### 難易度統計
 
@@ -13289,7 +13431,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3315">No.3315 FPS Game</a> (yukicoder contest 486 オムニバス (2025-10-24) - H問題、diff <font color="yellowgreen">2308</font>)
 
 　
-<h2 id="最短経路長計算">334. 最短経路長計算</h2>
+<h2 id="最短経路長計算">339. 最短経路長計算</h2>
 
 ### 難易度統計
 
@@ -13352,6 +13494,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3669">No.3669 誤差絶不允許</a> (yukicoder contest 512 BONSAI (2026-09-04) - D問題、diff <font color="orange">2641</font>)
 - <a href="https://yukicoder.me/problems/no/3712">No.3712 Urban Train</a> (yukicoder contest 513 ゆーてぃーお誕生日コンテスト2026 (2026-09-11) - G問題、diff <font color="deepskyblue">1512</font>)
 - <a href="https://yukicoder.me/problems/no/3825">No.3825 Jump</a> (TSG LIVE! 17 プログラミングコンテスト (2026-11-22) - E問題、diff <font color="yellowgreen">2275</font>)
+- <a href="https://yukicoder.me/problems/no/3893">No.3893 Technique, Bit by Bit</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - F問題、diffデータなし)
 
 ##### ★★★
 
@@ -13374,6 +13517,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3463">No.3463 Beltway</a> (MMA Contest 021 (2026-02-28) - K問題、diff <font color="blue">1722</font>)
 - <a href="https://yukicoder.me/problems/no/3599">No.3599 Queen Moving Query</a> (yukicoder contest 506 裏・クイーンコンテスト (2026-07-24) - E問題、diff <font color="yellowgreen">2188</font>)
 - <a href="https://yukicoder.me/problems/no/3810">No.3810 Binary Shortest Path Query</a> (yukicoder contest 524 (2026-11-20) - C問題、diff <font color="blue">1969</font>)
+- <a href="https://yukicoder.me/problems/no/3894">No.3894 Cheering Run</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - G問題、diffデータなし)
 
 ##### ★★★☆
 
@@ -13382,7 +13526,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2909">No.2909 Imaginary Summer</a> (単発出題、diffデータなし)
 
 　
-<h2 id="max・min・絶対値の場合分けによる一次式への翻訳一次式の最大・最小値計算">335. max・min・絶対値の場合分けによる一次式への翻訳一次式の最大・最小値計算</h2>
+<h2 id="max・min・絶対値の場合分けによる一次式への翻訳一次式の最大・最小値計算">340. max・min・絶対値の場合分けによる一次式への翻訳一次式の最大・最小値計算</h2>
 
 ### 難易度統計
 
@@ -13403,7 +13547,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2227">No.2227 King Kraken's Attack</a> (yukicoder contest 378 (2023-02-24) - D問題、diff <font color="blue">1773</font>)
 
 　
-<h2 id="価値上限ありナップサック最適化">336. 価値上限ありナップサック最適化</h2>
+<h2 id="価値上限ありナップサック最適化">341. 価値上限ありナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -13424,7 +13568,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2329">No.2329 Nafmo、イカサマをする</a> (MMA Contest 015  (2023-05-28) - H問題、diff <font color="blue">1774</font>)
 
 　
-<h2 id="凸多角形の面積計算">337. 凸多角形の面積計算</h2>
+<h2 id="凸多角形の面積計算">342. 凸多角形の面積計算</h2>
 
 ### 難易度統計
 
@@ -13445,7 +13589,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3100">No.3100 Parallel Translated</a> (yukicoder contest 464 (2025-04-11) - B問題、diff <font color="blue">1777</font>)
 
 　
-<h2 id="損をしない変形">338. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#損をしない変形">損をしない変形</a></h2>
+<h2 id="損をしない変形">343. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#損をしない変形">損をしない変形</a></h2>
 
 ### 難易度統計
 
@@ -13488,6 +13632,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3512">No.3512 moesode</a> (yukicoder contest 497 聖光学院プログラミングコンテスト2026 day1 (2026-04-24) - B問題、diff <font color="deepskyblue">1505</font>)
 - <a href="https://yukicoder.me/problems/no/3558">No.3558 Dominoes, Black and White</a> (KCPC新歓杯2026 (2026-05-29) - D問題、diff <font color="blue">1683</font>)
 - <a href="https://yukicoder.me/problems/no/3622">No.3622 Perfect Matching of Crab</a> (yukicoder contest 509 (2026-08-14) - A問題、diff <font color="green">825</font>)
+- <a href="https://yukicoder.me/problems/no/3890">No.3890 Tackle and Warped Wall</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - C問題、diffデータなし)
 
 ##### ★★☆
 
@@ -13516,6 +13661,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3303">No.3303 Heal Slimes 2</a> (yukicoder contest MMA Contest 020 (2025-10-05) - J問題、diff <font color="yellowgreen">2324</font>)
 - <a href="https://yukicoder.me/problems/no/3417">No.3417 Tired Santa</a> (Advent Calendar Contest 2025 (2025-12-01) - X問題、diff <font color="orange">2492</font>)
 - <a href="https://yukicoder.me/problems/no/3808">No.3808 Welcome to Mid Difficulty Problems</a> (yukicoder contest 524 (2026-11-20) - A問題、diff <font color="deepskyblue">1285</font>)
+- <a href="https://yukicoder.me/problems/no/3892">No.3892 Cliff Dimension</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - E問題、diffデータなし)
 
 ##### ★★★
 
@@ -13551,7 +13697,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2987">No.2987 Colorful University of Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - K問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="ディオファントス方程式の解の存在判定">339. ディオファントス方程式の解の存在判定</h2>
+<h2 id="ディオファントス方程式の解の存在判定">344. ディオファントス方程式の解の存在判定</h2>
 
 ### 難易度統計
 
@@ -13591,7 +13737,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3580">No.3580 二成分の和</a> (yukicoder contest 503 (2026-07-03) - E問題、diff <font color="yellowgreen">2160</font>)
 
 　
-<h2 id="閉路検出">340. 閉路検出</h2>
+<h2 id="閉路検出">345. 閉路検出</h2>
 
 ### 難易度統計
 
@@ -13629,7 +13775,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3508">No.3508 OR Mapping</a> (CPCTF 2026: PPC (2026-04-17) - L問題、diff <font color="yellowgreen">2065</font>)
 
 　
-<h2 id="順列型行列全探索">341. 順列型行列全探索</h2>
+<h2 id="順列型行列全探索">346. 順列型行列全探索</h2>
 
 ### 難易度統計
 
@@ -13650,7 +13796,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3727">No.3727 Garden Master</a> (グリッド構築24題 (2026-09-19) - G問題、diff <font color="blue">1792</font>)
 
 　
-<h2 id="相手の選択肢をなくす戦略">342. 相手の選択肢をなくす戦略</h2>
+<h2 id="相手の選択肢をなくす戦略">347. 相手の選択肢をなくす戦略</h2>
 
 ### 難易度統計
 
@@ -13675,7 +13821,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3137">No.3137 Non-Intersect Chord Triangle Game</a> (yukicoder contest 466 オムニバスコンテスト (2025-05-02) - F問題、diff <font color="yellowgreen">2066</font>)
 
 　
-<h2 id="素数列挙">343. 素数列挙</h2>
+<h2 id="素数列挙">348. 素数列挙</h2>
 
 ### 難易度統計
 
@@ -13727,7 +13873,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2725">No.2725 Coprime Game 2</a> (yukicoder contest 427 (ゲーム問題コンテスト) (2024-04-12) - E問題、diff <font color="blue">1944</font>)
 
 　
-<h2 id="moddint型">344. moddint型</h2>
+<h2 id="moddint型">349. moddint型</h2>
 
 ### 難易度統計
 
@@ -13748,7 +13894,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3717">No.3717 GCD LCM GCD</a> (yukicoder contest 514 (2026-09-18) - D問題、diff <font color="blue">1801</font>)
 
 　
-<h2 id="付値によるGCD計算">345. 付値によるGCD計算</h2>
+<h2 id="付値によるGCD計算">350. 付値によるGCD計算</h2>
 
 ### 難易度統計
 
@@ -13769,7 +13915,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3717">No.3717 GCD LCM GCD</a> (yukicoder contest 514 (2026-09-18) - D問題、diff <font color="blue">1801</font>)
 
 　
-<h2 id="冪乗計算">346. 冪乗計算</h2>
+<h2 id="冪乗計算">351. 冪乗計算</h2>
 
 ### 難易度統計
 
@@ -13913,7 +14059,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3635">No.3635 Probability trip</a> (yukicoder contest 510 数学まみれコンテスト (2026-08-21) - F問題、diff <font color="blue">1810</font>)
 
 　
-<h2 id="２種の数値を足し引きして１種に帰着">347. ２種の数値を足し引きして１種に帰着</h2>
+<h2 id="２種の数値を足し引きして１種に帰着">352. ２種の数値を足し引きして１種に帰着</h2>
 
 ### 難易度統計
 
@@ -13946,7 +14092,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2957">No.2957 Combo Deck Builder</a> (yukicoder contest 452 (2024-11-08) - E問題、diff <font color="orange">2585</font>)
 
 　
-<h2 id="バケットソート緩和">348. バケットソート緩和</h2>
+<h2 id="バケットソート緩和">353. バケットソート緩和</h2>
 
 ### 難易度統計
 
@@ -13967,7 +14113,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2126">No.2126 MEX Game</a> (yukicoder contest 368 (2022-11-18) - C問題、diff <font color="blue">1803</font>)
 
 　
-<h2 id="経路・手順・遷移の構築">349. 経路・手順・遷移の構築</h2>
+<h2 id="経路・手順・遷移の構築">354. 経路・手順・遷移の構築</h2>
 
 ### 難易度統計
 
@@ -14019,7 +14165,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2411">No.2411 Reverse Directions</a> (yukicoder contest 401 (2023-08-11) - E問題、diff <font color="yellowgreen">2068</font>)
 
 　
-<h2 id="modint型">350. modint型</h2>
+<h2 id="modint型">355. modint型</h2>
 
 ### 難易度統計
 
@@ -14256,7 +14402,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3852">No.3852 Partition into 2-edge paths</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - F問題、diffデータなし)
 
 　
-<h2 id="2集合間距離計算">351. 2集合間距離計算</h2>
+<h2 id="2集合間距離計算">356. 2集合間距離計算</h2>
 
 ### 難易度統計
 
@@ -14278,7 +14424,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3072">No.3072 Speedrun Query</a> (yukicoder contest 461 (2025-03-21) - I問題、diff <font color="blue">1671</font>)
 
 　
-<h2 id="最終手番に注目">352. 最終手番に注目</h2>
+<h2 id="最終手番に注目">357. 最終手番に注目</h2>
 
 ### 難易度統計
 
@@ -14325,7 +14471,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2727">No.2727 Tetrahedron Game</a> (yukicoder contest 427 (ゲーム問題コンテスト) (2024-04-12) - G問題、diff <font color="orange">2421</font>)
 
 　
-<h2 id="01列の累積和との内積計算">353. 01列の累積和との内積計算</h2>
+<h2 id="01列の累積和との内積計算">358. 01列の累積和との内積計算</h2>
 
 ### 難易度統計
 
@@ -14355,7 +14501,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3377">No.3377 Sigma Index × A Problems</a> (yukicoder contest 489 (2025-11-21) - F問題、diff <font color="orange">2516</font>)
 
 　
-<h2 id="内積と作用素の転置の関係">354. 内積と作用素の転置の関係</h2>
+<h2 id="内積と作用素の転置の関係">359. 内積と作用素の転置の関係</h2>
 
 ### 難易度統計
 
@@ -14385,7 +14531,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3377">No.3377 Sigma Index × A Problems</a> (yukicoder contest 489 (2025-11-21) - F問題、diff <font color="orange">2516</font>)
 
 　
-<h2 id="解法場合分け">355. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#解法場合分け">解法場合分け</a></h2>
+<h2 id="解法場合分け">360. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#解法場合分け">解法場合分け</a></h2>
 
 ### 難易度統計
 
@@ -14426,7 +14572,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2918">No.2918 Divide Applicants Fairly</a> (単発出題、diffデータなし)
 
 　
-<h2 id="ミラー戦略">356. ミラー戦略</h2>
+<h2 id="ミラー戦略">361. ミラー戦略</h2>
 
 ### 難易度統計
 
@@ -14481,7 +14627,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3090">No.3090 NimNim</a> (yukicoder contest 463 (2025-04-04) - H問題、diff <font color="yellowgreen">2288</font>)
 
 　
-<h2 id="多項定理">357. 多項定理</h2>
+<h2 id="多項定理">362. 多項定理</h2>
 
 ### 難易度統計
 
@@ -14507,7 +14653,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2582">No.2582 Random Average^K</a> (Advent Calendar Contest 2023 (2023-12-01) - J問題、diff <font color="orange">2401</font>)
 
 　
-<h2 id="平方数列の累積和計算">358. 平方数列の累積和計算</h2>
+<h2 id="平方数列の累積和計算">363. 平方数列の累積和計算</h2>
 
 ### 難易度統計
 
@@ -14537,7 +14683,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3328">No.3328 岩井ツリーグラフ</a> (第2回 岩井星人アンソロジープログラミングコンテスト Extra (2025-11-01) - F問題、diff <font color="deepskyblue">1461</font>)
 
 　
-<h2 id="DAGを骨格に持つ二重グラフの最短経路長計算">359. DAGを骨格に持つ二重グラフの最短経路長計算</h2>
+<h2 id="DAGを骨格に持つ二重グラフの最短経路長計算">364. DAGを骨格に持つ二重グラフの最短経路長計算</h2>
 
 ### 難易度統計
 
@@ -14570,7 +14716,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3121">No.3121 Prime Dance</a> (CPCTF 2025 : PPC (2025-04-18) - O問題、diff <font color="orange">2436</font>)
 
 　
-<h2 id="フェルマーの小定理">360. フェルマーの小定理</h2>
+<h2 id="フェルマーの小定理">365. フェルマーの小定理</h2>
 
 ### 難易度統計
 
@@ -14627,7 +14773,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2995">No.2995 The Ruler Sequence Concatenation</a> (Advent Calendar Contest 2024 (2024-12-01) - S問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="Dilworthの定理">361. Dilworthの定理</h2>
+<h2 id="Dilworthの定理">366. Dilworthの定理</h2>
 
 ### 難易度統計
 
@@ -14648,7 +14794,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2796">No.2796 Small Matryoshka</a> (yukicoder contest 435 (2024-06-28) - B問題、diff <font color="blue">1848</font>)
 
 　
-<h2 id="鎖への分割数の最小化">362. 鎖への分割数の最小化</h2>
+<h2 id="鎖への分割数の最小化">367. 鎖への分割数の最小化</h2>
 
 ### 難易度統計
 
@@ -14669,7 +14815,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2796">No.2796 Small Matryoshka</a> (yukicoder contest 435 (2024-06-28) - B問題、diff <font color="blue">1848</font>)
 
 　
-<h2 id="構築">363. 構築</h2>
+<h2 id="構築">368. 構築</h2>
 
 ### 難易度統計
 
@@ -14826,7 +14972,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2987">No.2987 Colorful University of Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - K問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="２変数決め打ち">364. ２変数決め打ち</h2>
+<h2 id="２変数決め打ち">369. ２変数決め打ち</h2>
 
 ### 難易度統計
 
@@ -14868,7 +15014,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2495">No.2495 Three Sets</a> (yukicoder contest 407 (2023-10-06) - D問題、diff <font color="orange">2421</font>)
 
 　
-<h2 id="集合の要素のリアクティブによる特定">365. 集合の要素のリアクティブによる特定</h2>
+<h2 id="集合の要素のリアクティブによる特定">370. 集合の要素のリアクティブによる特定</h2>
 
 ### 難易度統計
 
@@ -14889,7 +15035,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3521">No.3521 接線の傾き</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - D問題、diff <font color="blue">1859</font>)
 
 　
-<h2 id="排他的被覆数え上げ">366. 排他的被覆数え上げ</h2>
+<h2 id="排他的被覆数え上げ">371. 排他的被覆数え上げ</h2>
 
 ### 難易度統計
 
@@ -14910,7 +15056,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2381">No.2381 Gift Exchange Party</a> (yukicoder contest 397(群論コンテスト) (2023-07-14) - C問題、diff <font color="blue">1859</font>)
 
 　
-<h2 id="外積計算">367. 外積計算</h2>
+<h2 id="外積計算">372. 外積計算</h2>
 
 ### 難易度統計
 
@@ -14948,7 +15094,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3438">No.3438 [Cherry 8th Tune D] 競プロは向いてない</a> (yukicoder contest 491 Go on Back!! (2026-01-23) - F問題、diff <font color="yellowgreen">2343</font>)
 
 　
-<h2 id="独立事象の積への分解による確率計算・数え上げ">368. 独立事象の積への分解による確率計算・数え上げ</h2>
+<h2 id="独立事象の積への分解による確率計算・数え上げ">373. 独立事象の積への分解による確率計算・数え上げ</h2>
 
 ### 難易度統計
 
@@ -14988,7 +15134,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3366">No.3366 Reversible Tile:Revival</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - E問題、diff <font color="orange">2604</font>)
 
 　
-<h2 id="素数を法とする逆元計算">369. 素数を法とする逆元計算</h2>
+<h2 id="素数を法とする逆元計算">374. 素数を法とする逆元計算</h2>
 
 ### 難易度統計
 
@@ -15094,7 +15240,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3852">No.3852 Partition into 2-edge paths</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - F問題、diffデータなし)
 
 　
-<h2 id="頂点倍化">370. 頂点倍化</h2>
+<h2 id="頂点倍化">375. 頂点倍化</h2>
 
 ### 難易度統計
 
@@ -15138,7 +15284,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3599">No.3599 Queen Moving Query</a> (yukicoder contest 506 裏・クイーンコンテスト (2026-07-24) - E問題、diff <font color="yellowgreen">2188</font>)
 
 　
-<h2 id="コスト最小化をコスト決め打ちの成功判定に帰着">371. コスト最小化をコスト決め打ちの成功判定に帰着</h2>
+<h2 id="コスト最小化をコスト決め打ちの成功判定に帰着">376. コスト最小化をコスト決め打ちの成功判定に帰着</h2>
 
 ### 難易度統計
 
@@ -15173,7 +15319,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3368">No.3368 トッピング</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - G問題、diff <font color="orange">2790</font>)
 
 　
-<h2 id="フロベニウス数に注目">372. フロベニウス数に注目</h2>
+<h2 id="フロベニウス数に注目">377. フロベニウス数に注目</h2>
 
 ### 難易度統計
 
@@ -15202,7 +15348,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2519">No.2519 Coins in Array</a> (yukicoder contest 410 (2023-10-27) - E問題、diff <font color="yellowgreen">2069</font>)
 
 　
-<h2 id="リアクティブによる特定">373. リアクティブによる特定</h2>
+<h2 id="リアクティブによる特定">378. リアクティブによる特定</h2>
 
 ### 難易度統計
 
@@ -15267,7 +15413,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3592">No.3592 I Love LIS</a> (yukicoder contest 505 (2026-07-17) - C問題、diff <font color="red">2843</font>)
 
 　
-<h2 id="選択回数依存コスト重複選択可ナップサック最適化">374. 選択回数依存コスト重複選択可ナップサック最適化</h2>
+<h2 id="選択回数依存コスト重複選択可ナップサック最適化">379. 選択回数依存コスト重複選択可ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -15288,7 +15434,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2701">No.2701 A cans -> B cans</a> (yukicoder contest 424 (2024-03-29) - C問題、diff <font color="blue">1900</font>)
 
 　
-<h2 id="可換な操作・選択の最終結果に注目した確率計算">375. 可換な操作・選択の最終結果に注目した確率計算</h2>
+<h2 id="可換な操作・選択の最終結果に注目した確率計算">380. 可換な操作・選択の最終結果に注目した確率計算</h2>
 
 ### 難易度統計
 
@@ -15309,7 +15455,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3483">No.3483 A Forbidden Fruit</a> (yukicoder contest 495 (2026-03-27) - C問題、diff <font color="blue">1914</font>)
 
 　
-<h2 id="良いケースに帰着">376. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#良いケースに帰着">良いケースに帰着</a></h2>
+<h2 id="良いケースに帰着">381. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#良いケースに帰着">良いケースに帰着</a></h2>
 
 ### 難易度統計
 
@@ -15357,7 +15503,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2987">No.2987 Colorful University of Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - K問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="Manacherのアルゴリズム">377. Manacherのアルゴリズム</h2>
+<h2 id="Manacherのアルゴリズム">382. Manacherのアルゴリズム</h2>
 
 ### 難易度統計
 
@@ -15378,7 +15524,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3392">No.3392 Count 23578 Sequence</a> (yukicoder contest 490 (2025-11-28) - F問題、diff <font color="blue">1927</font>)
 
 　
-<h2 id="回文数え上げ">378. 回文数え上げ</h2>
+<h2 id="回文数え上げ">383. 回文数え上げ</h2>
 
 ### 難易度統計
 
@@ -15399,44 +15545,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3392">No.3392 Count 23578 Sequence</a> (yukicoder contest 490 (2025-11-28) - F問題、diff <font color="blue">1927</font>)
 
 　
-<h2 id="next DP">379. next DP</h2>
-
-### 難易度統計
-
-「next DP」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★2.5／diff <font color="blue">1929</font>
-- 2026年: ★2.5／diff <font color="blue">1687</font>
-- 2025年: ★2.6／diff <font color="blue">1850</font>
-- 2024年: ★2.6／diff <font color="yellowgreen">2148</font>
-- 2023年: ★データなし／diffデータなし
-- 2022年: ★データなし／diffデータなし
-
-### レベル別問題一覧
-
-「next DP」を主たる解法に含む問題のレベルごとの一覧です。
-
-##### ★★
-
-- <a href="https://yukicoder.me/problems/no/3014">No.3014 岩井満足性問題</a> (第1回 岩井星人アンソロジープログラミングコンテスト (2025-01-25) - E問題、diff <font color="deepskyblue">1398</font>)
-
-##### ★★☆
-
-- <a href="https://yukicoder.me/problems/no/2943">No.2943 Sigma String of String Score Problem</a> (yukicoder contest 450 (2024-10-18) - G問題、diff <font color="blue">1957</font>)
-- <a href="https://yukicoder.me/problems/no/2964">No.2964 Obstruction Bingo</a> (yukicoder contest 453 (2024-11-16) - E問題、diff <font color="blue">1762</font>)
-- <a href="https://yukicoder.me/problems/no/2982">No.2982 Logic Battle</a> (Advent Calendar Contest 2024 (2024-12-01) - F問題、diff <font color="orange">2533</font>)
-- <a href="https://yukicoder.me/problems/no/3071">No.3071 Double Speedrun</a> (yukicoder contest 461 (2025-03-21) - H問題、diff <font color="yellowgreen">2011</font>)
-- <a href="https://yukicoder.me/problems/no/3391">No.3391 Line up Dominoes</a> (yukicoder contest 490 (2025-11-28) - E問題、diff <font color="blue">1634</font>)
-- <a href="https://yukicoder.me/problems/no/3491">No.3491 右結合的総乗</a> (yukicoder contest 496 (2026-04-03) - D問題、diff <font color="blue">1636</font>)
-- <a href="https://yukicoder.me/problems/no/3716">No.3716 Keep it Integer</a> (yukicoder contest 514 (2026-09-18) - C問題、diff <font color="blue">1739</font>)
-
-##### ★★★
-
-- <a href="https://yukicoder.me/problems/no/2975">No.2975 単調増加部分積</a> (yukicoder contest 454 (2024-11-29) - G問題、diff <font color="yellowgreen">2342</font>)
-- <a href="https://yukicoder.me/problems/no/3041">No.3041 非対称じゃんけん</a> (yukicoder contest 458 (2025-02-28) - G問題、diff <font color="blue">1908</font>)
-- <a href="https://yukicoder.me/problems/no/3403">No.3403 Count 1210 Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - J問題、diff <font color="yellowgreen">2300</font>)
-
-　
-<h2 id="蛇行順による行列の構築">380. 蛇行順による行列の構築</h2>
+<h2 id="蛇行順による行列の構築">384. 蛇行順による行列の構築</h2>
 
 ### 難易度統計
 
@@ -15461,7 +15570,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3734">No.3734 No Flat Notes</a> (グリッド構築24題 (2026-09-19) - N問題、diff <font color="orange">2727</font>)
 
 　
-<h2 id="法B係数連立一次方程式の解の数え上げ">381. 法B係数連立一次方程式の解の数え上げ</h2>
+<h2 id="法B係数連立一次方程式の解の数え上げ">385. 法B係数連立一次方程式の解の数え上げ</h2>
 
 ### 難易度統計
 
@@ -15485,7 +15594,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3255">No.3255 01 Matrix Counting</a> (yukicoder contest  481（菁々祭プログラミングコンテスト2025） (2025-09-05) - D問題、diff <font color="blue">1883</font>)
 
 　
-<h2 id="01グリッドの構築">382. 01グリッドの構築</h2>
+<h2 id="01グリッドの構築">386. 01グリッドの構築</h2>
 
 ### 難易度統計
 
@@ -15521,7 +15630,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3733">No.3733 My First Grid</a> (グリッド構築24題 (2026-09-19) - M問題、diff <font color="orange">2411</font>)
 
 　
-<h2 id="貪欲法による構築">383. 貪欲法による構築</h2>
+<h2 id="貪欲法による構築">387. 貪欲法による構築</h2>
 
 ### 難易度統計
 
@@ -15553,7 +15662,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3730">No.3730 Jagged Minesweeper</a> (グリッド構築24題 (2026-09-19) - J問題、diff <font color="red">2800</font>)
 
 　
-<h2 id="四乗数列の累積和計算">384. 四乗数列の累積和計算</h2>
+<h2 id="四乗数列の累積和計算">388. 四乗数列の累積和計算</h2>
 
 ### 難易度統計
 
@@ -15574,7 +15683,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3505">No.3505 Sum of Prod of Root</a> (CPCTF 2026: PPC (2026-04-17) - I問題、diff <font color="blue">1986</font>)
 
 　
-<h2 id="立方数列の累積和計算">385. 立方数列の累積和計算</h2>
+<h2 id="立方数列の累積和計算">389. 立方数列の累積和計算</h2>
 
 ### 難易度統計
 
@@ -15595,7 +15704,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3505">No.3505 Sum of Prod of Root</a> (CPCTF 2026: PPC (2026-04-17) - I問題、diff <font color="blue">1986</font>)
 
 　
-<h2 id="必勝戦略のリアクティブ化">386. 必勝戦略のリアクティブ化</h2>
+<h2 id="必勝戦略のリアクティブ化">390. 必勝戦略のリアクティブ化</h2>
 
 ### 難易度統計
 
@@ -15625,7 +15734,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3878">No.3878 Game on Centipede-like Graph</a> (yukicoder contest 527 (2026-12-11) - H問題、diffデータなし)
 
 　
-<h2 id="始点と終点からの最短・最長経路長計算">387. 始点と終点からの最短・最長経路長計算</h2>
+<h2 id="始点と終点からの最短・最長経路長計算">391. 始点と終点からの最短・最長経路長計算</h2>
 
 ### 難易度統計
 
@@ -15662,7 +15771,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2411">No.2411 Reverse Directions</a> (yukicoder contest 401 (2023-08-11) - E問題、diff <font color="yellowgreen">2068</font>)
 
 　
-<h2 id="★2.5以下のニム必勝戦略要求">388. ★2.5以下のニム必勝戦略要求</h2>
+<h2 id="★2.5以下のニム必勝戦略要求">392. ★2.5以下のニム必勝戦略要求</h2>
 
 ### 難易度統計
 
@@ -15683,7 +15792,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2059">No.2059 Odd Move Nim</a> (yukicoder contest 358 (2022-08-26) - D問題、diff <font color="yellowgreen">2008</font>)
 
 　
-<h2 id="自明な違反解の変形による解の構築">389. 自明な違反解の変形による解の構築</h2>
+<h2 id="自明な違反解の変形による解の構築">393. 自明な違反解の変形による解の構築</h2>
 
 ### 難易度統計
 
@@ -15722,7 +15831,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3843">No.3843 PACHINKO</a> (Advent Calendar Contest 2026 (2026-12-01) - A問題、diffデータなし)
 
 　
-<h2 id="有理数型">390. 有理数型</h2>
+<h2 id="有理数型">394. 有理数型</h2>
 
 ### 難易度統計
 
@@ -15767,7 +15876,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3400">No.3400 Nana's Plus Permutation Game (7 + 7) ÷ 7</a> (Advent Calendar Contest 2025 (2025-12-01) - G問題、diff <font color="darkgoldenrod ">3296</font>)
 
 　
-<h2 id="★2.5以下のワーシャル・フロイド法要求">391. ★2.5以下のワーシャル・フロイド法要求</h2>
+<h2 id="★2.5以下のワーシャル・フロイド法要求">395. ★2.5以下のワーシャル・フロイド法要求</h2>
 
 ### 難易度統計
 
@@ -15789,7 +15898,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2640">No.2640 traO Stamps</a> (traP 作問ハッカソンコンテスト 002(day2) (2024-02-19) - D問題、diff <font color="blue">1717</font>)
 
 　
-<h2 id="順列から1を引いて合同式に帰着">392. 順列から1を引いて合同式に帰着</h2>
+<h2 id="順列から1を引いて合同式に帰着">396. 順列から1を引いて合同式に帰着</h2>
 
 ### 難易度統計
 
@@ -15811,7 +15920,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3267">No.3267 PQ Straight</a> (yukicoder contest 482 (2025-09-12) - A問題、diff <font color="green">1184</font>)
 
 　
-<h2 id="連分数展開">393. 連分数展開</h2>
+<h2 id="連分数展開">397. 連分数展開</h2>
 
 ### 難易度統計
 
@@ -15836,7 +15945,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2602">No.2602 Real Collider</a> (yukicoder contest 414 (2024-01-12) - D問題、diff <font color="orange">2419</font>)
 
 　
-<h2 id="周期的構築">394. 周期的構築</h2>
+<h2 id="周期的構築">398. 周期的構築</h2>
 
 ### 難易度統計
 
@@ -15879,7 +15988,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2411">No.2411 Reverse Directions</a> (yukicoder contest 401 (2023-08-11) - E問題、diff <font color="yellowgreen">2068</font>)
 
 　
-<h2 id="テストケースの構築">395. テストケースの構築</h2>
+<h2 id="テストケースの構築">399. テストケースの構築</h2>
 
 ### 難易度統計
 
@@ -15900,7 +16009,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2700">No.2700 Please Hack Greedy Solution!</a> (yukicoder contest 424 (2024-03-29) - B問題、diff <font color="yellowgreen">2030</font>)
 
 　
-<h2 id="連続する桁に条件が課された数の最小化">396. 連続する桁に条件が課された数の最小化</h2>
+<h2 id="連続する桁に条件が課された数の最小化">400. 連続する桁に条件が課された数の最小化</h2>
 
 ### 難易度統計
 
@@ -15925,7 +16034,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3628">No.3628 Sum of Superfibonacci Numbers</a> (yukicoder contest 509 (2026-08-14) - G問題、diff <font color="orange">2505</font>)
 
 　
-<h2 id="乱択による構築">397. 乱択による構築</h2>
+<h2 id="乱択による構築">401. 乱択による構築</h2>
 
 ### 難易度統計
 
@@ -15956,7 +16065,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2900">No.2900 Star Divine</a> (yukicoder contest 447 オムニバス (2024-09-20) - G問題、diff <font color="orange">2799</font>)
 
 　
-<h2 id="和・積への分解によるオーバーフロー回避">398. 和・積への分解によるオーバーフロー回避</h2>
+<h2 id="和・積への分解によるオーバーフロー回避">402. 和・積への分解によるオーバーフロー回避</h2>
 
 ### 難易度統計
 
@@ -15981,7 +16090,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2602">No.2602 Real Collider</a> (yukicoder contest 414 (2024-01-12) - D問題、diff <font color="orange">2419</font>)
 
 　
-<h2 id="積和の公式">399. 積和の公式</h2>
+<h2 id="積和の公式">403. 積和の公式</h2>
 
 ### 難易度統計
 
@@ -16003,7 +16112,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3344">No.3344 Common Tangent Line</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - E問題、diff <font color="orange">2509</font>)
 
 　
-<h2 id="奇遇転置ソート">400. 奇遇転置ソート</h2>
+<h2 id="奇遇転置ソート">404. 奇遇転置ソート</h2>
 
 ### 難易度統計
 
@@ -16024,7 +16133,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3726">No.3726 Flawless Flow</a> (グリッド構築24題 (2026-09-19) - F問題、diff <font color="yellowgreen">2057</font>)
 
 　
-<h2 id="互換と置換の交換関係">401. 互換と置換の交換関係</h2>
+<h2 id="互換と置換の交換関係">405. 互換と置換の交換関係</h2>
 
 ### 難易度統計
 
@@ -16049,7 +16158,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3007">No.3007 組み紐</a> (yukicoder contest 455 (2025-01-17) - F問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="最遠点計算">402. 最遠点計算</h2>
+<h2 id="最遠点計算">406. 最遠点計算</h2>
 
 ### 難易度統計
 
@@ -16084,7 +16193,36 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3346">No.3346 Tree to DAG</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - G問題、diff <font color="red">2867</font>)
 
 　
-<h2 id="平均移動速度を用いた移動距離計算">403. 平均移動速度を用いた移動距離計算</h2>
+<h2 id="複数価値ナップサック最適化">407. 複数価値ナップサック最適化</h2>
+
+### 難易度統計
+
+「複数価値ナップサック最適化」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★2.5／diff <font color="yellowgreen">2121</font>
+- 2026年: ★2／diffデータなし
+- 2025年: ★2.7／diff <font color="yellowgreen">2121</font>
+- 2024年: ★データなし／diffデータなし
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「複数価値ナップサック最適化」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★★
+
+- <a href="https://yukicoder.me/problems/no/3890">No.3890 Tackle and Warped Wall</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - C問題、diffデータなし)
+
+##### ★★☆
+
+- <a href="https://yukicoder.me/problems/no/3302">No.3302 Sense Battle</a> (yukicoder contest MMA Contest 020 (2025-10-05) - I問題、diff <font color="blue">1620</font>)
+
+##### ★★★
+
+- <a href="https://yukicoder.me/problems/no/3058">No.3058 Deque and Brackets</a> (yukicoder contest 460 (2025-03-14) - C問題、diff <font color="orange">2622</font>)
+
+　
+<h2 id="平均移動速度を用いた移動距離計算">408. 平均移動速度を用いた移動距離計算</h2>
 
 ### 難易度統計
 
@@ -16109,7 +16247,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2586">No.2586 Yet Another Sugoroku Problem</a> (Advent Calendar Contest 2023 (2023-12-01) - N問題、diff <font color="yellowgreen">2348</font>)
 
 　
-<h2 id="上限・下限値に言及する質問">404. 上限・下限値に言及する質問</h2>
+<h2 id="上限・下限値に言及する質問">409. 上限・下限値に言及する質問</h2>
 
 ### 難易度統計
 
@@ -16139,7 +16277,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3400">No.3400 Nana's Plus Permutation Game (7 + 7) ÷ 7</a> (Advent Calendar Contest 2025 (2025-12-01) - G問題、diff <font color="darkgoldenrod ">3296</font>)
 
 　
-<h2 id="反射の倍化実装">405. 反射の倍化実装</h2>
+<h2 id="反射の倍化実装">410. 反射の倍化実装</h2>
 
 ### 難易度統計
 
@@ -16160,7 +16298,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2432">No.2432 Flip and Move</a> (traP 作問ハッカソンコンテスト 001 (2023-08-18) - I問題、diff <font color="yellowgreen">2191</font>)
 
 　
-<h2 id="ナップサック最適化損をしない変形">406. ナップサック最適化損をしない変形</h2>
+<h2 id="ナップサック最適化損をしない変形">411. ナップサック最適化損をしない変形</h2>
 
 ### 難易度統計
 
@@ -16181,7 +16319,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2309">No.2309 [Cherry 5th Tune D] 夏の先取り</a> (yukicoder contest 389 (Until that day when "Cherry Month" is over.) (2023-05-19) - E問題、diff <font color="yellowgreen">2193</font>)
 
 　
-<h2 id="成分の隣接関係が指定された構築">407. 成分の隣接関係が指定された構築</h2>
+<h2 id="成分の隣接関係が指定された構築">412. 成分の隣接関係が指定された構築</h2>
 
 ### 難易度統計
 
@@ -16214,7 +16352,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3734">No.3734 No Flat Notes</a> (グリッド構築24題 (2026-09-19) - N問題、diff <font color="orange">2727</font>)
 
 　
-<h2 id="木の最長経路長計算">408. 木の最長経路長計算</h2>
+<h2 id="木の最長経路長計算">413. 木の最長経路長計算</h2>
 
 ### 難易度統計
 
@@ -16239,7 +16377,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3272">No.3272 Separate Contractions</a> (yukicoder contest 482 (2025-09-12) - F問題、diff <font color="red">2868</font>)
 
 　
-<h2 id="木の直径計算">409. 木の直径計算</h2>
+<h2 id="木の直径計算">414. 木の直径計算</h2>
 
 ### 難易度統計
 
@@ -16264,7 +16402,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3272">No.3272 Separate Contractions</a> (yukicoder contest 482 (2025-09-12) - F問題、diff <font color="red">2868</font>)
 
 　
-<h2 id="定数倍メモリ削減">410. 定数倍メモリ削減</h2>
+<h2 id="定数倍メモリ削減">415. 定数倍メモリ削減</h2>
 
 ### 難易度統計
 
@@ -16285,7 +16423,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2510">No.2510 Six Cube Sum Counting</a> (yukicoder contest 409 (2023-10-20) - C問題、diff <font color="yellowgreen">2219</font>)
 
 　
-<h2 id="データ構造の変更箇所のみを戻す初期化">411. データ構造の変更箇所のみを戻す初期化</h2>
+<h2 id="データ構造の変更箇所のみを戻す初期化">416. データ構造の変更箇所のみを戻す初期化</h2>
 
 ### 難易度統計
 
@@ -16306,7 +16444,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2293">No.2293 無向辺 2-SAT</a> (yukicoder contest 387 (Union Find Contest) (2023-05-05) - E問題、diff <font color="yellowgreen">2237</font>)
 
 　
-<h2 id="ウノ計算全探索">412. ウノ計算全探索</h2>
+<h2 id="ウノ計算全探索">417. ウノ計算全探索</h2>
 
 ### 難易度統計
 
@@ -16327,7 +16465,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2148">No.2148 ひとりUNO</a> (Advent Calendar Contest 2022 (2022-12-01) - E問題、diff <font color="yellowgreen">2246</font>)
 
 　
-<h2 id="置換の位数計算">413. 置換の位数計算</h2>
+<h2 id="置換の位数計算">418. 置換の位数計算</h2>
 
 ### 難易度統計
 
@@ -16349,7 +16487,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2986">No.2986 Permutation Puzzle</a> (Advent Calendar Contest 2024 (2024-12-01) - J問題、diff <font color="orange">2654</font>)
 
 　
-<h2 id="最近点計算分割統治法（広義：decrease-and-conquer）">414. 最近点計算分割統治法（広義：decrease-and-conquer）</h2>
+<h2 id="最近点計算分割統治法（広義：decrease-and-conquer）">419. 最近点計算分割統治法（広義：decrease-and-conquer）</h2>
 
 ### 難易度統計
 
@@ -16370,7 +16508,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2743">No.2743 Twisted Lattice</a> (CPCTF 2024 : PPC (2024-04-20) - H問題、diff <font color="yellowgreen">2309</font>)
 
 　
-<h2 id="Cartesian tree">415. Cartesian tree</h2>
+<h2 id="Cartesian tree">420. Cartesian tree</h2>
 
 ### 難易度統計
 
@@ -16395,7 +16533,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3061">No.3061 Cut and Maximums</a> (yukicoder contest 460 (2025-03-14) - F問題、diff <font color="red">2971</font>)
 
 　
-<h2 id="四元数演算">416. 四元数演算</h2>
+<h2 id="四元数演算">421. 四元数演算</h2>
 
 ### 難易度統計
 
@@ -16416,7 +16554,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2189">No.2189 六平方和</a> (yukicoder contest 373 (2023-01-13) - F問題、diff <font color="yellowgreen">2339</font>)
 
 　
-<h2 id="四平方定理">417. 四平方定理</h2>
+<h2 id="四平方定理">422. 四平方定理</h2>
 
 ### 難易度統計
 
@@ -16437,7 +16575,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2189">No.2189 六平方和</a> (yukicoder contest 373 (2023-01-13) - F問題、diff <font color="yellowgreen">2339</font>)
 
 　
-<h2 id="平方数前計算による平方剰余判定">418. 平方数前計算による平方剰余判定</h2>
+<h2 id="平方数前計算による平方剰余判定">423. 平方数前計算による平方剰余判定</h2>
 
 ### 難易度統計
 
@@ -16458,7 +16596,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2189">No.2189 六平方和</a> (yukicoder contest 373 (2023-01-13) - F問題、diff <font color="yellowgreen">2339</font>)
 
 　
-<h2 id="線形な振動計算再帰">419. 線形な振動計算再帰</h2>
+<h2 id="線形な振動計算再帰">424. 線形な振動計算再帰</h2>
 
 ### 難易度統計
 
@@ -16479,7 +16617,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3559">No.3559 +A,-B</a> (KCPC新歓杯2026 (2026-05-29) - E問題、diff <font color="yellowgreen">2358</font>)
 
 　
-<h2 id="全順序集合を状態に持つゲームをP状態とN状態の区間に分割">420. 全順序集合を状態に持つゲームをP状態とN状態の区間に分割</h2>
+<h2 id="全順序集合を状態に持つゲームをP状態とN状態の区間に分割">425. 全順序集合を状態に持つゲームをP状態とN状態の区間に分割</h2>
 
 ### 難易度統計
 
@@ -16500,7 +16638,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2551">No.2551 2, 3, 5, 7 Game</a> (MMA Contest 017 (2023-11-25) - E問題、diff <font color="orange">2501</font>)
 
 　
-<h2 id="必勝戦略のリアクティブによる特定">421. 必勝戦略のリアクティブによる特定</h2>
+<h2 id="必勝戦略のリアクティブによる特定">426. 必勝戦略のリアクティブによる特定</h2>
 
 ### 難易度統計
 
@@ -16521,7 +16659,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2502">No.2502 Optimization in the Dark</a> (yukicoder contest 408 (2023-10-13) - C問題、diff <font color="orange">2503</font>)
 
 　
-<h2 id="円の接線計算">422. 円の接線計算</h2>
+<h2 id="円の接線計算">427. 円の接線計算</h2>
 
 ### 難易度統計
 
@@ -16542,7 +16680,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3344">No.3344 Common Tangent Line</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - E問題、diff <font color="orange">2509</font>)
 
 　
-<h2 id="ニュートン法">423. ニュートン法</h2>
+<h2 id="ニュートン法">428. ニュートン法</h2>
 
 ### 難易度統計
 
@@ -16563,7 +16701,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2271">No.2271 平方根の１３桁精度近似計算</a> (yukicoder contest 384 (2023-04-14) - E問題、diff <font color="orange">2788</font>)
 
 　
-<h2 id="グリッドを行・列ごとに区間分解">424. グリッドを行・列ごとに区間分解</h2>
+<h2 id="グリッドを行・列ごとに区間分解">429. グリッドを行・列ごとに区間分解</h2>
 
 ### 難易度統計
 
@@ -16584,7 +16722,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3842">No.3842 マス目分割</a> (Mini^2 Contest (2026-11-30) - B問題、diffデータなし)
 
 　
-<h2 id="区間管理">425. 区間管理</h2>
+<h2 id="区間管理">430. 区間管理</h2>
 
 ### 難易度統計
 
@@ -16605,7 +16743,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3842">No.3842 マス目分割</a> (Mini^2 Contest (2026-11-30) - B問題、diffデータなし)
 
 　
-<h2 id="最大値・最小値の確率・期待値計算をイベントソートで処理">426. 最大値・最小値の確率・期待値計算をイベントソートで処理</h2>
+<h2 id="最大値・最小値の確率・期待値計算をイベントソートで処理">431. 最大値・最小値の確率・期待値計算をイベントソートで処理</h2>
 
 ### 難易度統計
 
@@ -16626,7 +16764,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3851">No.3851 Dreams</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - E問題、diffデータなし)
 
 　
-<h2 id="最短経路との交差判定">427. 最短経路との交差判定</h2>
+<h2 id="最短経路との交差判定">432. 最短経路との交差判定</h2>
 
 ### 難易度統計
 
@@ -16647,7 +16785,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3833">No.3833 Encounter</a> (yukicoder contest 525 作問ハッカソンコンテスト 004 Day1 (2026-11-27) - E問題、diffデータなし)
 
 　
-<h2 id="選択回数上限付き重複選択可ナップサック最適化">428. 選択回数上限付き重複選択可ナップサック最適化</h2>
+<h2 id="選択回数上限付き重複選択可ナップサック最適化">433. 選択回数上限付き重複選択可ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -16668,7 +16806,28 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3849">No.3849 遠足のおやつ</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - C問題、diffデータなし)
 
 　
-<h2 id="反転の遅延評価">429. 反転の遅延評価</h2>
+<h2 id="二次無理数の大小比較">434. 二次無理数の大小比較</h2>
+
+### 難易度統計
+
+「二次無理数の大小比較」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★2.5／diffデータなし
+- 2026年: ★2.5／diffデータなし
+- 2025年: ★データなし／diffデータなし
+- 2024年: ★データなし／diffデータなし
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「二次無理数の大小比較」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★★☆
+
+- <a href="https://yukicoder.me/problems/no/3882">No.3882 しかっケーキ</a> (Advent Calendar Contest 2026 (2026-12-01) - O問題、diffデータなし)
+
+　
+<h2 id="反転の遅延評価">435. 反転の遅延評価</h2>
 
 ### 難易度統計
 
@@ -16689,7 +16848,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3875">No.3875 Top Reverse</a> (yukicoder contest 527 (2026-12-11) - E問題、diffデータなし)
 
 　
-<h2 id="木の重心計算">430. 木の重心計算</h2>
+<h2 id="木の重心計算">436. 木の重心計算</h2>
 
 ### 難易度統計
 
@@ -16710,7 +16869,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3834">No.3834 Random K Choose On Tree</a> (yukicoder contest 525 作問ハッカソンコンテスト 004 Day1 (2026-11-27) - F問題、diffデータなし)
 
 　
-<h2 id="区間一次式加算更新">431. 区間一次式加算更新</h2>
+<h2 id="区間一次式加算更新">437. 区間一次式加算更新</h2>
 
 ### 難易度統計
 
@@ -16731,7 +16890,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2662">No.2662 Installing Cell Towers</a> (単発出題、diffデータなし)
 
 　
-<h2 id="桁の制約を位取り記法で翻訳">432. 桁の制約を位取り記法で翻訳</h2>
+<h2 id="桁の制約を位取り記法で翻訳">438. 桁の制約を位取り記法で翻訳</h2>
 
 ### 難易度統計
 
@@ -16761,7 +16920,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2144">No.2144 MM</a> (yukicoder contest 370 (2022-12-02) - E問題、diff <font color="orange">2500</font>)
 
 　
-<h2 id="言及する成分数を最大化する質問">433. 言及する成分数を最大化する質問</h2>
+<h2 id="言及する成分数を最大化する質問">439. 言及する成分数を最大化する質問</h2>
 
 ### 難易度統計
 
@@ -16790,7 +16949,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2496">No.2496 LCM between Permutations</a> (yukicoder contest 407 (2023-10-06) - E問題、diff <font color="yellowgreen">2309</font>)
 
 　
-<h2 id="パスカルの三角形">434. パスカルの三角形</h2>
+<h2 id="パスカルの三角形">440. パスカルの三角形</h2>
 
 ### 難易度統計
 
@@ -16816,7 +16975,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3492">No.3492 区間冪乗加算一点取得</a> (yukicoder contest 496 (2026-04-03) - E問題、diff <font color="blue">1636</font>)
 
 　
-<h2 id="コストなしナップサック最適化">435. コストなしナップサック最適化</h2>
+<h2 id="コストなしナップサック最適化">441. コストなしナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -16864,7 +17023,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3201">No.3201 Corporate Synergy</a> (yukicoder contest 473 第1回 生成AI作問コンテスト (2025-07-11) - G問題、diff <font color="blue">1855</font>)
 
 　
-<h2 id="一点を切片の差に翻訳">436. 一点を切片の差に翻訳</h2>
+<h2 id="一点を切片の差に翻訳">442. 一点を切片の差に翻訳</h2>
 
 ### 難易度統計
 
@@ -16890,7 +17049,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3213">No.3213 depth max K</a> (yukicoder contest 475 (ゆるCafe) (2025-07-25) - E問題、diff <font color="blue">1676</font>)
 
 　
-<h2 id="連結成分の値の更新">437. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#連結成分の値の更新">連結成分の値の更新</a></h2>
+<h2 id="連結成分の値の更新">443. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#連結成分の値の更新">連結成分の値の更新</a></h2>
 
 ### 難易度統計
 
@@ -16919,7 +17078,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3369">No.3369 Find MyakuMyaku</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - H問題、diff <font color="orange">2449</font>)
 
 　
-<h2 id="素数列による試し割り法">438. 素数列による試し割り法</h2>
+<h2 id="素数列による試し割り法">444. 素数列による試し割り法</h2>
 
 ### 難易度統計
 
@@ -16950,7 +17109,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3485">No.3485 Find 495-like Number</a> (yukicoder contest 495 (2026-03-27) - E問題、diff <font color="blue">1801</font>)
 
 　
-<h2 id="約数列挙">439. 約数列挙</h2>
+<h2 id="約数列挙">445. 約数列挙</h2>
 
 ### 難易度統計
 
@@ -17012,7 +17171,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3414">No.3414 Aperiodic Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - U問題、diff <font color="orange">2658</font>)
 
 　
-<h2 id="ヘルド・カープ法">440. ヘルド・カープ法</h2>
+<h2 id="ヘルド・カープ法">446. ヘルド・カープ法</h2>
 
 ### 難易度統計
 
@@ -17046,7 +17205,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3634">No.3634 Made to order</a> (yukicoder contest 510 数学まみれコンテスト (2026-08-21) - E問題、diff <font color="blue">1810</font>)
 
 　
-<h2 id="上限付き演算によるオーバーフロー回避">441. 上限付き演算によるオーバーフロー回避</h2>
+<h2 id="上限付き演算によるオーバーフロー回避">447. 上限付き演算によるオーバーフロー回避</h2>
 
 ### 難易度統計
 
@@ -17088,7 +17247,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="桁ごとに計算">442. 桁ごとに計算</h2>
+<h2 id="桁ごとに計算">448. 桁ごとに計算</h2>
 
 ### 難易度統計
 
@@ -17131,6 +17290,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3473">No.3473 AtCoder < CMS</a> (yukicoder contest 494 オムニバス (2026-03-20) - A問題、diff <font color="blue">1674</font>)
 - <a href="https://yukicoder.me/problems/no/3528">No.3528 Happy XOR Candy</a> (yukicoder contest 聖光学院プログラミングコンテスト2026 day2 (2026-05-04) - C問題、diff <font color="deepskyblue">1453</font>)
 - <a href="https://yukicoder.me/problems/no/3662">No.3662 yuu Hates Sigma Problem</a> (MMA Contest 022 (2026-08-30) - I問題、diff <font color="green">1055</font>)
+- <a href="https://yukicoder.me/problems/no/3893">No.3893 Technique, Bit by Bit</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - F問題、diffデータなし)
 
 ##### ★★★
 
@@ -17158,7 +17318,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2589">No.2589 Prepare Integers</a> (Advent Calendar Contest 2023 (2023-12-01) - Q問題、diff <font color="darkgoldenrod ">3503</font>)
 
 　
-<h2 id="実験">443. 実験</h2>
+<h2 id="実験">449. 実験</h2>
 
 ### 難易度統計
 
@@ -17213,7 +17373,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2719">No.2719 Equal Inner Products in Permutation</a> (yukicoder contest 426 (2024-04-05) - F問題、diff <font color="orange">2522</font>)
 
 　
-<h2 id="01列と部分集合の対応">444. 01列と部分集合の対応</h2>
+<h2 id="01列と部分集合の対応">450. 01列と部分集合の対応</h2>
 
 ### 難易度統計
 
@@ -17264,7 +17424,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2121">No.2121 帰属関係と充足可能性</a> (yukicoder contest 367 (2022-11-04) - E問題、diff <font color="yellowgreen">2326</font>)
 
 　
-<h2 id="部分集合対全探索">445. 部分集合対全探索</h2>
+<h2 id="部分集合対全探索">451. 部分集合対全探索</h2>
 
 ### 難易度統計
 
@@ -17291,38 +17451,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3663">No.3663 LCM Decomposition</a> (MMA Contest 022 (2026-08-30) - J問題、diff <font color="blue">1894</font>)
 
 　
-<h2 id="冪等重みの最短経路長計算">446. 冪等重みの最短経路長計算</h2>
-
-### 難易度統計
-
-「冪等重みの最短経路長計算」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★2.6／diff <font color="blue">1779</font>
-- 2026年: ★2.5／diff <font color="green">1145</font>
-- 2025年: ★2.5／diff <font color="blue">1632</font>
-- 2024年: ★3／diff <font color="yellowgreen">2139</font>
-- 2023年: ★2.6／diff <font color="yellowgreen">2126</font>
-- 2022年: ★データなし／diffデータなし
-
-### レベル別問題一覧
-
-「冪等重みの最短経路長計算」を主たる解法に含む問題のレベルごとの一覧です。
-
-##### ★★☆
-
-- <a href="https://yukicoder.me/problems/no/2179">No.2179 Planet Traveler</a> (yukicoder contest 372 (2023-01-06) - E問題、diff <font color="yellowgreen">2044</font>)
-- <a href="https://yukicoder.me/problems/no/2200">No.2200 Weird Shortest Path</a> (単発出題、diffデータなし)
-- <a href="https://yukicoder.me/problems/no/3309">No.3309 Aging Railway</a> (yukicoder contest 486 オムニバス (2025-10-24) - B問題、diff <font color="blue">1632</font>)
-- <a href="https://yukicoder.me/problems/no/3490">No.3490 最高経路問題</a> (yukicoder contest 496 (2026-04-03) - C問題、diff <font color="green">991</font>)
-- <a href="https://yukicoder.me/problems/no/3639">No.3639 Itsukin</a> (Paken新入生コンday2 (2026-08-25) - C問題、diff <font color="deepskyblue">1299</font>)
-
-##### ★★★
-
-- <a href="https://yukicoder.me/problems/no/2497">No.2497 GCD of LCMs</a> (yukicoder contest 407 (2023-10-06) - F問題、diff <font color="yellowgreen">2209</font>)
-- <a href="https://yukicoder.me/problems/no/2657">No.2657 Falling Block Game</a> (yukicoder contest 419 (2024-03-01) - C問題、diff <font color="yellowgreen">2117</font>)
-- <a href="https://yukicoder.me/problems/no/2786">No.2786 RMQ on Grid Path</a> (yukicoder contest 433 (2024-06-14) - F問題、diff <font color="yellowgreen">2162</font>)
-
-　
-<h2 id="数列・配列の構築">447. 数列・配列の構築</h2>
+<h2 id="数列・配列の構築">452. 数列・配列の構築</h2>
 
 ### 難易度統計
 
@@ -17359,7 +17488,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3223">No.3223 K-XOR Increasing Sequence</a> (yukicoder contest 476 (2025-08-01) - H問題、diff <font color="red">2843</font>)
 
 　
-<h2 id="二分探索">448. 二分探索</h2>
+<h2 id="二分探索">453. 二分探索</h2>
 
 ### 難易度統計
 
@@ -17403,6 +17532,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3681">No.3681 心の沸騰石</a> (第3回 岩井星人アンソロジープログラミングコンテスト (2026-09-05) - E問題、diff <font color="green">872</font>)
 - <a href="https://yukicoder.me/problems/no/3705">No.3705 ビバ子とマカロン (Bibako and Macaron)</a> (JOI1次風非公式模試 (Suken Programming Contest 007) (2026-09-10) - F問題、diff <font color="brown">451</font>)
 - <a href="https://yukicoder.me/problems/no/3758">No.3758 Fan Meeting</a> (yukicoder contest 517 (2026-10-09) - B問題、diff <font color="blue">1602</font>)
+- <a href="https://yukicoder.me/problems/no/3891">No.3891 Wall Lifting</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - D問題、diffデータなし)
 
 ##### ★★☆
 
@@ -17482,6 +17612,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3663">No.3663 LCM Decomposition</a> (MMA Contest 022 (2026-08-30) - J問題、diff <font color="blue">1894</font>)
 - <a href="https://yukicoder.me/problems/no/3780">No.3780 Erase and Mex</a> (yukicoder contest 520 (2026-10-30) - B問題、diff <font color="yellowgreen">2017</font>)
 - <a href="https://yukicoder.me/problems/no/3877">No.3877 World Dai Happy</a> (yukicoder contest 527 (2026-12-11) - G問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3894">No.3894 Cheering Run</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - G問題、diffデータなし)
 
 ##### ★★★☆
 
@@ -17501,7 +17632,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2262">No.2262 Fractions</a> (yukicoder contest 383 (2023-04-07) - D問題、diff <font color="red">3018</font>)
 
 　
-<h2 id="約数計数関数による計算量評価">449. 約数計数関数による計算量評価</h2>
+<h2 id="約数計数関数による計算量評価">454. 約数計数関数による計算量評価</h2>
 
 ### 難易度統計
 
@@ -17527,7 +17658,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2829">No.2829 GCD Divination</a> (yukicoder contest 439 (2024-08-02) - C問題、diff <font color="yellowgreen">2025</font>)
 
 　
-<h2 id="なもり先生グラフを閉路と残りに分割">450. なもり先生グラフを閉路と残りに分割</h2>
+<h2 id="なもり先生グラフを閉路と残りに分割">455. なもり先生グラフを閉路と残りに分割</h2>
 
 ### 難易度統計
 
@@ -17560,7 +17691,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2129">No.2129 Perfect Binary Tree...?</a> (yukicoder contest 368 (2022-11-18) - F問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="ダイクストラ法">451. ダイクストラ法</h2>
+<h2 id="ダイクストラ法">456. ダイクストラ法</h2>
 
 ### 難易度統計
 
@@ -17622,7 +17753,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2909">No.2909 Imaginary Summer</a> (単発出題、diffデータなし)
 
 　
-<h2 id="表示可能性DP">452. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#表示可能性DP">表示可能性DP</a></h2>
+<h2 id="表示可能性DP">457. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#表示可能性DP">表示可能性DP</a></h2>
 
 ### 難易度統計
 
@@ -17664,7 +17795,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2727">No.2727 Tetrahedron Game</a> (yukicoder contest 427 (ゲーム問題コンテスト) (2024-04-12) - G問題、diff <font color="orange">2421</font>)
 
 　
-<h2 id="開き括弧と閉じ括弧の対応計算">453. 開き括弧と閉じ括弧の対応計算</h2>
+<h2 id="開き括弧と閉じ括弧の対応計算">458. 開き括弧と閉じ括弧の対応計算</h2>
 
 ### 難易度統計
 
@@ -17694,7 +17825,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3148">No.3148 Min-Cost Destruction of Parentheses</a> (yukicoder contest 467 (2025-05-16) - I問題、diff <font color="orange">2565</font>)
 
 　
-<h2 id="凸最適化">454. 凸最適化</h2>
+<h2 id="凸最適化">459. 凸最適化</h2>
 
 ### 難易度統計
 
@@ -17745,7 +17876,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2988">No.2988 Min-Plus Convolution Query</a> (Advent Calendar Contest 2024 (2024-12-01) - L問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="区間族管理">455. 区間族管理</h2>
+<h2 id="区間族管理">460. 区間族管理</h2>
 
 ### 難易度統計
 
@@ -17793,7 +17924,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3854">No.3854 Range Update after Range Frequency</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - H問題、diffデータなし)
 
 　
-<h2 id="区間を切片の差に翻訳">456. 区間を切片の差に翻訳</h2>
+<h2 id="区間を切片の差に翻訳">461. 区間を切片の差に翻訳</h2>
 
 ### 難易度統計
 
@@ -17826,7 +17957,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2989">No.2989 Fibonacci Prize</a> (Advent Calendar Contest 2024 (2024-12-01) - M問題、diff <font color="orange">2478</font>)
 
 　
-<h2 id="複素数演算">457. 複素数演算</h2>
+<h2 id="複素数演算">462. 複素数演算</h2>
 
 ### 難易度統計
 
@@ -17859,7 +17990,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2976">No.2976 高階多点評価</a> (yukicoder contest 454 (2024-11-29) - H問題、diff <font color="red">3030</font>)
 
 　
-<h2 id="不変量に注目">458. 不変量に注目</h2>
+<h2 id="不変量に注目">463. 不変量に注目</h2>
 
 ### 難易度統計
 
@@ -17991,7 +18122,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2987">No.2987 Colorful University of Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - K問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="一要素削除更新">459. 一要素削除更新</h2>
+<h2 id="一要素削除更新">464. 一要素削除更新</h2>
 
 ### 難易度統計
 
@@ -18041,7 +18172,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3494">No.3494 一点挿入区間和取得</a> (yukicoder contest 496 (2026-04-03) - G問題、diff <font color="yellowgreen">2083</font>)
 
 　
-<h2 id="二項係数計算">460. 二項係数計算</h2>
+<h2 id="二項係数計算">465. 二項係数計算</h2>
 
 ### 難易度統計
 
@@ -18118,7 +18249,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2344">No.2344 (l+r)^2</a> (yukicoder contest 392 (2023-06-09) - B問題、diff <font color="orange">2768</font>)
 
 　
-<h2 id="素数を法とする二項係数計算">461. 素数を法とする二項係数計算</h2>
+<h2 id="素数を法とする二項係数計算">466. 素数を法とする二項係数計算</h2>
 
 ### 難易度統計
 
@@ -18185,7 +18316,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2344">No.2344 (l+r)^2</a> (yukicoder contest 392 (2023-06-09) - B問題、diff <font color="orange">2768</font>)
 
 　
-<h2 id="素数計数関数前計算">462. 素数計数関数前計算</h2>
+<h2 id="素数計数関数前計算">467. 素数計数関数前計算</h2>
 
 ### 難易度統計
 
@@ -18211,7 +18342,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3478">No.3478 XOR-Folding Primes</a> (yukicoder contest 494 オムニバス (2026-03-20) - F問題、diff <font color="yellowgreen">2115</font>)
 
 　
-<h2 id="繰り返し二乗法">463. 繰り返し二乗法</h2>
+<h2 id="繰り返し二乗法">468. 繰り返し二乗法</h2>
 
 ### 難易度統計
 
@@ -18321,7 +18452,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3635">No.3635 Probability trip</a> (yukicoder contest 510 数学まみれコンテスト (2026-08-21) - F問題、diff <font color="blue">1810</font>)
 
 　
-<h2 id="階差数列">464. 階差数列</h2>
+<h2 id="階差数列">469. 階差数列</h2>
 
 ### 難易度統計
 
@@ -18367,7 +18498,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2144">No.2144 MM</a> (yukicoder contest 370 (2022-12-02) - E問題、diff <font color="orange">2500</font>)
 
 　
-<h2 id="スタック">465. スタック</h2>
+<h2 id="スタック">470. スタック</h2>
 
 ### 難易度統計
 
@@ -18412,7 +18543,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3494">No.3494 一点挿入区間和取得</a> (yukicoder contest 496 (2026-04-03) - G問題、diff <font color="yellowgreen">2083</font>)
 
 　
-<h2 id="補集合管理">466. 補集合管理</h2>
+<h2 id="補集合管理">471. 補集合管理</h2>
 
 ### 難易度統計
 
@@ -18442,13 +18573,13 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3565">No.3565 Take from Excluded</a> (yukicoder contest 501 (2026-06-05) - A問題、diff <font color="orange">2453</font>)
 
 　
-<h2 id="imos法">467. imos法</h2>
+<h2 id="imos法">472. imos法</h2>
 
 ### 難易度統計
 
 「imos法」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
 - 全体: ★2.6／diff <font color="blue">1869</font>
-- 2026年: ★2／diff <font color="green">984</font>
+- 2026年: ★1.7／diff <font color="green">984</font>
 - 2025年: ★2.7／diff <font color="blue">1829</font>
 - 2024年: ★2.5／diff <font color="yellowgreen">2024</font>
 - 2023年: ★2.8／diff <font color="blue">1922</font>
@@ -18462,6 +18593,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 
 - <a href="https://yukicoder.me/problems/no/2154">No.2154 あさかつの参加人数</a> (yukicoder contest 371 (Asakatsu Presents) (2022-12-09) - B問題、diff <font color="brown">711</font>)
 - <a href="https://yukicoder.me/problems/no/2879">No.2879 Range Flip Queries</a> (yukicoder contest 445（菁々祭プログラミングコンテスト2024） (2024-09-08) - B問題、diff <font color="green">989</font>)
+- <a href="https://yukicoder.me/problems/no/3889">No.3889 Mr. Bible (Easy Version)</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - B問題、diffデータなし)
 
 ##### ★★
 
@@ -18497,7 +18629,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2133">No.2133 Take it easy!</a> (yukicoder contest 369 (2022-11-25) - D問題、diff <font color="orange">2649</font>)
 
 　
-<h2 id="端から確定">468. 端から確定</h2>
+<h2 id="端から確定">473. 端から確定</h2>
 
 ### 難易度統計
 
@@ -18603,7 +18735,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2998">No.2998 Rainbow Christmas Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - V問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="三平方の定理">469. 三平方の定理</h2>
+<h2 id="三平方の定理">474. 三平方の定理</h2>
 
 ### 難易度統計
 
@@ -18633,7 +18765,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2831">No.2831 Cos Bomb Crasher</a> (yukicoder contest 439 (2024-08-02) - E問題、diff <font color="red">3143</font>)
 
 　
-<h2 id="合成による次元削減">470. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#合成による次元削減">合成による次元削減</a></h2>
+<h2 id="合成による次元削減">475. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#合成による次元削減">合成による次元削減</a></h2>
 
 ### 難易度統計
 
@@ -18677,7 +18809,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3663">No.3663 LCM Decomposition</a> (MMA Contest 022 (2026-08-30) - J問題、diff <font color="blue">1894</font>)
 
 　
-<h2 id="01列に翻訳">471. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#01列に翻訳">01列に翻訳</a></h2>
+<h2 id="01列に翻訳">476. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#01列に翻訳">01列に翻訳</a></h2>
 
 ### 難易度統計
 
@@ -18760,7 +18892,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2149">No.2149 Vanitas Vanitatum</a> (Advent Calendar Contest 2022 (2022-12-01) - F問題、diff <font color="red">3086</font>)
 
 　
-<h2 id="ナップサック分割統治">472. ナップサック分割統治</h2>
+<h2 id="ナップサック分割統治">477. ナップサック分割統治</h2>
 
 ### 難易度統計
 
@@ -18791,7 +18923,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2846">No.2846 Birthday Cake</a> (yukicoder contest 441 (2024-08-23) - E問題、diff <font color="yellowgreen">2116</font>)
 
 　
-<h2 id="等比数列の累積和計算">473. 等比数列の累積和計算</h2>
+<h2 id="等比数列の累積和計算">478. 等比数列の累積和計算</h2>
 
 ### 難易度統計
 
@@ -18840,7 +18972,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2448">No.2448 一次変換と面積</a> (yukicoder contest 402 (2023-08-25) - H問題、diff <font color="red">3185</font>)
 
 　
-<h2 id="制約からグラフの種類を特定">474. 制約からグラフの種類を特定</h2>
+<h2 id="制約からグラフの種類を特定">479. 制約からグラフの種類を特定</h2>
 
 ### 難易度統計
 
@@ -18877,7 +19009,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2584">No.2584 The University of Tree</a> (Advent Calendar Contest 2023 (2023-12-01) - L問題、diff <font color="red">2960</font>)
 
 　
-<h2 id="充足可能性判定">475. 充足可能性判定</h2>
+<h2 id="充足可能性判定">480. 充足可能性判定</h2>
 
 ### 難易度統計
 
@@ -18923,7 +19055,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3582">No.3582 部分和不等式</a> (yukicoder contest 503 (2026-07-03) - G問題、diffデータなし)
 
 　
-<h2 id="データを素因数別に分割">476. データを素因数別に分割</h2>
+<h2 id="データを素因数別に分割">481. データを素因数別に分割</h2>
 
 ### 難易度統計
 
@@ -18949,7 +19081,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2497">No.2497 GCD of LCMs</a> (yukicoder contest 407 (2023-10-06) - F問題、diff <font color="yellowgreen">2209</font>)
 
 　
-<h2 id="位置のリアクティブによる特定">477. 位置のリアクティブによる特定</h2>
+<h2 id="位置のリアクティブによる特定">482. 位置のリアクティブによる特定</h2>
 
 ### 難易度統計
 
@@ -18985,7 +19117,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2831">No.2831 Cos Bomb Crasher</a> (yukicoder contest 439 (2024-08-02) - E問題、diff <font color="red">3143</font>)
 
 　
-<h2 id="順列型行列の構築">478. 順列型行列の構築</h2>
+<h2 id="順列型行列の構築">483. 順列型行列の構築</h2>
 
 ### 難易度統計
 
@@ -19025,7 +19157,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3734">No.3734 No Flat Notes</a> (グリッド構築24題 (2026-09-19) - N問題、diff <font color="orange">2727</font>)
 
 　
-<h2 id="行列の構築">479. 行列の構築</h2>
+<h2 id="行列の構築">484. 行列の構築</h2>
 
 ### 難易度統計
 
@@ -19076,7 +19208,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3843">No.3843 PACHINKO</a> (Advent Calendar Contest 2026 (2026-12-01) - A問題、diffデータなし)
 
 　
-<h2 id="最大公約数計算">480. 最大公約数計算</h2>
+<h2 id="最大公約数計算">485. 最大公約数計算</h2>
 
 ### 難易度統計
 
@@ -19147,7 +19279,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3231">No.3231 2×2行列相似判定 ～hard～</a> (yukicoder contest 477 線形代数コンテスト (2025-08-08) - H問題、diff <font color="orange">2582</font>)
 
 　
-<h2 id="小さいケースの構築を拡張">481. 小さいケースの構築を拡張</h2>
+<h2 id="小さいケースの構築を拡張">486. 小さいケースの構築を拡張</h2>
 
 ### 難易度統計
 
@@ -19204,7 +19336,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2151">No.2151 3 on Torus-Lohkous</a> (Advent Calendar Contest 2022 (2022-12-01) - H問題、diff <font color="darkgoldenrod ">3257</font>)
 
 　
-<h2 id="01BFS">482. 01BFS</h2>
+<h2 id="01BFS">487. 01BFS</h2>
 
 ### 難易度統計
 
@@ -19238,7 +19370,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2096">No.2096 Rage With Our Friends</a> (yukicoder contest 363 (2022-10-07) - E問題、diff <font color="orange">2690</font>)
 
 　
-<h2 id="ディオファントス方程式の求解">483. ディオファントス方程式の求解</h2>
+<h2 id="ディオファントス方程式の求解">488. ディオファントス方程式の求解</h2>
 
 ### 難易度統計
 
@@ -19268,7 +19400,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3408">No.3408 1215 Segments</a> (Advent Calendar Contest 2025 (2025-12-01) - O問題、diff <font color="red">2872</font>)
 
 　
-<h2 id="深さ優先探索">484. 深さ優先探索</h2>
+<h2 id="深さ優先探索">489. 深さ優先探索</h2>
 
 ### 難易度統計
 
@@ -19338,7 +19470,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3250">No.3250 最小公倍数</a> (yukicoder contest 480 (Gemini Tester) (2025-08-29) - C問題、diff <font color="yellowgreen">2253</font>)
 
 　
-<h2 id="試行回数・順位の期待値を各試行の実施確率・各項の先着確率の和に帰着">485. 試行回数・順位の期待値を各試行の実施確率・各項の先着確率の和に帰着</h2>
+<h2 id="試行回数・順位の期待値を各試行の実施確率・各項の先着確率の和に帰着">490. 試行回数・順位の期待値を各試行の実施確率・各項の先着確率の和に帰着</h2>
 
 ### 難易度統計
 
@@ -19371,7 +19503,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3174">No.3174 勝ち残りじゃんけん</a> (yukicoder contest 469 (2025-06-06) - D問題、diff <font color="yellowgreen">2315</font>)
 
 　
-<h2 id="価値・コストの急増するナップサック問題">486. 価値・コストの急増するナップサック問題</h2>
+<h2 id="価値・コストの急増するナップサック問題">491. 価値・コストの急増するナップサック問題</h2>
 
 ### 難易度統計
 
@@ -19400,7 +19532,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2167">No.2167 Fibonacci Knapsack</a> (Advent Calendar Contest 2022 (2022-12-01) - T問題、diff <font color="red">3019</font>)
 
 　
-<h2 id="経路を始点からの経路と終点からの経路に分割">487. 経路を始点からの経路と終点からの経路に分割</h2>
+<h2 id="経路を始点からの経路と終点からの経路に分割">492. 経路を始点からの経路と終点からの経路に分割</h2>
 
 ### 難易度統計
 
@@ -19438,7 +19570,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2411">No.2411 Reverse Directions</a> (yukicoder contest 401 (2023-08-11) - E問題、diff <font color="yellowgreen">2068</font>)
 
 　
-<h2 id="経路長の指定されたグラフの構築">488. 経路長の指定されたグラフの構築</h2>
+<h2 id="経路長の指定されたグラフの構築">493. 経路長の指定されたグラフの構築</h2>
 
 ### 難易度統計
 
@@ -19464,7 +19596,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3731">No.3731 Kaleidoscope</a> (グリッド構築24題 (2026-09-19) - K問題、diff <font color="yellowgreen">2248</font>)
 
 　
-<h2 id="帰属区間取得">489. 帰属区間取得</h2>
+<h2 id="帰属区間取得">494. 帰属区間取得</h2>
 
 ### 難易度統計
 
@@ -19498,7 +19630,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3854">No.3854 Range Update after Range Frequency</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - H問題、diffデータなし)
 
 　
-<h2 id="コストなしナップサック割り当て数え上げ">490. コストなしナップサック割り当て数え上げ</h2>
+<h2 id="コストなしナップサック割り当て数え上げ">495. コストなしナップサック割り当て数え上げ</h2>
 
 ### 難易度統計
 
@@ -19524,7 +19656,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3572">No.3572 Number of special equations</a> (yukicoder contest 502 (2026-06-19) - A問題、diff <font color="yellowgreen">2146</font>)
 
 　
-<h2 id="対称性">491. 対称性</h2>
+<h2 id="対称性">496. 対称性</h2>
 
 ### 難易度統計
 
@@ -19561,7 +19693,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2503">No.2503 Typical Path Counting Problem on a Grid</a> (yukicoder contest 408 (2023-10-13) - D問題、diff <font color="orange">2603</font>)
 
 　
-<h2 id="成分の演算が指定された構築">492. 成分の演算が指定された構築</h2>
+<h2 id="成分の演算が指定された構築">497. 成分の演算が指定された構築</h2>
 
 ### 難易度統計
 
@@ -19599,7 +19731,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3843">No.3843 PACHINKO</a> (Advent Calendar Contest 2026 (2026-12-01) - A問題、diffデータなし)
 
 　
-<h2 id="円周角の定理">493. 円周角の定理</h2>
+<h2 id="円周角の定理">498. 円周角の定理</h2>
 
 ### 難易度統計
 
@@ -19633,7 +19765,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2831">No.2831 Cos Bomb Crasher</a> (yukicoder contest 439 (2024-08-02) - E問題、diff <font color="red">3143</font>)
 
 　
-<h2 id="等比数列との内積計算">494. 等比数列との内積計算</h2>
+<h2 id="等比数列との内積計算">499. 等比数列との内積計算</h2>
 
 ### 難易度統計
 
@@ -19662,7 +19794,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2170">No.2170 Left Addition Machine</a> (Advent Calendar Contest 2022 (2022-12-01) - W問題、diff <font color="red">2804</font>)
 
 　
-<h2 id="最長経路長計算">495. 最長経路長計算</h2>
+<h2 id="最長経路長計算">500. 最長経路長計算</h2>
 
 ### 難易度統計
 
@@ -19688,7 +19820,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3718">No.3718 XOR Escape</a> (yukicoder contest 514 (2026-09-18) - E問題、diff <font color="yellowgreen">2248</font>)
 
 　
-<h2 id="平方剰余判定">496. 平方剰余判定</h2>
+<h2 id="平方剰余判定">501. 平方剰余判定</h2>
 
 ### 難易度統計
 
@@ -19725,7 +19857,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2192">No.2192 平方数の下１４桁</a> (yukicoder contest 373 (2023-01-13) - I問題、diff <font color="red">3117</font>)
 
 　
-<h2 id="ニム必勝戦略">497. ニム必勝戦略</h2>
+<h2 id="ニム必勝戦略">502. ニム必勝戦略</h2>
 
 ### 難易度統計
 
@@ -19751,7 +19883,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2619">No.2619 Sorted Nim</a> (yukicoder contest 416 (2024-01-26) - F問題、diff <font color="yellowgreen">2349</font>)
 
 　
-<h2 id="可変コスト上限ナップサック最適化">498. 可変コスト上限ナップサック最適化</h2>
+<h2 id="可変コスト上限ナップサック最適化">503. 可変コスト上限ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -19777,7 +19909,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3077">No.3077 Goodstuff Deck Builder(Hard)</a> (yukicoder contest 462 (2025-03-28) - D問題、diff <font color="yellowgreen">2246</font>)
 
 　
-<h2 id="単調増加関数と単調減少関数のmax・minを大小変化点計算に帰着">499. 単調増加関数と単調減少関数のmax・minを大小変化点計算に帰着</h2>
+<h2 id="単調増加関数と単調減少関数のmax・minを大小変化点計算に帰着">504. 単調増加関数と単調減少関数のmax・minを大小変化点計算に帰着</h2>
 
 ### 難易度統計
 
@@ -19803,7 +19935,33 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3367">No.3367 Looks like a convolution</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - F問題、diff <font color="orange">2523</font>)
 
 　
-<h2 id="結果を決め打って操作・選択を全探索">500. 結果を決め打って操作・選択を全探索</h2>
+<h2 id="１変数連立一次不等式の充足可能性判定">505. １変数連立一次不等式の充足可能性判定</h2>
+
+### 難易度統計
+
+「１変数連立一次不等式の充足可能性判定」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★2.6／diff <font color="orange">2632</font>
+- 2026年: ★2.5／diff <font color="orange">2499</font>
+- 2025年: ★データなし／diffデータなし
+- 2024年: ★3／diff <font color="orange">2765</font>
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「１変数連立一次不等式の充足可能性判定」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★★☆
+
+- <a href="https://yukicoder.me/problems/no/3560">No.3560 Giant Salamander</a> (KCPC新歓杯2026 (2026-05-29) - F問題、diff <font color="orange">2499</font>)
+- <a href="https://yukicoder.me/problems/no/3892">No.3892 Cliff Dimension</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - E問題、diffデータなし)
+
+##### ★★★
+
+- <a href="https://yukicoder.me/problems/no/2643">No.2643 Many Range Sums Problems</a> (traP 作問ハッカソンコンテスト 002(day2) (2024-02-19) - G問題、diff <font color="orange">2765</font>)
+
+　
+<h2 id="結果を決め打って操作・選択を全探索">506. 結果を決め打って操作・選択を全探索</h2>
 
 ### 難易度統計
 
@@ -19828,7 +19986,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3277">No.3277 Forever Monotonic Number</a> (yukicoder contest  483（オムニバス） (2025-09-19) - D問題、diff <font color="yellowgreen">2054</font>)
 
 　
-<h2 id="指定序数の値の計算を被覆の先頭項管理で処理">501. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#指定序数の値の計算を被覆の先頭項管理で処理">指定序数の値の計算を被覆の先頭項管理で処理</a></h2>
+<h2 id="指定序数の値の計算を被覆の先頭項管理で処理">507. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#指定序数の値の計算を被覆の先頭項管理で処理">指定序数の値の計算を被覆の先頭項管理で処理</a></h2>
 
 ### 難易度統計
 
@@ -19853,7 +20011,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2370">No.2370 He ate many cakes</a> (単発出題、diffデータなし)
 
 　
-<h2 id="部分和の差の最大・最小化">502. 部分和の差の最大・最小化</h2>
+<h2 id="部分和の差の最大・最小化">508. 部分和の差の最大・最小化</h2>
 
 ### 難易度統計
 
@@ -19888,7 +20046,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2918">No.2918 Divide Applicants Fairly</a> (単発出題、diffデータなし)
 
 　
-<h2 id="累積和の累積max・min">503. 累積和の累積max・min</h2>
+<h2 id="累積和の累積max・min">509. 累積和の累積max・min</h2>
 
 ### 難易度統計
 
@@ -19913,7 +20071,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3604">No.3604 Min of Max of Div of Sum</a> (yukicoder contest 507 オムニバス (2026-07-31) - B問題、diff <font color="blue">1707</font>)
 
 　
-<h2 id="写像・配列を逆像・逆像上限・逆像下限で管理">504. 写像・配列を逆像・逆像上限・逆像下限で管理</h2>
+<h2 id="写像・配列を逆像・逆像上限・逆像下限で管理">510. 写像・配列を逆像・逆像上限・逆像下限で管理</h2>
 
 ### 難易度統計
 
@@ -19944,7 +20102,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3486">No.3486 Draw a Rainbow</a> (yukicoder contest 495 (2026-03-27) - F問題、diff <font color="yellowgreen">2026</font>)
 
 　
-<h2 id="最終手番のターン数に注目">505. 最終手番のターン数に注目</h2>
+<h2 id="最終手番のターン数に注目">511. 最終手番のターン数に注目</h2>
 
 ### 難易度統計
 
@@ -19978,7 +20136,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2727">No.2727 Tetrahedron Game</a> (yukicoder contest 427 (ゲーム問題コンテスト) (2024-04-12) - G問題、diff <font color="orange">2421</font>)
 
 　
-<h2 id="順列数え上げ">506. 順列数え上げ</h2>
+<h2 id="順列数え上げ">512. 順列数え上げ</h2>
 
 ### 難易度統計
 
@@ -20006,7 +20164,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3809">No.3809 Count Bipartite Permutations</a> (yukicoder contest 524 (2026-11-20) - B問題、diff <font color="deepskyblue">1494</font>)
 
 　
-<h2 id="max・min・絶対値による区間クエリを集合管理と一次式の一点更新に翻訳">507. max・min・絶対値による区間クエリを集合管理と一次式の一点更新に翻訳</h2>
+<h2 id="max・min・絶対値による区間クエリを集合管理と一次式の一点更新に翻訳">513. max・min・絶対値による区間クエリを集合管理と一次式の一点更新に翻訳</h2>
 
 ### 難易度統計
 
@@ -20031,7 +20189,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3078">No.3078 Difference Sum Query</a> (yukicoder contest 462 (2025-03-28) - E問題、diff <font color="blue">1942</font>)
 
 　
-<h2 id="ベイズの定理">508. ベイズの定理</h2>
+<h2 id="ベイズの定理">514. ベイズの定理</h2>
 
 ### 難易度統計
 
@@ -20056,7 +20214,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3635">No.3635 Probability trip</a> (yukicoder contest 510 数学まみれコンテスト (2026-08-21) - F問題、diff <font color="blue">1810</font>)
 
 　
-<h2 id="転倒数計算">509. 転倒数計算</h2>
+<h2 id="転倒数計算">515. 転倒数計算</h2>
 
 ### 難易度統計
 
@@ -20090,7 +20248,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3798">No.3798 algo to goal</a> (yukicoder contest 523 オムニバス (2026-11-13) - E問題、diff <font color="blue">1811</font>)
 
 　
-<h2 id="再帰構築">510. 再帰構築</h2>
+<h2 id="再帰構築">516. 再帰構築</h2>
 
 ### 難易度統計
 
@@ -20115,7 +20273,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3484">No.3484 Just a Maze Game</a> (yukicoder contest 495 (2026-03-27) - D問題、diff <font color="blue">1684</font>)
 
 　
-<h2 id="一要素重複挿入更新">511. 一要素重複挿入更新</h2>
+<h2 id="一要素重複挿入更新">517. 一要素重複挿入更新</h2>
 
 ### 難易度統計
 
@@ -20140,7 +20298,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3101">No.3101 Range Eratosthenes Query</a> (yukicoder contest 464 (2025-04-11) - C問題、diff <font color="blue">1777</font>)
 
 　
-<h2 id="奇閉路検出">512. 奇閉路検出</h2>
+<h2 id="奇閉路検出">518. 奇閉路検出</h2>
 
 ### 難易度統計
 
@@ -20170,7 +20328,39 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3426">No.3426 Mod K Graph Increments (Hard)</a> (yukicoder contest YNUCPC Contest 2 (2026-01-11) - H問題、diff <font color="yellowgreen">2054</font>)
 
 　
-<h2 id="グラフの辺の削除更新">513. グラフの辺の削除更新</h2>
+<h2 id="冪等重みの最短経路長計算">519. 冪等重みの最短経路長計算</h2>
+
+### 難易度統計
+
+「冪等重みの最短経路長計算」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★2.7／diff <font color="blue">1779</font>
+- 2026年: ★2.6／diff <font color="green">1145</font>
+- 2025年: ★2.5／diff <font color="blue">1632</font>
+- 2024年: ★3／diff <font color="yellowgreen">2139</font>
+- 2023年: ★2.6／diff <font color="yellowgreen">2126</font>
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「冪等重みの最短経路長計算」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★★☆
+
+- <a href="https://yukicoder.me/problems/no/2179">No.2179 Planet Traveler</a> (yukicoder contest 372 (2023-01-06) - E問題、diff <font color="yellowgreen">2044</font>)
+- <a href="https://yukicoder.me/problems/no/2200">No.2200 Weird Shortest Path</a> (単発出題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3309">No.3309 Aging Railway</a> (yukicoder contest 486 オムニバス (2025-10-24) - B問題、diff <font color="blue">1632</font>)
+- <a href="https://yukicoder.me/problems/no/3490">No.3490 最高経路問題</a> (yukicoder contest 496 (2026-04-03) - C問題、diff <font color="green">991</font>)
+- <a href="https://yukicoder.me/problems/no/3639">No.3639 Itsukin</a> (Paken新入生コンday2 (2026-08-25) - C問題、diff <font color="deepskyblue">1299</font>)
+
+##### ★★★
+
+- <a href="https://yukicoder.me/problems/no/2497">No.2497 GCD of LCMs</a> (yukicoder contest 407 (2023-10-06) - F問題、diff <font color="yellowgreen">2209</font>)
+- <a href="https://yukicoder.me/problems/no/2657">No.2657 Falling Block Game</a> (yukicoder contest 419 (2024-03-01) - C問題、diff <font color="yellowgreen">2117</font>)
+- <a href="https://yukicoder.me/problems/no/2786">No.2786 RMQ on Grid Path</a> (yukicoder contest 433 (2024-06-14) - F問題、diff <font color="yellowgreen">2162</font>)
+- <a href="https://yukicoder.me/problems/no/3894">No.3894 Cheering Run</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - G問題、diffデータなし)
+
+　
+<h2 id="グラフの辺の削除更新">520. グラフの辺の削除更新</h2>
 
 ### 難易度統計
 
@@ -20207,7 +20397,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3025">No.3025 Chocol∀te</a> (yukicoder contest 456 オムニバス (2025-02-14) - G問題、diff <font color="orange">2433</font>)
 
 　
-<h2 id="01列とグリッド上の経路の対応">514. 01列とグリッド上の経路の対応</h2>
+<h2 id="01列とグリッド上の経路の対応">521. 01列とグリッド上の経路の対応</h2>
 
 ### 難易度統計
 
@@ -20247,7 +20437,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2149">No.2149 Vanitas Vanitatum</a> (Advent Calendar Contest 2022 (2022-12-01) - F問題、diff <font color="red">3086</font>)
 
 　
-<h2 id="連続選択回数制限付きナップサック最適化">515. 連続選択回数制限付きナップサック最適化</h2>
+<h2 id="連続選択回数制限付きナップサック最適化">522. 連続選択回数制限付きナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -20272,7 +20462,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2139">No.2139 K Consecutive Sushi</a> (Advent Calendar Contest 2022 (2022-12-01) - C問題、diff <font color="blue">1959</font>)
 
 　
-<h2 id="ハミルトン路検出">516. ハミルトン路検出</h2>
+<h2 id="ハミルトン路検出">523. ハミルトン路検出</h2>
 
 ### 難易度統計
 
@@ -20297,7 +20487,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3508">No.3508 OR Mapping</a> (CPCTF 2026: PPC (2026-04-17) - L問題、diff <font color="yellowgreen">2065</font>)
 
 　
-<h2 id="データを不変量別に分割">517. データを不変量別に分割</h2>
+<h2 id="データを不変量別に分割">524. データを不変量別に分割</h2>
 
 ### 難易度統計
 
@@ -20337,6 +20527,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3425">No.3425 Mod K Graph Increments (Easy)</a> (yukicoder contest YNUCPC Contest 2 (2026-01-11) - G問題、diff <font color="blue">1730</font>)
 - <a href="https://yukicoder.me/problems/no/3717">No.3717 GCD LCM GCD</a> (yukicoder contest 514 (2026-09-18) - D問題、diff <font color="blue">1801</font>)
 - <a href="https://yukicoder.me/problems/no/3776">No.3776 Magic Square of Product</a> (yukicoder contest 519 (2026-10-23) - D問題、diff <font color="blue">1658</font>)
+- <a href="https://yukicoder.me/problems/no/3893">No.3893 Technique, Bit by Bit</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - F問題、diffデータなし)
 
 ##### ★★★
 
@@ -20367,7 +20558,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2580">No.2580 Hyperinflation</a> (Advent Calendar Contest 2023 (2023-12-01) - H問題、diff <font color="red">3103</font>)
 
 　
-<h2 id="優先度付きキュー">518. 優先度付きキュー</h2>
+<h2 id="優先度付きキュー">525. 優先度付きキュー</h2>
 
 ### 難易度統計
 
@@ -20425,7 +20616,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3148">No.3148 Min-Cost Destruction of Parentheses</a> (yukicoder contest 467 (2025-05-16) - I問題、diff <font color="orange">2565</font>)
 
 　
-<h2 id="最大・最小要素取得">519. 最大・最小要素取得</h2>
+<h2 id="最大・最小要素取得">526. 最大・最小要素取得</h2>
 
 ### 難易度統計
 
@@ -20490,7 +20681,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3148">No.3148 Min-Cost Destruction of Parentheses</a> (yukicoder contest 467 (2025-05-16) - I問題、diff <font color="orange">2565</font>)
 
 　
-<h2 id="グラフの辺の追加更新">520. グラフの辺の追加更新</h2>
+<h2 id="グラフの辺の追加更新">527. グラフの辺の追加更新</h2>
 
 ### 難易度統計
 
@@ -20537,7 +20728,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3034">No.3034 コーエン-マコーレー抽象単体複体</a> (yukicoder contest 457 (2025-02-21) - H問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="最大・最小要素削除">521. 最大・最小要素削除</h2>
+<h2 id="最大・最小要素削除">528. 最大・最小要素削除</h2>
 
 ### 難易度統計
 
@@ -20591,7 +20782,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3877">No.3877 World Dai Happy</a> (yukicoder contest 527 (2026-12-11) - G問題、diffデータなし)
 
 　
-<h2 id="集合からの距離計算">522. 集合からの距離計算</h2>
+<h2 id="集合からの距離計算">529. 集合からの距離計算</h2>
 
 ### 難易度統計
 
@@ -20616,7 +20807,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3222">No.3222 Let the World Forget Me</a> (yukicoder contest 476 (2025-08-01) - G問題、diff <font color="blue">1723</font>)
 
 　
-<h2 id="多点BFSによる集合差分管理">523. 多点BFSによる集合差分管理</h2>
+<h2 id="多点BFSによる集合差分管理">530. 多点BFSによる集合差分管理</h2>
 
 ### 難易度統計
 
@@ -20641,7 +20832,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3222">No.3222 Let the World Forget Me</a> (yukicoder contest 476 (2025-08-01) - G問題、diff <font color="blue">1723</font>)
 
 　
-<h2 id="bitDP">524. bitDP</h2>
+<h2 id="bitDP">531. bitDP</h2>
 
 ### 難易度統計
 
@@ -20680,7 +20871,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3868">No.3868 [Cherry Anniversary 6] 30本の並木道を彩る五色の櫻</a> (Advent Calendar Contest 2026 (2026-12-01) - J問題、diffデータなし)
 
 　
-<h2 id="next_permutation">525. next_permutation</h2>
+<h2 id="next_permutation">532. next_permutation</h2>
 
 ### 難易度統計
 
@@ -20724,7 +20915,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2918">No.2918 Divide Applicants Fairly</a> (単発出題、diffデータなし)
 
 　
-<h2 id="操作逆順">526. 操作逆順</h2>
+<h2 id="操作逆順">533. 操作逆順</h2>
 
 ### 難易度統計
 
@@ -20768,7 +20959,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3494">No.3494 一点挿入区間和取得</a> (yukicoder contest 496 (2026-04-03) - G問題、diff <font color="yellowgreen">2083</font>)
 
 　
-<h2 id="ゼータ関数による計算量評価">527. ゼータ関数による計算量評価</h2>
+<h2 id="ゼータ関数による計算量評価">534. ゼータ関数による計算量評価</h2>
 
 ### 難易度統計
 
@@ -20793,7 +20984,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3485">No.3485 Find 495-like Number</a> (yukicoder contest 495 (2026-03-27) - E問題、diff <font color="blue">1801</font>)
 
 　
-<h2 id="距離空間の重み付きグラフ化">528. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#距離空間の重み付きグラフ化">距離空間の重み付きグラフ化</a></h2>
+<h2 id="距離空間の重み付きグラフ化">535. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#距離空間の重み付きグラフ化">距離空間の重み付きグラフ化</a></h2>
 
 ### 難易度統計
 
@@ -20826,7 +21017,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2909">No.2909 Imaginary Summer</a> (単発出題、diffデータなし)
 
 　
-<h2 id="差分計算">529. 差分計算</h2>
+<h2 id="差分計算">536. 差分計算</h2>
 
 ### 難易度統計
 
@@ -20871,6 +21062,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3391">No.3391 Line up Dominoes</a> (yukicoder contest 490 (2025-11-28) - E問題、diff <font color="blue">1634</font>)
 - <a href="https://yukicoder.me/problems/no/3411">No.3411 Range Clamp Sum</a> (Advent Calendar Contest 2025 (2025-12-01) - R問題、diff <font color="orange">2570</font>)
 - <a href="https://yukicoder.me/problems/no/3491">No.3491 右結合的総乗</a> (yukicoder contest 496 (2026-04-03) - D問題、diff <font color="blue">1636</font>)
+- <a href="https://yukicoder.me/problems/no/3882">No.3882 しかっケーキ</a> (Advent Calendar Contest 2026 (2026-12-01) - O問題、diffデータなし)
 
 ##### ★★★
 
@@ -20913,7 +21105,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2162">No.2162 Copy and Paste 2</a> (Advent Calendar Contest 2022 (2022-12-01) - M問題、diff <font color="red">2903</font>)
 
 　
-<h2 id="矩形加算更新">530. 矩形加算更新</h2>
+<h2 id="矩形加算更新">537. 矩形加算更新</h2>
 
 ### 難易度統計
 
@@ -20940,7 +21132,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3334">No.3334 I hate Image Convolution</a> (yukicoder contest 487 (2025-11-07) - A問題、diff <font color="yellowgreen">2280</font>)
 
 　
-<h2 id="二次元imos法">531. 二次元imos法</h2>
+<h2 id="二次元imos法">538. 二次元imos法</h2>
 
 ### 難易度統計
 
@@ -20967,7 +21159,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3334">No.3334 I hate Image Convolution</a> (yukicoder contest 487 (2025-11-07) - A問題、diff <font color="yellowgreen">2280</font>)
 
 　
-<h2 id="終点からの最短経路長計算">532. 終点からの最短経路長計算</h2>
+<h2 id="終点からの最短経路長計算">539. 終点からの最短経路長計算</h2>
 
 ### 難易度統計
 
@@ -21008,7 +21200,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2503">No.2503 Typical Path Counting Problem on a Grid</a> (yukicoder contest 408 (2023-10-13) - D問題、diff <font color="orange">2603</font>)
 
 　
-<h2 id="特定の成分を端に寄せる構築">533. 特定の成分を端に寄せる構築</h2>
+<h2 id="特定の成分を端に寄せる構築">540. 特定の成分を端に寄せる構築</h2>
 
 ### 難易度統計
 
@@ -21033,7 +21225,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3734">No.3734 No Flat Notes</a> (グリッド構築24題 (2026-09-19) - N問題、diff <font color="orange">2727</font>)
 
 　
-<h2 id="$\ell^1$・$\ell^{\infty}$距離での等距離点計算">534. $\ell^1$・$\ell^{\infty}$距離での等距離点計算</h2>
+<h2 id="$\ell^1$・$\ell^{\infty}$距離での等距離点計算">541. $\ell^1$・$\ell^{\infty}$距離での等距離点計算</h2>
 
 ### 難易度統計
 
@@ -21058,7 +21250,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3664">No.3664 Manhattan Circumcenter</a> (MMA Contest 022 (2026-08-30) - K問題、diff <font color="yellowgreen">2153</font>)
 
 　
-<h2 id="偏角ソート">535. 偏角ソート</h2>
+<h2 id="偏角ソート">542. 偏角ソート</h2>
 
 ### 難易度統計
 
@@ -21085,7 +21277,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3438">No.3438 [Cherry 8th Tune D] 競プロは向いてない</a> (yukicoder contest 491 Go on Back!! (2026-01-23) - F問題、diff <font color="yellowgreen">2343</font>)
 
 　
-<h2 id="sorted set">536. sorted set</h2>
+<h2 id="sorted set">543. sorted set</h2>
 
 ### 難易度統計
 
@@ -21126,7 +21318,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3239">No.3239 Omnibus</a> (yukicoder contest 478 (2025-08-15) - H問題、diffデータなし)
 
 　
-<h2 id="等差数列の累積和との内積計算">537. 等差数列の累積和との内積計算</h2>
+<h2 id="等差数列の累積和との内積計算">544. 等差数列の累積和との内積計算</h2>
 
 ### 難易度統計
 
@@ -21151,7 +21343,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3050">No.3050 Prefix Removal</a> (yukicoder contest 459 (2025-03-07) - C問題、diff <font color="blue">1976</font>)
 
 　
-<h2 id="区間スケジューリング">538. 区間スケジューリング</h2>
+<h2 id="区間スケジューリング">545. 区間スケジューリング</h2>
 
 ### 難易度統計
 
@@ -21176,7 +21368,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2543">No.2543 Many Meetings</a> (yukicoder contest 413 (2023-11-24) - C問題、diff <font color="blue">1985</font>)
 
 　
-<h2 id="二乗の木DP">539. 二乗の木DP</h2>
+<h2 id="二乗の木DP">546. 二乗の木DP</h2>
 
 ### 難易度統計
 
@@ -21201,7 +21393,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3449">No.3449 Mex of Subtree</a> (yukicoder contest 493 (2026-02-20) - C問題、diffデータなし)
 
 　
-<h2 id="イベントソート">540. イベントソート</h2>
+<h2 id="イベントソート">547. イベントソート</h2>
 
 ### 難易度統計
 
@@ -21230,6 +21422,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3411">No.3411 Range Clamp Sum</a> (Advent Calendar Contest 2025 (2025-12-01) - R問題、diff <font color="orange">2570</font>)
 - <a href="https://yukicoder.me/problems/no/3712">No.3712 Urban Train</a> (yukicoder contest 513 ゆーてぃーお誕生日コンテスト2026 (2026-09-11) - G問題、diff <font color="deepskyblue">1512</font>)
 - <a href="https://yukicoder.me/problems/no/3851">No.3851 Dreams</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - E問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3882">No.3882 しかっケーキ</a> (Advent Calendar Contest 2026 (2026-12-01) - O問題、diffデータなし)
 
 ##### ★★★
 
@@ -21251,7 +21444,48 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3761">No.3761 Moonlit Battle</a> (yukicoder contest 517 (2026-10-09) - E問題、diff <font color="yellowgreen">2346</font>)
 
 　
-<h2 id="分割統治法（広義：decrease-and-conquer）">541. 分割統治法（広義：decrease-and-conquer）</h2>
+<h2 id="next DP">548. next DP</h2>
+
+### 難易度統計
+
+「next DP」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★2.7／diff <font color="blue">1929</font>
+- 2026年: ★3／diff <font color="blue">1687</font>
+- 2025年: ★2.6／diff <font color="blue">1850</font>
+- 2024年: ★2.6／diff <font color="yellowgreen">2148</font>
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「next DP」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★★
+
+- <a href="https://yukicoder.me/problems/no/3014">No.3014 岩井満足性問題</a> (第1回 岩井星人アンソロジープログラミングコンテスト (2025-01-25) - E問題、diff <font color="deepskyblue">1398</font>)
+
+##### ★★☆
+
+- <a href="https://yukicoder.me/problems/no/2943">No.2943 Sigma String of String Score Problem</a> (yukicoder contest 450 (2024-10-18) - G問題、diff <font color="blue">1957</font>)
+- <a href="https://yukicoder.me/problems/no/2964">No.2964 Obstruction Bingo</a> (yukicoder contest 453 (2024-11-16) - E問題、diff <font color="blue">1762</font>)
+- <a href="https://yukicoder.me/problems/no/2982">No.2982 Logic Battle</a> (Advent Calendar Contest 2024 (2024-12-01) - F問題、diff <font color="orange">2533</font>)
+- <a href="https://yukicoder.me/problems/no/3071">No.3071 Double Speedrun</a> (yukicoder contest 461 (2025-03-21) - H問題、diff <font color="yellowgreen">2011</font>)
+- <a href="https://yukicoder.me/problems/no/3391">No.3391 Line up Dominoes</a> (yukicoder contest 490 (2025-11-28) - E問題、diff <font color="blue">1634</font>)
+- <a href="https://yukicoder.me/problems/no/3491">No.3491 右結合的総乗</a> (yukicoder contest 496 (2026-04-03) - D問題、diff <font color="blue">1636</font>)
+- <a href="https://yukicoder.me/problems/no/3716">No.3716 Keep it Integer</a> (yukicoder contest 514 (2026-09-18) - C問題、diff <font color="blue">1739</font>)
+
+##### ★★★
+
+- <a href="https://yukicoder.me/problems/no/2975">No.2975 単調増加部分積</a> (yukicoder contest 454 (2024-11-29) - G問題、diff <font color="yellowgreen">2342</font>)
+- <a href="https://yukicoder.me/problems/no/3041">No.3041 非対称じゃんけん</a> (yukicoder contest 458 (2025-02-28) - G問題、diff <font color="blue">1908</font>)
+- <a href="https://yukicoder.me/problems/no/3403">No.3403 Count 1210 Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - J問題、diff <font color="yellowgreen">2300</font>)
+
+##### ★★★★
+
+- <a href="https://yukicoder.me/problems/no/3884">No.3884 連立部分和充足問題</a> (Advent Calendar Contest 2026 (2026-12-01) - Q問題、diffデータなし)
+
+　
+<h2 id="分割統治法（広義：decrease-and-conquer）">549. 分割統治法（広義：decrease-and-conquer）</h2>
 
 ### 難易度統計
 
@@ -21357,6 +21591,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3777">No.3777 Train Seats</a> (yukicoder contest 519 (2026-10-23) - E問題、diff <font color="blue">1658</font>)
 - <a href="https://yukicoder.me/problems/no/3806">No.3806 Crossword Key with Cropping (Easy)</a> (yukicoder contest 522 Crossword Contest (2026-11-14) - E問題、diff <font color="blue">1880</font>)
 - <a href="https://yukicoder.me/problems/no/3851">No.3851 Dreams</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - E問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3893">No.3893 Technique, Bit by Bit</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - F問題、diffデータなし)
 
 ##### ★★★
 
@@ -21452,7 +21687,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2990">No.2990 Interval XOR</a> (Advent Calendar Contest 2024 (2024-12-01) - N問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="オイラーの定理による逆元計算">542. オイラーの定理による逆元計算</h2>
+<h2 id="オイラーの定理による逆元計算">550. オイラーの定理による逆元計算</h2>
 
 ### 難易度統計
 
@@ -21477,7 +21712,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3022">No.3022 一元一次式 mod 1000000000</a> (yukicoder contest 456 オムニバス (2025-02-14) - D問題、diff <font color="yellowgreen">2051</font>)
 
 　
-<h2 id="多種の操作・遷移の纏め上げ">543. 多種の操作・遷移の纏め上げ</h2>
+<h2 id="多種の操作・遷移の纏め上げ">551. 多種の操作・遷移の纏め上げ</h2>
 
 ### 難易度統計
 
@@ -21527,7 +21762,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2995">No.2995 The Ruler Sequence Concatenation</a> (Advent Calendar Contest 2024 (2024-12-01) - S問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="倍数ゼータ変換">544. 倍数ゼータ変換</h2>
+<h2 id="倍数ゼータ変換">552. 倍数ゼータ変換</h2>
 
 ### 難易度統計
 
@@ -21552,7 +21787,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2075">No.2075 GCD Subsequence</a> (yukicoder contest 360 (2022-09-16) - F問題、diff <font color="yellowgreen">2306</font>)
 
 　
-<h2 id="検索">545. 検索</h2>
+<h2 id="検索">553. 検索</h2>
 
 ### 難易度統計
 
@@ -21625,7 +21860,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2985">No.2985 May Count Induced C4 Subgraphs</a> (Advent Calendar Contest 2024 (2024-12-01) - I問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="不変量を保つ戦略">546. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#不変量を保つ戦略">不変量を保つ戦略</a></h2>
+<h2 id="不変量を保つ戦略">554. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#不変量を保つ戦略">不変量を保つ戦略</a></h2>
 
 ### 難易度統計
 
@@ -21665,7 +21900,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3090">No.3090 NimNim</a> (yukicoder contest 463 (2025-04-04) - H問題、diff <font color="yellowgreen">2288</font>)
 
 　
-<h2 id="負閉路検出">547. 負閉路検出</h2>
+<h2 id="負閉路検出">555. 負閉路検出</h2>
 
 ### 難易度統計
 
@@ -21690,7 +21925,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2914">No.2914 正閉路検出</a> (yukicoder contest 449 (2024-10-04) - E問題、diff <font color="yellowgreen">2187</font>)
 
 　
-<h2 id="累積max・min">548. 累積max・min</h2>
+<h2 id="累積max・min">556. 累積max・min</h2>
 
 ### 難易度統計
 
@@ -21725,7 +21960,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3604">No.3604 Min of Max of Div of Sum</a> (yukicoder contest 507 オムニバス (2026-07-31) - B問題、diff <font color="blue">1707</font>)
 
 　
-<h2 id="第二余弦定理">549. 第二余弦定理</h2>
+<h2 id="第二余弦定理">557. 第二余弦定理</h2>
 
 ### 難易度統計
 
@@ -21750,7 +21985,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2602">No.2602 Real Collider</a> (yukicoder contest 414 (2024-01-12) - D問題、diff <font color="orange">2419</font>)
 
 　
-<h2 id="同じ値の纏め上げ">550. 同じ値の纏め上げ</h2>
+<h2 id="同じ値の纏め上げ">558. 同じ値の纏め上げ</h2>
 
 ### 難易度統計
 
@@ -21856,7 +22091,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2990">No.2990 Interval XOR</a> (Advent Calendar Contest 2024 (2024-12-01) - N問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="緩和">551. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#緩和">緩和</a></h2>
+<h2 id="緩和">559. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#緩和">緩和</a></h2>
 
 ### 難易度統計
 
@@ -21934,7 +22169,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3414">No.3414 Aperiodic Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - U問題、diff <font color="orange">2658</font>)
 
 　
-<h2 id="素数を用いた構築">552. 素数を用いた構築</h2>
+<h2 id="素数を用いた構築">560. 素数を用いた構築</h2>
 
 ### 難易度統計
 
@@ -21965,7 +22200,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3567">No.3567 Modulo Grid</a> (yukicoder contest 501 (2026-06-05) - C問題、diff <font color="orange">2453</font>)
 
 　
-<h2 id="部分文字列判定">553. 部分文字列判定</h2>
+<h2 id="部分文字列判定">561. 部分文字列判定</h2>
 
 ### 難易度統計
 
@@ -21990,7 +22225,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2172">No.2172 SEARCH in the Text Editor</a> (Advent Calendar Contest 2022 (2022-12-01) - Y問題、diff <font color="red">2852</font>)
 
 　
-<h2 id="動的計画法">554. 動的計画法</h2>
+<h2 id="動的計画法">562. 動的計画法</h2>
 
 ### 難易度統計
 
@@ -22224,6 +22459,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 
 - <a href="https://yukicoder.me/problems/no/2162">No.2162 Copy and Paste 2</a> (Advent Calendar Contest 2022 (2022-12-01) - M問題、diff <font color="red">2903</font>)
 - <a href="https://yukicoder.me/problems/no/3583">No.3583 二部マッチング最適化</a> (yukicoder contest 503 (2026-07-03) - H問題、diff <font color="yellowgreen">2362</font>)
+- <a href="https://yukicoder.me/problems/no/3884">No.3884 連立部分和充足問題</a> (Advent Calendar Contest 2026 (2026-12-01) - Q問題、diffデータなし)
 
 ##### ★★★★☆
 
@@ -22236,7 +22472,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2589">No.2589 Prepare Integers</a> (Advent Calendar Contest 2023 (2023-12-01) - Q問題、diff <font color="darkgoldenrod ">3503</font>)
 
 　
-<h2 id="累積積による二項係数計算">555. 累積積による二項係数計算</h2>
+<h2 id="累積積による二項係数計算">563. 累積積による二項係数計算</h2>
 
 ### 難易度統計
 
@@ -22275,7 +22511,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2973">No.2973 シュニレルマン積分入門</a> (yukicoder contest 454 (2024-11-29) - E問題、diff <font color="orange">2567</font>)
 
 　
-<h2 id="中国剰余定理">556. 中国剰余定理</h2>
+<h2 id="中国剰余定理">564. 中国剰余定理</h2>
 
 ### 難易度統計
 
@@ -22331,7 +22567,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="端点の重みの和・積で重さが表される辺の次元削減">557. 端点の重みの和・積で重さが表される辺の次元削減</h2>
+<h2 id="端点の重みの和・積で重さが表される辺の次元削減">565. 端点の重みの和・積で重さが表される辺の次元削減</h2>
 
 ### 難易度統計
 
@@ -22356,7 +22592,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2764">No.2764 Warp Drive Spacecraft</a> (yukicoder contest 430 (2024-05-17) - H問題、diff <font color="yellowgreen">2354</font>)
 
 　
-<h2 id="B進法位取り記法と法Bベクトルの対応">558. B進法位取り記法と法Bベクトルの対応</h2>
+<h2 id="B進法位取り記法と法Bベクトルの対応">566. B進法位取り記法と法Bベクトルの対応</h2>
 
 ### 難易度統計
 
@@ -22395,7 +22631,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2589">No.2589 Prepare Integers</a> (Advent Calendar Contest 2023 (2023-12-01) - Q問題、diff <font color="darkgoldenrod ">3503</font>)
 
 　
-<h2 id="逆元の再帰計算">559. 逆元の再帰計算</h2>
+<h2 id="逆元の再帰計算">567. 逆元の再帰計算</h2>
 
 ### 難易度統計
 
@@ -22490,7 +22726,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="隣接関係に関する値の範囲取得を低次元骨格に分割">560. 隣接関係に関する値の範囲取得を低次元骨格に分割</h2>
+<h2 id="隣接関係に関する値の範囲取得を低次元骨格に分割">568. 隣接関係に関する値の範囲取得を低次元骨格に分割</h2>
 
 ### 難易度統計
 
@@ -22515,7 +22751,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3807">No.3807 Crossword Key with Cropping (Hard)</a> (yukicoder contest 522 Crossword Contest (2026-11-14) - F問題、diff <font color="yellowgreen">2125</font>)
 
 　
-<h2 id="グラフの頂点の次数計算">561. グラフの頂点の次数計算</h2>
+<h2 id="グラフの頂点の次数計算">569. グラフの頂点の次数計算</h2>
 
 ### 難易度統計
 
@@ -22556,7 +22792,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2985">No.2985 May Count Induced C4 Subgraphs</a> (Advent Calendar Contest 2024 (2024-12-01) - I問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="１つの桁・成分のみ特定する質問">562. １つの桁・成分のみ特定する質問</h2>
+<h2 id="１つの桁・成分のみ特定する質問">570. １つの桁・成分のみ特定する質問</h2>
 
 ### 難易度統計
 
@@ -22600,7 +22836,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3592">No.3592 I Love LIS</a> (yukicoder contest 505 (2026-07-17) - C問題、diff <font color="red">2843</font>)
 
 　
-<h2 id="コスト最大値の最小化をコスト決め打ちの成功判定に帰着">563. コスト最大値の最小化をコスト決め打ちの成功判定に帰着</h2>
+<h2 id="コスト最大値の最小化をコスト決め打ちの成功判定に帰着">571. コスト最大値の最小化をコスト決め打ちの成功判定に帰着</h2>
 
 ### 難易度統計
 
@@ -22630,7 +22866,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3368">No.3368 トッピング</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - G問題、diff <font color="orange">2790</font>)
 
 　
-<h2 id="多倍長整数">564. 多倍長整数</h2>
+<h2 id="多倍長整数">572. 多倍長整数</h2>
 
 ### 難易度統計
 
@@ -22685,7 +22921,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2595">No.2595 Parsing Challenge</a> (Advent Calendar Contest 2023 (2023-12-01) - W問題、diff <font color="darkgoldenrod ">3316</font>)
 
 　
-<h2 id="選択順依存コストナップサック最適化">565. 選択順依存コストナップサック最適化</h2>
+<h2 id="選択順依存コストナップサック最適化">573. 選択順依存コストナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -22710,7 +22946,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3077">No.3077 Goodstuff Deck Builder(Hard)</a> (yukicoder contest 462 (2025-03-28) - D問題、diff <font color="yellowgreen">2246</font>)
 
 　
-<h2 id="ワーシャル・フロイド法">566. ワーシャル・フロイド法</h2>
+<h2 id="ワーシャル・フロイド法">574. ワーシャル・フロイド法</h2>
 
 ### 難易度統計
 
@@ -22737,7 +22973,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3810">No.3810 Binary Shortest Path Query</a> (yukicoder contest 524 (2026-11-20) - C問題、diff <font color="blue">1969</font>)
 
 　
-<h2 id="順列の構築">567. 順列の構築</h2>
+<h2 id="順列の構築">575. 順列の構築</h2>
 
 ### 難易度統計
 
@@ -22773,7 +23009,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2719">No.2719 Equal Inner Products in Permutation</a> (yukicoder contest 426 (2024-04-05) - F問題、diff <font color="orange">2522</font>)
 
 　
-<h2 id="単調列数え上げ">568. 単調列数え上げ</h2>
+<h2 id="単調列数え上げ">576. 単調列数え上げ</h2>
 
 ### 難易度統計
 
@@ -22807,7 +23043,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2483">No.2483 Yet Another Increasing XOR Problem</a> (yukicoder contest 405 技術室奥プログラミングコンテスト#7 Day1 (2023-09-22) - E問題、diff <font color="orange">2798</font>)
 
 　
-<h2 id="アルゴリズムのリアクティブ化">569. アルゴリズムのリアクティブ化</h2>
+<h2 id="アルゴリズムのリアクティブ化">577. アルゴリズムのリアクティブ化</h2>
 
 ### 難易度統計
 
@@ -22862,7 +23098,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3525">No.3525 擬奇平方数</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - H問題、diffデータなし)
 
 　
-<h2 id="重複個数制約付き構築">570. 重複個数制約付き構築</h2>
+<h2 id="重複個数制約付き構築">578. 重複個数制約付き構築</h2>
 
 ### 難易度統計
 
@@ -22889,7 +23125,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3732">No.3732 Labyrinth Maker</a> (グリッド構築24題 (2026-09-19) - L問題、diff <font color="yellowgreen">2301</font>)
 
 　
-<h2 id="ベルマン・フォード法">571. ベルマン・フォード法</h2>
+<h2 id="ベルマン・フォード法">579. ベルマン・フォード法</h2>
 
 ### 難易度統計
 
@@ -22914,7 +23150,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2915">No.2915 辺更新価値最大化</a> (yukicoder contest 449 (2024-10-04) - F問題、diff <font color="yellowgreen">2321</font>)
 
 　
-<h2 id="期待値の線形性">572. 期待値の線形性</h2>
+<h2 id="期待値の線形性">580. 期待値の線形性</h2>
 
 ### 難易度統計
 
@@ -22966,7 +23202,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3174">No.3174 勝ち残りじゃんけん</a> (yukicoder contest 469 (2025-06-06) - D問題、diff <font color="yellowgreen">2315</font>)
 
 　
-<h2 id="複数ナップサック最適化">573. 複数ナップサック最適化</h2>
+<h2 id="複数ナップサック最適化">581. 複数ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -22993,7 +23229,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2746">No.2746 Bicolor Pyramid</a> (CPCTF 2024 : PPC (2024-04-20) - K問題、diff <font color="orange">2423</font>)
 
 　
-<h2 id="ユークリッドの互除法">574. ユークリッドの互除法</h2>
+<h2 id="ユークリッドの互除法">582. ユークリッドの互除法</h2>
 
 ### 難易度統計
 
@@ -23077,7 +23313,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2589">No.2589 Prepare Integers</a> (Advent Calendar Contest 2023 (2023-12-01) - Q問題、diff <font color="darkgoldenrod ">3503</font>)
 
 　
-<h2 id="単体攻撃・範囲攻撃最適化">575. 単体攻撃・範囲攻撃最適化</h2>
+<h2 id="単体攻撃・範囲攻撃最適化">583. 単体攻撃・範囲攻撃最適化</h2>
 
 ### 難易度統計
 
@@ -23102,7 +23338,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3761">No.3761 Moonlit Battle</a> (yukicoder contest 517 (2026-10-09) - E問題、diff <font color="yellowgreen">2346</font>)
 
 　
-<h2 id="解の公式">576. 解の公式</h2>
+<h2 id="解の公式">584. 解の公式</h2>
 
 ### 難易度統計
 
@@ -23151,7 +23387,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3170">No.3170 [Cherry 7th Tune KY] Even if you could say "See you ..."</a> (yukicoder contest 468 Desire for Approval ~Ash blown by the draft leads to the door to a new beginning~ (2025-05-30) - H問題、diff <font color="orange">2620</font>)
 
 　
-<h2 id="状態の圧縮による次元削減">577. 状態の圧縮による次元削減</h2>
+<h2 id="状態の圧縮による次元削減">585. 状態の圧縮による次元削減</h2>
 
 ### 難易度統計
 
@@ -23176,7 +23412,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3117">No.3117 Reversible Tile</a> (CPCTF 2025 : PPC (2025-04-18) - K問題、diff <font color="yellowgreen">2236</font>)
 
 　
-<h2 id="既存のアルゴリズムの変形">578. 既存のアルゴリズムの変形</h2>
+<h2 id="既存のアルゴリズムの変形">586. 既存のアルゴリズムの変形</h2>
 
 ### 難易度統計
 
@@ -23229,7 +23465,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3525">No.3525 擬奇平方数</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - H問題、diffデータなし)
 
 　
-<h2 id="変数の対称性">579. 変数の対称性</h2>
+<h2 id="変数の対称性">587. 変数の対称性</h2>
 
 ### 難易度統計
 
@@ -23265,7 +23501,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2503">No.2503 Typical Path Counting Problem on a Grid</a> (yukicoder contest 408 (2023-10-13) - D問題、diff <font color="orange">2603</font>)
 
 　
-<h2 id="順列のリアクティブによる特定">580. 順列のリアクティブによる特定</h2>
+<h2 id="順列のリアクティブによる特定">588. 順列のリアクティブによる特定</h2>
 
 ### 難易度統計
 
@@ -23301,7 +23537,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3592">No.3592 I Love LIS</a> (yukicoder contest 505 (2026-07-17) - C問題、diff <font color="red">2843</font>)
 
 　
-<h2 id="ループ戦略">581. ループ戦略</h2>
+<h2 id="ループ戦略">589. ループ戦略</h2>
 
 ### 難易度統計
 
@@ -23342,7 +23578,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2411">No.2411 Reverse Directions</a> (yukicoder contest 401 (2023-08-11) - E問題、diff <font color="yellowgreen">2068</font>)
 
 　
-<h2 id="約数の走査を倍数の走査に帰着">582. 約数の走査を倍数の走査に帰着</h2>
+<h2 id="約数の走査を倍数の走査に帰着">590. 約数の走査を倍数の走査に帰着</h2>
 
 ### 難易度統計
 
@@ -23390,7 +23626,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2207">No.2207 pCr検査</a> (yukicoder contest 375 (2023-02-03) - G問題、diff <font color="orange">2567</font>)
 
 　
-<h2 id="2項演算の逆演算結果を2引数に分けて管理">583. 2項演算の逆演算結果を2引数に分けて管理</h2>
+<h2 id="2項演算の逆演算結果を2引数に分けて管理">591. 2項演算の逆演算結果を2引数に分けて管理</h2>
 
 ### 難易度統計
 
@@ -23440,7 +23676,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2990">No.2990 Interval XOR</a> (Advent Calendar Contest 2024 (2024-12-01) - N問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="倍数走査によるオイラー関数前計算">584. 倍数走査によるオイラー関数前計算</h2>
+<h2 id="倍数走査によるオイラー関数前計算">592. 倍数走査によるオイラー関数前計算</h2>
 
 ### 難易度統計
 
@@ -23465,32 +23701,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2249">No.2249 GCDistance</a> (yukicoder contest 381 (2023-03-17) - D問題、diff <font color="blue">1983</font>)
 
 　
-<h2 id="複数価値ナップサック最適化">585. 複数価値ナップサック最適化</h2>
-
-### 難易度統計
-
-「複数価値ナップサック最適化」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★2.7／diff <font color="yellowgreen">2121</font>
-- 2026年: ★データなし／diffデータなし
-- 2025年: ★2.7／diff <font color="yellowgreen">2121</font>
-- 2024年: ★データなし／diffデータなし
-- 2023年: ★データなし／diffデータなし
-- 2022年: ★データなし／diffデータなし
-
-### レベル別問題一覧
-
-「複数価値ナップサック最適化」を主たる解法に含む問題のレベルごとの一覧です。
-
-##### ★★☆
-
-- <a href="https://yukicoder.me/problems/no/3302">No.3302 Sense Battle</a> (yukicoder contest MMA Contest 020 (2025-10-05) - I問題、diff <font color="blue">1620</font>)
-
-##### ★★★
-
-- <a href="https://yukicoder.me/problems/no/3058">No.3058 Deque and Brackets</a> (yukicoder contest 460 (2025-03-14) - C問題、diff <font color="orange">2622</font>)
-
-　
-<h2 id="inplace DP">586. inplace DP</h2>
+<h2 id="inplace DP">593. inplace DP</h2>
 
 ### 難易度統計
 
@@ -23526,7 +23737,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2162">No.2162 Copy and Paste 2</a> (Advent Calendar Contest 2022 (2022-12-01) - M問題、diff <font color="red">2903</font>)
 
 　
-<h2 id="最大全域木計算">587. 最大全域木計算</h2>
+<h2 id="最大全域木計算">594. 最大全域木計算</h2>
 
 ### 難易度統計
 
@@ -23551,7 +23762,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3270">No.3270 No Coprime Cycles</a> (yukicoder contest 482 (2025-09-12) - D問題、diff <font color="red">2992</font>)
 
 　
-<h2 id="グラフの端点の削除更新">588. グラフの端点の削除更新</h2>
+<h2 id="グラフの端点の削除更新">595. グラフの端点の削除更新</h2>
 
 ### 難易度統計
 
@@ -23576,7 +23787,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3148">No.3148 Min-Cost Destruction of Parentheses</a> (yukicoder contest 467 (2025-05-16) - I問題、diff <font color="orange">2565</font>)
 
 　
-<h2 id="辺のコストが変動するグラフの最短経路長計算">589. 辺のコストが変動するグラフの最短経路長計算</h2>
+<h2 id="辺のコストが変動するグラフの最短経路長計算">596. 辺のコストが変動するグラフの最短経路長計算</h2>
 
 ### 難易度統計
 
@@ -23601,7 +23812,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2916">No.2916 累進コスト最小化</a> (yukicoder contest 449 (2024-10-04) - G問題、diff <font color="yellowgreen">2076</font>)
 
 　
-<h2 id="ラプラスの展開公式による逆行列計算">590. ラプラスの展開公式による逆行列計算</h2>
+<h2 id="ラプラスの展開公式による逆行列計算">597. ラプラスの展開公式による逆行列計算</h2>
 
 ### 難易度統計
 
@@ -23626,7 +23837,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2755">No.2755 行列の共役類</a> (yukicoder contest 429 (2024-05-10) - G問題、diff <font color="orange">2698</font>)
 
 　
-<h2 id="剰余の法を止める総和計算">591. 剰余の法を止める総和計算</h2>
+<h2 id="剰余の法を止める総和計算">598. 剰余の法を止める総和計算</h2>
 
 ### 難易度統計
 
@@ -23651,7 +23862,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2127">No.2127 Mod, Sum, Sum, Mod</a> (yukicoder contest 368 (2022-11-18) - D問題、diff <font color="yellowgreen">2393</font>)
 
 　
-<h2 id="最小被覆半径計算">592. 最小被覆半径計算</h2>
+<h2 id="最小被覆半径計算">599. 最小被覆半径計算</h2>
 
 ### 難易度統計
 
@@ -23676,7 +23887,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2612">No.2612 Close the Distance</a> (yukicoder contest 415 (2024-01-19) - F問題、diff <font color="red">2833</font>)
 
 　
-<h2 id="ファンデルモンドの畳み込み">593. ファンデルモンドの畳み込み</h2>
+<h2 id="ファンデルモンドの畳み込み">600. ファンデルモンドの畳み込み</h2>
 
 ### 難易度統計
 
@@ -23701,7 +23912,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2616">No.2616 中央番目の中央値</a> (yukicoder contest 416 (2024-01-26) - C問題、diff <font color="yellowgreen">2143</font>)
 
 　
-<h2 id="繰り返しB乗法">594. 繰り返しB乗法</h2>
+<h2 id="繰り返しB乗法">601. 繰り返しB乗法</h2>
 
 ### 難易度統計
 
@@ -23726,7 +23937,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2994">No.2994 べき内積</a> (Advent Calendar Contest 2024 (2024-12-01) - R問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="線分の交差判定">595. 線分の交差判定</h2>
+<h2 id="線分の交差判定">602. 線分の交差判定</h2>
 
 ### 難易度統計
 
@@ -23751,32 +23962,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3008">No.3008 ワンオペ警備員</a> (yukicoder contest 455 (2025-01-17) - G問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="１変数連立一次不等式の充足可能性判定">596. １変数連立一次不等式の充足可能性判定</h2>
-
-### 難易度統計
-
-「１変数連立一次不等式の充足可能性判定」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★2.7／diff <font color="orange">2632</font>
-- 2026年: ★2.5／diff <font color="orange">2499</font>
-- 2025年: ★データなし／diffデータなし
-- 2024年: ★3／diff <font color="orange">2765</font>
-- 2023年: ★データなし／diffデータなし
-- 2022年: ★データなし／diffデータなし
-
-### レベル別問題一覧
-
-「１変数連立一次不等式の充足可能性判定」を主たる解法に含む問題のレベルごとの一覧です。
-
-##### ★★☆
-
-- <a href="https://yukicoder.me/problems/no/3560">No.3560 Giant Salamander</a> (KCPC新歓杯2026 (2026-05-29) - F問題、diff <font color="orange">2499</font>)
-
-##### ★★★
-
-- <a href="https://yukicoder.me/problems/no/2643">No.2643 Many Range Sums Problems</a> (traP 作問ハッカソンコンテスト 002(day2) (2024-02-19) - G問題、diff <font color="orange">2765</font>)
-
-　
-<h2 id="推移律に注目">597. 推移律に注目</h2>
+<h2 id="推移律に注目">603. 推移律に注目</h2>
 
 ### 難易度統計
 
@@ -23801,7 +23987,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3023">No.3023 Utility is Max?</a> (yukicoder contest 456 オムニバス (2025-02-14) - E問題、diff <font color="red">2833</font>)
 
 　
-<h2 id="データ構造内部で二分探索">598. データ構造内部で二分探索</h2>
+<h2 id="データ構造内部で二分探索">604. データ構造内部で二分探索</h2>
 
 ### 難易度統計
 
@@ -23827,7 +24013,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3327">No.3327 うるせぇ、ポリオミノぶつけんぞ</a> (第2回 岩井星人アンソロジープログラミングコンテスト Extra (2025-11-01) - E問題、diff <font color="green">1063</font>)
 
 　
-<h2 id="区間和の指定された区間数え上げ">599. 区間和の指定された区間数え上げ</h2>
+<h2 id="区間和の指定された区間数え上げ">605. 区間和の指定された区間数え上げ</h2>
 
 ### 難易度統計
 
@@ -23861,7 +24047,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2956">No.2956 Substitute with Average</a> (yukicoder contest 452 (2024-11-08) - D問題、diff <font color="yellowgreen">2386</font>)
 
 　
-<h2 id="区間削除更新">600. 区間削除更新</h2>
+<h2 id="区間削除更新">606. 区間削除更新</h2>
 
 ### 難易度統計
 
@@ -23887,7 +24073,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3265">No.3265 地元に帰れば天才扱い！</a> (第2回 岩井星人アンソロジープログラミングコンテスト Div.2 (2025-09-06) - G問題、diff <font color="deepskyblue">1233</font>)
 
 　
-<h2 id="文字列・配列の追加・挿入の事前処理">601. 文字列・配列の追加・挿入の事前処理</h2>
+<h2 id="文字列・配列の追加・挿入の事前処理">607. 文字列・配列の追加・挿入の事前処理</h2>
 
 ### 難易度統計
 
@@ -23921,7 +24107,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3494">No.3494 一点挿入区間和取得</a> (yukicoder contest 496 (2026-04-03) - G問題、diff <font color="yellowgreen">2083</font>)
 
 　
-<h2 id="最長単調増加部分列長計算">602. 最長単調増加部分列長計算</h2>
+<h2 id="最長単調増加部分列長計算">608. 最長単調増加部分列長計算</h2>
 
 ### 難易度統計
 
@@ -23948,7 +24134,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3746">No.3746 Swap and LIS</a> (yukicoder contest 515 (2026-09-25) - A問題、diff <font color="yellowgreen">2161</font>)
 
 　
-<h2 id="クエリソート">603. クエリソート</h2>
+<h2 id="クエリソート">609. クエリソート</h2>
 
 ### 難易度統計
 
@@ -23981,7 +24167,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3617">No.3617 Swap</a> (Paken新入生コンday1 (2026-08-06) - I問題、diff <font color="deepskyblue">1483</font>)
 
 　
-<h2 id="動的なグラフの連結成分の頂点数取得">604. 動的なグラフの連結成分の頂点数取得</h2>
+<h2 id="動的なグラフの連結成分の頂点数取得">610. 動的なグラフの連結成分の頂点数取得</h2>
 
 ### 難易度統計
 
@@ -24007,7 +24193,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3369">No.3369 Find MyakuMyaku</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - H問題、diff <font color="orange">2449</font>)
 
 　
-<h2 id="選択組み合わせ報酬・罰則付きナップサック最適化">605. 選択組み合わせ報酬・罰則付きナップサック最適化</h2>
+<h2 id="選択組み合わせ報酬・罰則付きナップサック最適化">611. 選択組み合わせ報酬・罰則付きナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -24037,7 +24223,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3201">No.3201 Corporate Synergy</a> (yukicoder contest 473 第1回 生成AI作問コンテスト (2025-07-11) - G問題、diff <font color="blue">1855</font>)
 
 　
-<h2 id="上界制約を無視した数え上げを桁ごとに前計算">606. 上界制約を無視した数え上げを桁ごとに前計算</h2>
+<h2 id="上界制約を無視した数え上げを桁ごとに前計算">612. 上界制約を無視した数え上げを桁ごとに前計算</h2>
 
 ### 難易度統計
 
@@ -24063,13 +24249,13 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2934">No.2934 Digit Sum</a> (yukicoder contest 第3回緑以下コンテスト エキストラ (2024-10-12) - D問題、diffデータなし)
 
 　
-<h2 id="集合の変化イベント走査による差分計算">607. 集合の変化イベント走査による差分計算</h2>
+<h2 id="集合の変化イベント走査による差分計算">613. 集合の変化イベント走査による差分計算</h2>
 
 ### 難易度統計
 
 「集合の変化イベント走査による差分計算」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
 - 全体: ★2.8／diff <font color="blue">1847</font>
-- 2026年: ★3／diffデータなし
+- 2026年: ★2.7／diffデータなし
 - 2025年: ★2.9／diff <font color="blue">1860</font>
 - 2024年: ★2.7／diff <font color="blue">1803</font>
 - 2023年: ★2.8／diff <font color="blue">1863</font>
@@ -24090,6 +24276,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2650">No.2650 [Cherry 6th Tune *] セイジャク</a> (yukicoder contest 418 (Re: start!) (2024-02-23) - D問題、diff <font color="deepskyblue">1448</font>)
 - <a href="https://yukicoder.me/problems/no/3017">No.3017 交互浴</a> (第1回 岩井星人アンソロジープログラミングコンテスト (2025-01-25) - H問題、diff <font color="deepskyblue">1549</font>)
 - <a href="https://yukicoder.me/problems/no/3075">No.3075 Mex Recurrence Formula</a> (yukicoder contest 462 (2025-03-28) - B問題、diff <font color="deepskyblue">1341</font>)
+- <a href="https://yukicoder.me/problems/no/3882">No.3882 しかっケーキ</a> (Advent Calendar Contest 2026 (2026-12-01) - O問題、diffデータなし)
 
 ##### ★★★
 
@@ -24114,7 +24301,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3148">No.3148 Min-Cost Destruction of Parentheses</a> (yukicoder contest 467 (2025-05-16) - I問題、diff <font color="orange">2565</font>)
 
 　
-<h2 id="クエリ先読み">608. クエリ先読み</h2>
+<h2 id="クエリ先読み">614. クエリ先読み</h2>
 
 ### 難易度統計
 
@@ -24166,7 +24353,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3494">No.3494 一点挿入区間和取得</a> (yukicoder contest 496 (2026-04-03) - G問題、diff <font color="yellowgreen">2083</font>)
 
 　
-<h2 id="連結リスト">609. 連結リスト</h2>
+<h2 id="連結リスト">615. 連結リスト</h2>
 
 ### 難易度統計
 
@@ -24195,7 +24382,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3494">No.3494 一点挿入区間和取得</a> (yukicoder contest 496 (2026-04-03) - G問題、diff <font color="yellowgreen">2083</font>)
 
 　
-<h2 id="指定序数の値の計算を指定始切片数え上げに帰着">610. 指定序数の値の計算を指定始切片数え上げに帰着</h2>
+<h2 id="指定序数の値の計算を指定始切片数え上げに帰着">616. 指定序数の値の計算を指定始切片数え上げに帰着</h2>
 
 ### 難易度統計
 
@@ -24240,7 +24427,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2262">No.2262 Fractions</a> (yukicoder contest 383 (2023-04-07) - D問題、diff <font color="red">3018</font>)
 
 　
-<h2 id="区間和取得">611. 区間和取得</h2>
+<h2 id="区間和取得">617. 区間和取得</h2>
 
 ### 難易度統計
 
@@ -24333,7 +24520,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3524">No.3524 二進範囲更新範囲和取得</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - G問題、diffデータなし)
 
 　
-<h2 id="超頂点追加">612. 超頂点追加</h2>
+<h2 id="超頂点追加">618. 超頂点追加</h2>
 
 ### 難易度統計
 
@@ -24356,6 +24543,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3326">No.3326 岩井星人の帰星</a> (第2回 岩井星人アンソロジープログラミングコンテスト Extra (2025-11-01) - D問題、diff <font color="green">1063</font>)
 - <a href="https://yukicoder.me/problems/no/3616">No.3616 WK vs AT vs MT vs SP</a> (Paken新入生コンday1 (2026-08-06) - H問題、diff <font color="blue">1623</font>)
 - <a href="https://yukicoder.me/problems/no/3660">No.3660 LIS on Tree</a> (MMA Contest 022 (2026-08-30) - G問題、diff <font color="green">1119</font>)
+- <a href="https://yukicoder.me/problems/no/3893">No.3893 Technique, Bit by Bit</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - F問題、diffデータなし)
 
 ##### ★★★
 
@@ -24372,7 +24560,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3201">No.3201 Corporate Synergy</a> (yukicoder contest 473 第1回 生成AI作問コンテスト (2025-07-11) - G問題、diff <font color="blue">1855</font>)
 
 　
-<h2 id="kth取得">613. kth取得</h2>
+<h2 id="kth取得">619. kth取得</h2>
 
 ### 難易度統計
 
@@ -24412,7 +24600,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3494">No.3494 一点挿入区間和取得</a> (yukicoder contest 496 (2026-04-03) - G問題、diff <font color="yellowgreen">2083</font>)
 
 　
-<h2 id="素因数分解による付値計算">614. 素因数分解による付値計算</h2>
+<h2 id="素因数分解による付値計算">620. 素因数分解による付値計算</h2>
 
 ### 難易度統計
 
@@ -24462,7 +24650,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="数え上げを総和計算に帰着">615. 数え上げを総和計算に帰着</h2>
+<h2 id="数え上げを総和計算に帰着">621. 数え上げを総和計算に帰着</h2>
 
 ### 難易度統計
 
@@ -24538,7 +24726,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3080">No.3080 Colonies on Line</a> (yukicoder contest 462 (2025-03-28) - G問題、diff <font color="orange">2675</font>)
 
 　
-<h2 id="付値計算">616. 付値計算</h2>
+<h2 id="付値計算">622. 付値計算</h2>
 
 ### 難易度統計
 
@@ -24606,7 +24794,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="区間max・min取得">617. 区間max・min取得</h2>
+<h2 id="区間max・min取得">623. 区間max・min取得</h2>
 
 ### 難易度統計
 
@@ -24647,7 +24835,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3782">No.3782 Synchronized Subsequences</a> (yukicoder contest 520 (2026-10-30) - D問題、diff <font color="darkgoldenrod ">3308</font>)
 
 　
-<h2 id="区間代入更新">618. 区間代入更新</h2>
+<h2 id="区間代入更新">624. 区間代入更新</h2>
 
 ### 難易度統計
 
@@ -24675,7 +24863,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3507">No.3507 RangeSum RangeUpdate RangeSqrt</a> (CPCTF 2026: PPC (2026-04-17) - K問題、diff <font color="blue">1947</font>)
 
 　
-<h2 id="max・min・絶対値の場合分けによる一次式への翻訳">619. max・min・絶対値の場合分けによる一次式への翻訳</h2>
+<h2 id="max・min・絶対値の場合分けによる一次式への翻訳">625. max・min・絶対値の場合分けによる一次式への翻訳</h2>
 
 ### 難易度統計
 
@@ -24719,7 +24907,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3583">No.3583 二部マッチング最適化</a> (yukicoder contest 503 (2026-07-03) - H問題、diff <font color="yellowgreen">2362</font>)
 
 　
-<h2 id="区間の分割を始切片の分割と終切片の組に翻訳して境目を管理する次元圧縮">620. 区間の分割を始切片の分割と終切片の組に翻訳して境目を管理する次元圧縮</h2>
+<h2 id="区間の分割を始切片の分割と終切片の組に翻訳して境目を管理する次元圧縮">626. 区間の分割を始切片の分割と終切片の組に翻訳して境目を管理する次元圧縮</h2>
 
 ### 難易度統計
 
@@ -24753,7 +24941,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3174">No.3174 勝ち残りじゃんけん</a> (yukicoder contest 469 (2025-06-06) - D問題、diff <font color="yellowgreen">2315</font>)
 
 　
-<h2 id="素因数分解">621. 素因数分解</h2>
+<h2 id="素因数分解">627. 素因数分解</h2>
 
 ### 難易度統計
 
@@ -24826,7 +25014,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="矩形和取得">622. 矩形和取得</h2>
+<h2 id="矩形和取得">628. 矩形和取得</h2>
 
 ### 難易度統計
 
@@ -24852,7 +25040,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3807">No.3807 Crossword Key with Cropping (Hard)</a> (yukicoder contest 522 Crossword Contest (2026-11-14) - F問題、diff <font color="yellowgreen">2125</font>)
 
 　
-<h2 id="区間要素数取得">623. 区間要素数取得</h2>
+<h2 id="区間要素数取得">629. 区間要素数取得</h2>
 
 ### 難易度統計
 
@@ -24903,7 +25091,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3494">No.3494 一点挿入区間和取得</a> (yukicoder contest 496 (2026-04-03) - G問題、diff <font color="yellowgreen">2083</font>)
 
 　
-<h2 id="剰余の被除数を止める総和計算">624. 剰余の被除数を止める総和計算</h2>
+<h2 id="剰余の被除数を止める総和計算">630. 剰余の被除数を止める総和計算</h2>
 
 ### 難易度統計
 
@@ -24929,13 +25117,13 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2891">No.2891 Mint</a> (yukicoder contest 446 (2024-09-13) - F問題、diff <font color="blue">1967</font>)
 
 　
-<h2 id="区間加算更新">625. 区間加算更新</h2>
+<h2 id="区間加算更新">631. 区間加算更新</h2>
 
 ### 難易度統計
 
 「区間加算更新」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
 - 全体: ★2.8／diff <font color="yellowgreen">2006</font>
-- 2026年: ★4／diff <font color="yellowgreen">2362</font>
+- 2026年: ★2.7／diff <font color="yellowgreen">2362</font>
 - 2025年: ★2.7／diff <font color="deepskyblue">1550</font>
 - 2024年: ★2.7／diff <font color="yellowgreen">2078</font>
 - 2023年: ★2.7／diff <font color="blue">1806</font>
@@ -24949,6 +25137,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 
 - <a href="https://yukicoder.me/problems/no/2154">No.2154 あさかつの参加人数</a> (yukicoder contest 371 (Asakatsu Presents) (2022-12-09) - B問題、diff <font color="brown">711</font>)
 - <a href="https://yukicoder.me/problems/no/2879">No.2879 Range Flip Queries</a> (yukicoder contest 445（菁々祭プログラミングコンテスト2024） (2024-09-08) - B問題、diff <font color="green">989</font>)
+- <a href="https://yukicoder.me/problems/no/3889">No.3889 Mr. Bible (Easy Version)</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - B問題、diffデータなし)
 
 ##### ★★
 
@@ -24992,7 +25181,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2163">No.2163 LCA Sum Query</a> (Advent Calendar Contest 2022 (2022-12-01) - N問題、diff <font color="darkgoldenrod ">3382</font>)
 
 　
-<h2 id="事象の確率・期待値を保つ全射">626. 事象の確率・期待値を保つ全射</h2>
+<h2 id="事象の確率・期待値を保つ全射">632. 事象の確率・期待値を保つ全射</h2>
 
 ### 難易度統計
 
@@ -25018,7 +25207,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2980">No.2980 Planar Tree 2</a> (Advent Calendar Contest 2024 (2024-12-01) - D問題、diff <font color="yellowgreen">2241</font>)
 
 　
-<h2 id="非単射関数の像の濃度による計算量評価">627. 非単射関数の像の濃度による計算量評価</h2>
+<h2 id="非単射関数の像の濃度による計算量評価">633. 非単射関数の像の濃度による計算量評価</h2>
 
 ### 難易度統計
 
@@ -25046,7 +25235,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3102">No.3102 floor sqrt xor</a> (yukicoder contest 464 (2025-04-11) - D問題、diff <font color="yellowgreen">2002</font>)
 
 　
-<h2 id="ポラードの$\rho$">628. ポラードの$\rho$</h2>
+<h2 id="ポラードの$\rho$">634. ポラードの$\rho$</h2>
 
 ### 難易度統計
 
@@ -25077,7 +25266,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2578">No.2578 Jewelry Store</a> (Advent Calendar Contest 2023 (2023-12-01) - F問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="グリッド上の価値最大化">629. グリッド上の価値最大化</h2>
+<h2 id="グリッド上の価値最大化">635. グリッド上の価値最大化</h2>
 
 ### 難易度統計
 
@@ -25103,7 +25292,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2859">No.2859 Falling Balls</a> (yukicoder contest 442 (2024-08-25) - J問題、diff <font color="orange">2454</font>)
 
 　
-<h2 id="スライド最大・最小化">630. スライド最大・最小化</h2>
+<h2 id="スライド最大・最小化">636. スライド最大・最小化</h2>
 
 ### 難易度統計
 
@@ -25133,7 +25322,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3367">No.3367 Looks like a convolution</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - F問題、diff <font color="orange">2523</font>)
 
 　
-<h2 id="商のfloorの種類数による計算量評価">631. 商のfloorの種類数による計算量評価</h2>
+<h2 id="商のfloorの種類数による計算量評価">637. 商のfloorの種類数による計算量評価</h2>
 
 ### 難易度統計
 
@@ -25159,7 +25348,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2891">No.2891 Mint</a> (yukicoder contest 446 (2024-09-13) - F問題、diff <font color="blue">1967</font>)
 
 　
-<h2 id="01列と括弧列の対応">632. 01列と括弧列の対応</h2>
+<h2 id="01列と括弧列の対応">638. 01列と括弧列の対応</h2>
 
 ### 難易度統計
 
@@ -25189,7 +25378,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3148">No.3148 Min-Cost Destruction of Parentheses</a> (yukicoder contest 467 (2025-05-16) - I問題、diff <font color="orange">2565</font>)
 
 　
-<h2 id="多重総和・総乗計算">633. 多重総和・総乗計算</h2>
+<h2 id="多重総和・総乗計算">639. 多重総和・総乗計算</h2>
 
 ### 難易度統計
 
@@ -25265,7 +25454,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2988">No.2988 Min-Plus Convolution Query</a> (Advent Calendar Contest 2024 (2024-12-01) - L問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="区間積取得">634. 区間積取得</h2>
+<h2 id="区間積取得">640. 区間積取得</h2>
 
 ### 難易度統計
 
@@ -25291,7 +25480,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2273">No.2273 一点乗除区間積</a> (yukicoder contest 384 (2023-04-14) - G問題、diff <font color="orange">2708</font>)
 
 　
-<h2 id="半直線上の経路数え上げ">635. 半直線上の経路数え上げ</h2>
+<h2 id="半直線上の経路数え上げ">641. 半直線上の経路数え上げ</h2>
 
 ### 難易度統計
 
@@ -25317,7 +25506,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3403">No.3403 Count 1210 Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - J問題、diff <font color="yellowgreen">2300</font>)
 
 　
-<h2 id="配列のリアクティブによる特定">636. 配列のリアクティブによる特定</h2>
+<h2 id="配列のリアクティブによる特定">642. 配列のリアクティブによる特定</h2>
 
 ### 難易度統計
 
@@ -25346,7 +25535,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2496">No.2496 LCM between Permutations</a> (yukicoder contest 407 (2023-10-06) - E問題、diff <font color="yellowgreen">2309</font>)
 
 　
-<h2 id="ポテンシャル付き素集合データ構造">637. ポテンシャル付き素集合データ構造</h2>
+<h2 id="ポテンシャル付き素集合データ構造">643. ポテンシャル付き素集合データ構造</h2>
 
 ### 難易度統計
 
@@ -25375,7 +25564,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3580">No.3580 二成分の和</a> (yukicoder contest 503 (2026-07-03) - E問題、diff <font color="yellowgreen">2160</font>)
 
 　
-<h2 id="操作コスト最小化を最短経路長計算に帰着">638. 操作コスト最小化を最短経路長計算に帰着</h2>
+<h2 id="操作コスト最小化を最短経路長計算に帰着">644. 操作コスト最小化を最短経路長計算に帰着</h2>
 
 ### 難易度統計
 
@@ -25412,7 +25601,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2096">No.2096 Rage With Our Friends</a> (yukicoder contest 363 (2022-10-07) - E問題、diff <font color="orange">2690</font>)
 
 　
-<h2 id="平均値の定理">639. 平均値の定理</h2>
+<h2 id="平均値の定理">645. 平均値の定理</h2>
 
 ### 難易度統計
 
@@ -25441,7 +25630,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2976">No.2976 高階多点評価</a> (yukicoder contest 454 (2024-11-29) - H問題、diff <font color="red">3030</font>)
 
 　
-<h2 id="半分全列挙">640. 半分全列挙</h2>
+<h2 id="半分全列挙">646. 半分全列挙</h2>
 
 ### 難易度統計
 
@@ -25484,7 +25673,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2918">No.2918 Divide Applicants Fairly</a> (単発出題、diffデータなし)
 
 　
-<h2 id="オイラー関数計算">641. オイラー関数計算</h2>
+<h2 id="オイラー関数計算">647. オイラー関数計算</h2>
 
 ### 難易度統計
 
@@ -25510,7 +25699,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2829">No.2829 GCD Divination</a> (yukicoder contest 439 (2024-08-02) - C問題、diff <font color="yellowgreen">2025</font>)
 
 　
-<h2 id="確率漸化式">642. 確率漸化式</h2>
+<h2 id="確率漸化式">648. 確率漸化式</h2>
 
 ### 難易度統計
 
@@ -25540,7 +25729,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3696">No.3696 Betting Machine</a> (チーム機能テストコンテスト (2026-09-09) - D問題、diff <font color="blue">1689</font>)
 
 　
-<h2 id="内積計算">643. 内積計算</h2>
+<h2 id="内積計算">649. 内積計算</h2>
 
 ### 難易度統計
 
@@ -25580,7 +25769,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2170">No.2170 Left Addition Machine</a> (Advent Calendar Contest 2022 (2022-12-01) - W問題、diff <font color="red">2804</font>)
 
 　
-<h2 id="括弧列DP">644. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#括弧列DP">括弧列DP</a></h2>
+<h2 id="括弧列DP">650. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#括弧列DP">括弧列DP</a></h2>
 
 ### 難易度統計
 
@@ -25609,7 +25798,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2106">No.2106 Wild Cacco</a> (yukicoder contest 365 (2022-10-21) - D問題、diff <font color="orange">2532</font>)
 
 　
-<h2 id="連続回数制約を分割の区間長制約に翻訳">645. 連続回数制約を分割の区間長制約に翻訳</h2>
+<h2 id="連続回数制約を分割の区間長制約に翻訳">651. 連続回数制約を分割の区間長制約に翻訳</h2>
 
 ### 難易度統計
 
@@ -25635,7 +25824,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2833">No.2833 Count Taiko Results</a> (yukicoder contest 439 (2024-08-02) - G問題、diff <font color="orange">2729</font>)
 
 　
-<h2 id="商の反復による付値計算">646. 商の反復による付値計算</h2>
+<h2 id="商の反復による付値計算">652. 商の反復による付値計算</h2>
 
 ### 難易度統計
 
@@ -25681,7 +25870,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2193">No.2193 メガの下１桁</a> (yukicoder contest 373 (2023-01-13) - J問題、diff <font color="orange">2749</font>)
 
 　
-<h2 id="無向木の有向化">647. 無向木の有向化</h2>
+<h2 id="無向木の有向化">653. 無向木の有向化</h2>
 
 ### 難易度統計
 
@@ -25727,7 +25916,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3206">No.3206 う　し　た　ウ　ニ　木　あ　く　ん　笑</a> (yukicoder contest 474 (2025-07-18) - D問題、diff <font color="blue">1774</font>)
 
 　
-<h2 id="動的mod">648. 動的mod</h2>
+<h2 id="動的mod">654. 動的mod</h2>
 
 ### 難易度統計
 
@@ -25802,7 +25991,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="不変量比較による一致判定">649. 不変量比較による一致判定</h2>
+<h2 id="不変量比較による一致判定">655. 不変量比較による一致判定</h2>
 
 ### 難易度統計
 
@@ -25858,7 +26047,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3231">No.3231 2×2行列相似判定 ～hard～</a> (yukicoder contest 477 線形代数コンテスト (2025-08-08) - H問題、diff <font color="orange">2582</font>)
 
 　
-<h2 id="最小素因数計算">650. 最小素因数計算</h2>
+<h2 id="最小素因数計算">656. 最小素因数計算</h2>
 
 ### 難易度統計
 
@@ -25902,7 +26091,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2207">No.2207 pCr検査</a> (yukicoder contest 375 (2023-02-03) - G問題、diff <font color="orange">2567</font>)
 
 　
-<h2 id="乱択">651. 乱択</h2>
+<h2 id="乱択">657. 乱択</h2>
 
 ### 難易度統計
 
@@ -25957,7 +26146,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2162">No.2162 Copy and Paste 2</a> (Advent Calendar Contest 2022 (2022-12-01) - M問題、diff <font color="red">2903</font>)
 
 　
-<h2 id="キュー">652. キュー</h2>
+<h2 id="キュー">658. キュー</h2>
 
 ### 難易度統計
 
@@ -25991,7 +26180,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2215">No.2215 Slide Subset Sum</a> (yukicoder contest 376 (2023-02-10) - H問題、diff <font color="orange">2658</font>)
 
 　
-<h2 id="高さ奇数ニム和">653. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#高さ奇数ニム和">高さ奇数ニム和</a></h2>
+<h2 id="高さ奇数ニム和">659. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#高さ奇数ニム和">高さ奇数ニム和</a></h2>
 
 ### 難易度統計
 
@@ -26017,7 +26206,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2726">No.2726 Rooted Tree Nim</a> (yukicoder contest 427 (ゲーム問題コンテスト) (2024-04-12) - F問題、diff <font color="yellowgreen">2046</font>)
 
 　
-<h2 id="ディオファントス方程式の解の数え上げ">654. ディオファントス方程式の解の数え上げ</h2>
+<h2 id="ディオファントス方程式の解の数え上げ">660. ディオファントス方程式の解の数え上げ</h2>
 
 ### 難易度統計
 
@@ -26045,7 +26234,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2979">No.2979 直角三角形の個数</a> (Advent Calendar Contest 2024 (2024-12-01) - C問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="再帰">655. 再帰</h2>
+<h2 id="再帰">661. 再帰</h2>
 
 ### 難易度統計
 
@@ -26148,7 +26337,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2398">No.2398 ヒドラ崩し</a> (yukicoder contest 399 (2023-07-28) - G問題、diff <font color="red">3178</font>)
 
 　
-<h2 id="単位の分解">656. 単位の分解</h2>
+<h2 id="単位の分解">662. 単位の分解</h2>
 
 ### 難易度統計
 
@@ -26178,7 +26367,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2579">No.2579 Dice Sum Infinity (制約変更版)</a> (Advent Calendar Contest 2023 (2023-12-01) - G問題、diff <font color="red">3196</font>)
 
 　
-<h2 id="座標圧縮">657. 座標圧縮</h2>
+<h2 id="座標圧縮">663. 座標圧縮</h2>
 
 ### 難易度統計
 
@@ -26226,7 +26415,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2974">No.2974 関数の芽</a> (yukicoder contest 454 (2024-11-29) - F問題、diff <font color="red">3030</font>)
 
 　
-<h2 id="隣接行列による遷移計算">658. 隣接行列による遷移計算</h2>
+<h2 id="隣接行列による遷移計算">664. 隣接行列による遷移計算</h2>
 
 ### 難易度統計
 
@@ -26252,7 +26441,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3635">No.3635 Probability trip</a> (yukicoder contest 510 数学まみれコンテスト (2026-08-21) - F問題、diff <font color="blue">1810</font>)
 
 　
-<h2 id="Disjoint Sparse Table">659. Disjoint Sparse Table</h2>
+<h2 id="Disjoint Sparse Table">665. Disjoint Sparse Table</h2>
 
 ### 難易度統計
 
@@ -26279,7 +26468,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3442">No.3442 Good Vertex Connectivity</a> (yukicoder contest 492 (2026-02-06) - C問題、diffデータなし)
 
 　
-<h2 id="Sparse Table">660. Sparse Table</h2>
+<h2 id="Sparse Table">666. Sparse Table</h2>
 
 ### 難易度統計
 
@@ -26305,7 +26494,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3061">No.3061 Cut and Maximums</a> (yukicoder contest 460 (2025-03-14) - F問題、diff <font color="red">2971</font>)
 
 　
-<h2 id="最近共通祖先計算">661. 最近共通祖先計算</h2>
+<h2 id="最近共通祖先計算">667. 最近共通祖先計算</h2>
 
 ### 難易度統計
 
@@ -26332,7 +26521,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3442">No.3442 Good Vertex Connectivity</a> (yukicoder contest 492 (2026-02-06) - C問題、diffデータなし)
 
 　
-<h2 id="minimax法">662. minimax法</h2>
+<h2 id="minimax法">668. minimax法</h2>
 
 ### 難易度統計
 
@@ -26358,7 +26547,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2727">No.2727 Tetrahedron Game</a> (yukicoder contest 427 (ゲーム問題コンテスト) (2024-04-12) - G問題、diff <font color="orange">2421</font>)
 
 　
-<h2 id="$45$度回転">663. $45$度回転</h2>
+<h2 id="$45$度回転">669. $45$度回転</h2>
 
 ### 難易度統計
 
@@ -26387,7 +26576,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2859">No.2859 Falling Balls</a> (yukicoder contest 442 (2024-08-25) - J問題、diff <font color="orange">2454</font>)
 
 　
-<h2 id="総和計算の期待値への帰着">664. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#総和計算の期待値への帰着">総和計算の期待値への帰着</a></h2>
+<h2 id="総和計算の期待値への帰着">670. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#総和計算の期待値への帰着">総和計算の期待値への帰着</a></h2>
 
 ### 難易度統計
 
@@ -26418,7 +26607,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3366">No.3366 Reversible Tile:Revival</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - E問題、diff <font color="orange">2604</font>)
 
 　
-<h2 id="木DP">665. 木DP</h2>
+<h2 id="木DP">671. 木DP</h2>
 
 ### 難易度統計
 
@@ -26471,7 +26660,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3405">No.3405 Engineering University of Tree</a> (Advent Calendar Contest 2025 (2025-12-01) - L問題、diff <font color="orange">2706</font>)
 
 　
-<h2 id="グラフの頂点の削除更新">666. グラフの頂点の削除更新</h2>
+<h2 id="グラフの頂点の削除更新">672. グラフの頂点の削除更新</h2>
 
 ### 難易度統計
 
@@ -26500,7 +26689,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3148">No.3148 Min-Cost Destruction of Parentheses</a> (yukicoder contest 467 (2025-05-16) - I問題、diff <font color="orange">2565</font>)
 
 　
-<h2 id="木の構築">667. 木の構築</h2>
+<h2 id="木の構築">673. 木の構築</h2>
 
 ### 難易度統計
 
@@ -26529,7 +26718,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2998">No.2998 Rainbow Christmas Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - V問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="逆行列計算">668. 逆行列計算</h2>
+<h2 id="逆行列計算">674. 逆行列計算</h2>
 
 ### 難易度統計
 
@@ -26559,7 +26748,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3033">No.3033 エルハートの数え上げ</a> (yukicoder contest 457 (2025-02-21) - G問題、diff <font color="yellowgreen">2373</font>)
 
 　
-<h2 id="一次元データ構造の並列による二次元クエリ処理">669. 一次元データ構造の並列による二次元クエリ処理</h2>
+<h2 id="一次元データ構造の並列による二次元クエリ処理">675. 一次元データ構造の並列による二次元クエリ処理</h2>
 
 ### 難易度統計
 
@@ -26586,7 +26775,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3807">No.3807 Crossword Key with Cropping (Hard)</a> (yukicoder contest 522 Crossword Contest (2026-11-14) - F問題、diff <font color="yellowgreen">2125</font>)
 
 　
-<h2 id="木の頂点の重さ計算">670. 木の頂点の重さ計算</h2>
+<h2 id="木の頂点の重さ計算">676. 木の頂点の重さ計算</h2>
 
 ### 難易度統計
 
@@ -26622,7 +26811,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2115">No.2115 Making Forest Easy</a> (yukicoder contest 366 (2022-10-28) - G問題、diff <font color="red">2833</font>)
 
 　
-<h2 id="SIMD高速化">671. SIMD高速化</h2>
+<h2 id="SIMD高速化">677. SIMD高速化</h2>
 
 ### 難易度統計
 
@@ -26648,7 +26837,37 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2956">No.2956 Substitute with Average</a> (yukicoder contest 452 (2024-11-08) - D問題、diff <font color="yellowgreen">2386</font>)
 
 　
-<h2 id="トポロジカルソート">672. トポロジカルソート</h2>
+<h2 id="連立一次不等式の充足可能性判定">678. 連立一次不等式の充足可能性判定</h2>
+
+### 難易度統計
+
+「連立一次不等式の充足可能性判定」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★2.8／diff <font color="orange">2632</font>
+- 2026年: ★2.8／diff <font color="orange">2499</font>
+- 2025年: ★データなし／diffデータなし
+- 2024年: ★3／diff <font color="orange">2765</font>
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★データなし／diffデータなし
+
+### レベル別問題一覧
+
+「連立一次不等式の充足可能性判定」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★★☆
+
+- <a href="https://yukicoder.me/problems/no/3560">No.3560 Giant Salamander</a> (KCPC新歓杯2026 (2026-05-29) - F問題、diff <font color="orange">2499</font>)
+- <a href="https://yukicoder.me/problems/no/3892">No.3892 Cliff Dimension</a> (yukicoder contest 528 SASUKE2026コンテスト (2026-12-18) - E問題、diffデータなし)
+
+##### ★★★
+
+- <a href="https://yukicoder.me/problems/no/2643">No.2643 Many Range Sums Problems</a> (traP 作問ハッカソンコンテスト 002(day2) (2024-02-19) - G問題、diff <font color="orange">2765</font>)
+
+##### ★★★☆
+
+- <a href="https://yukicoder.me/problems/no/3582">No.3582 部分和不等式</a> (yukicoder contest 503 (2026-07-03) - G問題、diffデータなし)
+
+　
+<h2 id="トポロジカルソート">679. トポロジカルソート</h2>
 
 ### 難易度統計
 
@@ -26687,7 +26906,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2160">No.2160 みたりのDominator</a> (Advent Calendar Contest 2022 (2022-12-01) - K問題、diff <font color="darkgoldenrod ">3382</font>)
 
 　
-<h2 id="指定始切片数え上げ・総和計算を桁ごとの計算に帰着">673. 指定始切片数え上げ・総和計算を桁ごとの計算に帰着</h2>
+<h2 id="指定始切片数え上げ・総和計算を桁ごとの計算に帰着">680. 指定始切片数え上げ・総和計算を桁ごとの計算に帰着</h2>
 
 ### 難易度統計
 
@@ -26735,7 +26954,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2589">No.2589 Prepare Integers</a> (Advent Calendar Contest 2023 (2023-12-01) - Q問題、diff <font color="darkgoldenrod ">3503</font>)
 
 　
-<h2 id="包除原理">674. 包除原理</h2>
+<h2 id="包除原理">681. 包除原理</h2>
 
 ### 難易度統計
 
@@ -26782,7 +27001,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3414">No.3414 Aperiodic Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - U問題、diff <font color="orange">2658</font>)
 
 　
-<h2 id="倍数走査による約数列挙前計算">675. 倍数走査による約数列挙前計算</h2>
+<h2 id="倍数走査による約数列挙前計算">682. 倍数走査による約数列挙前計算</h2>
 
 ### 難易度統計
 
@@ -26819,7 +27038,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3414">No.3414 Aperiodic Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - U問題、diff <font color="orange">2658</font>)
 
 　
-<h2 id="約数走査を倍数走査に帰着">676. 約数走査を倍数走査に帰着</h2>
+<h2 id="約数走査を倍数走査に帰着">683. 約数走査を倍数走査に帰着</h2>
 
 ### 難易度統計
 
@@ -26856,7 +27075,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3414">No.3414 Aperiodic Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - U問題、diff <font color="orange">2658</font>)
 
 　
-<h2 id="素因数分解による約数列挙">677. 素因数分解による約数列挙</h2>
+<h2 id="素因数分解による約数列挙">684. 素因数分解による約数列挙</h2>
 
 ### 難易度統計
 
@@ -26884,7 +27103,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3663">No.3663 LCM Decomposition</a> (MMA Contest 022 (2026-08-30) - J問題、diff <font color="blue">1894</font>)
 
 　
-<h2 id="セグメント木">678. セグメント木</h2>
+<h2 id="セグメント木">685. セグメント木</h2>
 
 ### 難易度統計
 
@@ -26932,7 +27151,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2992">No.2992 Range ABCD String Query</a> (Advent Calendar Contest 2024 (2024-12-01) - P問題、diff <font color="orange">2478</font>)
 
 　
-<h2 id="区間挿入更新">679. 区間挿入更新</h2>
+<h2 id="区間挿入更新">686. 区間挿入更新</h2>
 
 ### 難易度統計
 
@@ -26961,7 +27180,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3854">No.3854 Range Update after Range Frequency</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - H問題、diffデータなし)
 
 　
-<h2 id="フェニック木">680. フェニック木</h2>
+<h2 id="フェニック木">687. フェニック木</h2>
 
 ### 難易度統計
 
@@ -27030,7 +27249,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3583">No.3583 二部マッチング最適化</a> (yukicoder contest 503 (2026-07-03) - H問題、diff <font color="yellowgreen">2362</font>)
 
 　
-<h2 id="モノイド演算に関する区間取得">681. モノイド演算に関する区間取得</h2>
+<h2 id="モノイド演算に関する区間取得">688. モノイド演算に関する区間取得</h2>
 
 ### 難易度統計
 
@@ -27087,7 +27306,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3202">No.3202 Periodic Alternating Subsequence</a> (yukicoder contest 473 第1回 生成AI作問コンテスト (2025-07-11) - H問題、diff <font color="yellowgreen">2399</font>)
 
 　
-<h2 id="配列の変化イベント走査による差分計算">682. 配列の変化イベント走査による差分計算</h2>
+<h2 id="配列の変化イベント走査による差分計算">689. 配列の変化イベント走査による差分計算</h2>
 
 ### 難易度統計
 
@@ -27115,13 +27334,13 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3617">No.3617 Swap</a> (Paken新入生コンday1 (2026-08-06) - I問題、diff <font color="deepskyblue">1483</font>)
 
 　
-<h2 id="平面走査">683. 平面走査</h2>
+<h2 id="平面走査">690. 平面走査</h2>
 
 ### 難易度統計
 
 「平面走査」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
 - 全体: ★2.9／diff <font color="yellowgreen">2050</font>
-- 2026年: ★2.8／diff <font color="yellowgreen">2246</font>
+- 2026年: ★2.7／diff <font color="yellowgreen">2246</font>
 - 2025年: ★3／diff <font color="yellowgreen">2308</font>
 - 2024年: ★2.9／diff <font color="yellowgreen">2105</font>
 - 2023年: ★2.8／diff <font color="blue">1856</font>
@@ -27138,6 +27357,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2665">No.2665 Minimize Inversions of Deque</a> (yukicoder contest 420 (2024-03-08) - C問題、diff <font color="deepskyblue">1540</font>)
 - <a href="https://yukicoder.me/problems/no/2873">No.2873 Kendall's Tau</a> (yukicoder contest 444 (2024-09-06) - D問題、diff <font color="blue">1712</font>)
 - <a href="https://yukicoder.me/problems/no/3842">No.3842 マス目分割</a> (Mini^2 Contest (2026-11-30) - B問題、diffデータなし)
+- <a href="https://yukicoder.me/problems/no/3882">No.3882 しかっケーキ</a> (Advent Calendar Contest 2026 (2026-12-01) - O問題、diffデータなし)
 
 ##### ★★★
 
@@ -27160,7 +27380,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2956">No.2956 Substitute with Average</a> (yukicoder contest 452 (2024-11-08) - D問題、diff <font color="yellowgreen">2386</font>)
 
 　
-<h2 id="調和数列による計算量評価">684. 調和数列による計算量評価</h2>
+<h2 id="調和数列による計算量評価">691. 調和数列による計算量評価</h2>
 
 ### 難易度統計
 
@@ -27217,7 +27437,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2062">No.2062 Sum of Subset mod 999630629</a> (yukicoder contest 358 (2022-08-26) - G問題、diff <font color="orange">2553</font>)
 
 　
-<h2 id="任意・存在を冪等演算による総乗に翻訳">685. 任意・存在を冪等演算による総乗に翻訳</h2>
+<h2 id="任意・存在を冪等演算による総乗に翻訳">692. 任意・存在を冪等演算による総乗に翻訳</h2>
 
 ### 難易度統計
 
@@ -27257,7 +27477,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2578">No.2578 Jewelry Store</a> (Advent Calendar Contest 2023 (2023-12-01) - F問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="ダブリング">686. ダブリング</h2>
+<h2 id="ダブリング">693. ダブリング</h2>
 
 ### 難易度統計
 
@@ -27288,7 +27508,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3877">No.3877 World Dai Happy</a> (yukicoder contest 527 (2026-12-11) - G問題、diffデータなし)
 
 　
-<h2 id="木の最短経路長計算">687. 木の最短経路長計算</h2>
+<h2 id="木の最短経路長計算">694. 木の最短経路長計算</h2>
 
 ### 難易度統計
 
@@ -27321,7 +27541,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2129">No.2129 Perfect Binary Tree...?</a> (yukicoder contest 368 (2022-11-18) - F問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="木の頂点の深さ計算">688. 木の頂点の深さ計算</h2>
+<h2 id="木の頂点の深さ計算">695. 木の頂点の深さ計算</h2>
 
 ### 難易度統計
 
@@ -27352,7 +27572,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3206">No.3206 う　し　た　ウ　ニ　木　あ　く　ん　笑</a> (yukicoder contest 474 (2025-07-18) - D問題、diff <font color="blue">1774</font>)
 
 　
-<h2 id="ディオファントス方程式の解の構築">689. ディオファントス方程式の解の構築</h2>
+<h2 id="ディオファントス方程式の解の構築">696. ディオファントス方程式の解の構築</h2>
 
 ### 難易度統計
 
@@ -27394,7 +27614,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2985">No.2985 May Count Induced C4 Subgraphs</a> (Advent Calendar Contest 2024 (2024-12-01) - I問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="操作回数を反復で調整">690. 操作回数を反復で調整</h2>
+<h2 id="操作回数を反復で調整">697. 操作回数を反復で調整</h2>
 
 ### 難易度統計
 
@@ -27429,7 +27649,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2411">No.2411 Reverse Directions</a> (yukicoder contest 401 (2023-08-11) - E問題、diff <font color="yellowgreen">2068</font>)
 
 　
-<h2 id="特殊ジャッジによるブラックボックス操作">691. 特殊ジャッジによるブラックボックス操作</h2>
+<h2 id="特殊ジャッジによるブラックボックス操作">698. 特殊ジャッジによるブラックボックス操作</h2>
 
 ### 難易度統計
 
@@ -27466,7 +27686,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3525">No.3525 擬奇平方数</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - H問題、diffデータなし)
 
 　
-<h2 id="期待値漸化式">692. 期待値漸化式</h2>
+<h2 id="期待値漸化式">699. 期待値漸化式</h2>
 
 ### 難易度統計
 
@@ -27506,7 +27726,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2579">No.2579 Dice Sum Infinity (制約変更版)</a> (Advent Calendar Contest 2023 (2023-12-01) - G問題、diff <font color="red">3196</font>)
 
 　
-<h2 id="自己写像に翻訳">693. 自己写像に翻訳</h2>
+<h2 id="自己写像に翻訳">700. 自己写像に翻訳</h2>
 
 ### 難易度統計
 
@@ -27547,7 +27767,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3524">No.3524 二進範囲更新範囲和取得</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - G問題、diffデータなし)
 
 　
-<h2 id="積和の和積化">694. 積和の和積化</h2>
+<h2 id="積和の和積化">701. 積和の和積化</h2>
 
 ### 難易度統計
 
@@ -27586,7 +27806,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2578">No.2578 Jewelry Store</a> (Advent Calendar Contest 2023 (2023-12-01) - F問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="再帰的構築">695. 再帰的構築</h2>
+<h2 id="再帰的構築">702. 再帰的構築</h2>
 
 ### 難易度統計
 
@@ -27624,7 +27844,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2212">No.2212 One XOR Matrix</a> (yukicoder contest 376 (2023-02-10) - E問題、diff <font color="blue">1971</font>)
 
 　
-<h2 id="最小全域木計算">696. 最小全域木計算</h2>
+<h2 id="最小全域木計算">703. 最小全域木計算</h2>
 
 ### 難易度統計
 
@@ -27656,7 +27876,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3079">No.3079 Unite Japanese Prefectures</a> (yukicoder contest 462 (2025-03-28) - F問題、diff <font color="yellowgreen">2197</font>)
 
 　
-<h2 id="タイリング・LightsOutの解の構築">697. タイリング・LightsOutの解の構築</h2>
+<h2 id="タイリング・LightsOutの解の構築">704. タイリング・LightsOutの解の構築</h2>
 
 ### 難易度統計
 
@@ -27687,7 +27907,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2837">No.2837 Flip Triomino</a> (yukicoder contest 440 (2024-08-09) - C問題、diff <font color="yellowgreen">2099</font>)
 
 　
-<h2 id="グラフの圧縮による次元削減">698. グラフの圧縮による次元削減</h2>
+<h2 id="グラフの圧縮による次元削減">705. グラフの圧縮による次元削減</h2>
 
 ### 難易度統計
 
@@ -27715,7 +27935,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3810">No.3810 Binary Shortest Path Query</a> (yukicoder contest 524 (2026-11-20) - C問題、diff <font color="blue">1969</font>)
 
 　
-<h2 id="閉じた括弧部分列長最大化">699. 閉じた括弧部分列長最大化</h2>
+<h2 id="閉じた括弧部分列長最大化">706. 閉じた括弧部分列長最大化</h2>
 
 ### 難易度統計
 
@@ -27736,7 +27956,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3652">No.3652 Range Bracket Sequence</a> (yukicoder contest 511 (Div.2) (2026-08-28) - F問題、diff <font color="deepskyblue">1339</font>)
 
 　
-<h2 id="冪乗数である約数列挙">700. 冪乗数である約数列挙</h2>
+<h2 id="冪乗数である約数列挙">707. 冪乗数である約数列挙</h2>
 
 ### 難易度統計
 
@@ -27757,7 +27977,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2902">No.2902 ZERO!!</a> (yukicoder contest 448 (2024-09-27) - A問題、diff <font color="deepskyblue">1406</font>)
 
 　
-<h2 id="解法場合分け鳩の巣原理">701. 解法場合分け鳩の巣原理</h2>
+<h2 id="解法場合分け鳩の巣原理">708. 解法場合分け鳩の巣原理</h2>
 
 ### 難易度統計
 
@@ -27778,7 +27998,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2672">No.2672 Subset Xor Sum</a> (yukicoder contest 421  (NUPC2023) (2024-03-15) - B問題、diff <font color="deepskyblue">1416</font>)
 
 　
-<h2 id="選択個数指定ナップサック最適化">702. 選択個数指定ナップサック最適化</h2>
+<h2 id="選択個数指定ナップサック最適化">709. 選択個数指定ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -27799,7 +28019,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3697">No.3697 実力を揃える</a> (チーム機能テストコンテスト (2026-09-09) - E問題、diff <font color="deepskyblue">1452</font>)
 
 　
-<h2 id="周期分のダブリングと剰余分の差分計算">703. 周期分のダブリングと剰余分の差分計算</h2>
+<h2 id="周期分のダブリングと剰余分の差分計算">710. 周期分のダブリングと剰余分の差分計算</h2>
 
 ### 難易度統計
 
@@ -27820,7 +28040,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3617">No.3617 Swap</a> (Paken新入生コンday1 (2026-08-06) - I問題、diff <font color="deepskyblue">1483</font>)
 
 　
-<h2 id="多角形の凸性判定">704. 多角形の凸性判定</h2>
+<h2 id="多角形の凸性判定">711. 多角形の凸性判定</h2>
 
 ### 難易度統計
 
@@ -27841,7 +28061,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3154">No.3154 convex polygon judge</a> (Math Cafe 1 (2025-05-20) - F問題、diff <font color="deepskyblue">1542</font>)
 
 　
-<h2 id="整数列を正負で01列に翻訳">705. 整数列を正負で01列に翻訳</h2>
+<h2 id="整数列を正負で01列に翻訳">712. 整数列を正負で01列に翻訳</h2>
 
 ### 難易度統計
 
@@ -27862,7 +28082,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3646">No.3646 Decrement.</a> (Paken新入生コンday2 (2026-08-25) - J問題、diff <font color="blue">1607</font>)
 
 　
-<h2 id="区間多項式加算更新">706. 区間多項式加算更新</h2>
+<h2 id="区間多項式加算更新">713. 区間多項式加算更新</h2>
 
 ### 難易度統計
 
@@ -27883,7 +28103,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2395">No.2395 区間二次変換一点取得</a> (yukicoder contest 399 (2023-07-28) - D問題、diff <font color="blue">1627</font>)
 
 　
-<h2 id="オーバーフロー回避冪乗計算">707. オーバーフロー回避冪乗計算</h2>
+<h2 id="オーバーフロー回避冪乗計算">714. オーバーフロー回避冪乗計算</h2>
 
 ### 難易度統計
 
@@ -27904,7 +28124,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3462">No.3462 Buttons</a> (MMA Contest 021 (2026-02-28) - J問題、diff <font color="blue">1632</font>)
 
 　
-<h2 id="区間更新と一点取得をクエリ二乗で処理">708. 区間更新と一点取得をクエリ二乗で処理</h2>
+<h2 id="区間更新と一点取得をクエリ二乗で処理">715. 区間更新と一点取得をクエリ二乗で処理</h2>
 
 ### 難易度統計
 
@@ -27925,7 +28145,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3492">No.3492 区間冪乗加算一点取得</a> (yukicoder contest 496 (2026-04-03) - E問題、diff <font color="blue">1636</font>)
 
 　
-<h2 id="区間冪乗加算更新">709. 区間冪乗加算更新</h2>
+<h2 id="区間冪乗加算更新">716. 区間冪乗加算更新</h2>
 
 ### 難易度統計
 
@@ -27946,7 +28166,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3492">No.3492 区間冪乗加算一点取得</a> (yukicoder contest 496 (2026-04-03) - E問題、diff <font color="blue">1636</font>)
 
 　
-<h2 id="オイラー線">710. オイラー線</h2>
+<h2 id="オイラー線">717. オイラー線</h2>
 
 ### 難易度統計
 
@@ -27967,7 +28187,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3181">No.3181 find H</a> (yukicoder contest 470 (2025-06-13) - E問題、diff <font color="blue">1667</font>)
 
 　
-<h2 id="上限・下限付き加法を累積和に帰着">711. 上限・下限付き加法を累積和に帰着</h2>
+<h2 id="上限・下限付き加法を累積和に帰着">718. 上限・下限付き加法を累積和に帰着</h2>
 
 ### 難易度統計
 
@@ -27988,7 +28208,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3266">No.3266 岩井星人は見ずにはいられない</a> (第2回 岩井星人アンソロジープログラミングコンテスト Div.2 (2025-09-06) - H問題、diff <font color="blue">1690</font>)
 
 　
-<h2 id="２つの配列の区間和の比の最大・最小化の緩和を１つの配列の区間和の非負性に翻訳">712. ２つの配列の区間和の比の最大・最小化の緩和を１つの配列の区間和の非負性に翻訳</h2>
+<h2 id="２つの配列の区間和の比の最大・最小化の緩和を１つの配列の区間和の非負性に翻訳">719. ２つの配列の区間和の比の最大・最小化の緩和を１つの配列の区間和の非負性に翻訳</h2>
 
 ### 難易度統計
 
@@ -28009,7 +28229,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3604">No.3604 Min of Max of Div of Sum</a> (yukicoder contest 507 オムニバス (2026-07-31) - B問題、diff <font color="blue">1707</font>)
 
 　
-<h2 id="商の剰余計算を大きい法に帰着">713. 商の剰余計算を大きい法に帰着</h2>
+<h2 id="商の剰余計算を大きい法に帰着">720. 商の剰余計算を大きい法に帰着</h2>
 
 ### 難易度統計
 
@@ -28038,7 +28258,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="LowLink">714. LowLink</h2>
+<h2 id="LowLink">721. LowLink</h2>
 
 ### 難易度統計
 
@@ -28059,7 +28279,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3463">No.3463 Beltway</a> (MMA Contest 021 (2026-02-28) - K問題、diff <font color="blue">1722</font>)
 
 　
-<h2 id="無向グラフの橋計算">715. 無向グラフの橋計算</h2>
+<h2 id="無向グラフの橋計算">722. 無向グラフの橋計算</h2>
 
 ### 難易度統計
 
@@ -28080,7 +28300,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3463">No.3463 Beltway</a> (MMA Contest 021 (2026-02-28) - K問題、diff <font color="blue">1722</font>)
 
 　
-<h2 id="楕円の面積計算">716. 楕円の面積計算</h2>
+<h2 id="楕円の面積計算">723. 楕円の面積計算</h2>
 
 ### 難易度統計
 
@@ -28101,7 +28321,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3168">No.3168 [Cherry 7th Tune D] Manhole</a> (yukicoder contest 468 Desire for Approval ~Ash blown by the draft leads to the door to a new beginning~ (2025-05-30) - F問題、diff <font color="blue">1738</font>)
 
 　
-<h2 id="三角行列の構築">717. 三角行列の構築</h2>
+<h2 id="三角行列の構築">724. 三角行列の構築</h2>
 
 ### 難易度統計
 
@@ -28126,7 +28346,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3843">No.3843 PACHINKO</a> (Advent Calendar Contest 2026 (2026-12-01) - A問題、diffデータなし)
 
 　
-<h2 id="ナップサック割り当ての構築">718. ナップサック割り当ての構築</h2>
+<h2 id="ナップサック割り当ての構築">725. ナップサック割り当ての構築</h2>
 
 ### 難易度統計
 
@@ -28147,7 +28367,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3329">No.3329 Only the Rightest Choice is Right!!!</a> (第2回 岩井星人アンソロジープログラミングコンテスト Extra (2025-11-01) - G問題、diff <font color="blue">1760</font>)
 
 　
-<h2 id="積分による確率・期待値計算">719. 積分による確率・期待値計算</h2>
+<h2 id="積分による確率・期待値計算">726. 積分による確率・期待値計算</h2>
 
 ### 難易度統計
 
@@ -28168,7 +28388,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3551">No.3551 Regions by Random Points 2</a> (yukicoder contest 500 (2026-05-22) - E問題、diff <font color="blue">1768</font>)
 
 　
-<h2 id="最大非自明約数計算">720. 最大非自明約数計算</h2>
+<h2 id="最大非自明約数計算">727. 最大非自明約数計算</h2>
 
 ### 難易度統計
 
@@ -28189,7 +28409,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3101">No.3101 Range Eratosthenes Query</a> (yukicoder contest 464 (2025-04-11) - C問題、diff <font color="blue">1777</font>)
 
 　
-<h2 id="ミラーラビン法">721. ミラーラビン法</h2>
+<h2 id="ミラーラビン法">728. ミラーラビン法</h2>
 
 ### 難易度統計
 
@@ -28210,7 +28430,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3485">No.3485 Find 495-like Number</a> (yukicoder contest 495 (2026-03-27) - E問題、diff <font color="blue">1801</font>)
 
 　
-<h2 id="区間篩">722. 区間篩</h2>
+<h2 id="区間篩">729. 区間篩</h2>
 
 ### 難易度統計
 
@@ -28231,7 +28451,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3485">No.3485 Find 495-like Number</a> (yukicoder contest 495 (2026-03-27) - E問題、diff <font color="blue">1801</font>)
 
 　
-<h2 id="一点挿入更新">723. 一点挿入更新</h2>
+<h2 id="一点挿入更新">730. 一点挿入更新</h2>
 
 ### 難易度統計
 
@@ -28260,7 +28480,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3494">No.3494 一点挿入区間和取得</a> (yukicoder contest 496 (2026-04-03) - G問題、diff <font color="yellowgreen">2083</font>)
 
 　
-<h2 id="相手の選択肢をなくす戦略必勝戦略のリアクティブ化">724. 相手の選択肢をなくす戦略必勝戦略のリアクティブ化</h2>
+<h2 id="相手の選択肢をなくす戦略必勝戦略のリアクティブ化">731. 相手の選択肢をなくす戦略必勝戦略のリアクティブ化</h2>
 
 ### 難易度統計
 
@@ -28281,7 +28501,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3598">No.3598 Queen vs. King</a> (yukicoder contest 506 裏・クイーンコンテスト (2026-07-24) - D問題、diff <font color="blue">1854</font>)
 
 　
-<h2 id="交代和">725. 交代和</h2>
+<h2 id="交代和">732. 交代和</h2>
 
 ### 難易度統計
 
@@ -28306,7 +28526,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2144">No.2144 MM</a> (yukicoder contest 370 (2022-12-02) - E問題、diff <font color="orange">2500</font>)
 
 　
-<h2 id="直積順序集合のjoinの極大性判定を要素の極大成分前計算に帰着">726. 直積順序集合のjoinの極大性判定を要素の極大成分前計算に帰着</h2>
+<h2 id="直積順序集合のjoinの極大性判定を要素の極大成分前計算に帰着">733. 直積順序集合のjoinの極大性判定を要素の極大成分前計算に帰着</h2>
 
 ### 難易度統計
 
@@ -28327,7 +28547,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3663">No.3663 LCM Decomposition</a> (MMA Contest 022 (2026-08-30) - J問題、diff <font color="blue">1894</font>)
 
 　
-<h2 id="凸関数の高々２対１性">727. 凸関数の高々２対１性</h2>
+<h2 id="凸関数の高々２対１性">734. 凸関数の高々２対１性</h2>
 
 ### 難易度統計
 
@@ -28348,7 +28568,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2903">No.2903 A Round-the-World Trip with the Tent</a> (yukicoder contest 448 (2024-09-27) - B問題、diff <font color="blue">1900</font>)
 
 　
-<h2 id="最小元の個数計算を最小値とその個数計算に帰着">728. 最小元の個数計算を最小値とその個数計算に帰着</h2>
+<h2 id="最小元の個数計算を最小値とその個数計算に帰着">735. 最小元の個数計算を最小値とその個数計算に帰着</h2>
 
 ### 難易度統計
 
@@ -28369,7 +28589,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3094">No.3094 Stapler</a> (QUPC2024 (2025-04-06) - D問題、diff <font color="blue">1904</font>)
 
 　
-<h2 id="Zsigmondyの定理">729. Zsigmondyの定理</h2>
+<h2 id="Zsigmondyの定理">736. Zsigmondyの定理</h2>
 
 ### 難易度統計
 
@@ -28390,7 +28610,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3573">No.3573 σ(N),d(N)</a> (yukicoder contest 502 (2026-06-19) - B問題、diff <font color="blue">1911</font>)
 
 　
-<h2 id="mpdint型">730. mpdint型</h2>
+<h2 id="mpdint型">737. mpdint型</h2>
 
 ### 難易度統計
 
@@ -28411,7 +28631,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3573">No.3573 σ(N),d(N)</a> (yukicoder contest 502 (2026-06-19) - B問題、diff <font color="blue">1911</font>)
 
 　
-<h2 id="メルセンヌ素数埋め込み">731. メルセンヌ素数埋め込み</h2>
+<h2 id="メルセンヌ素数埋め込み">738. メルセンヌ素数埋め込み</h2>
 
 ### 難易度統計
 
@@ -28432,7 +28652,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3573">No.3573 σ(N),d(N)</a> (yukicoder contest 502 (2026-06-19) - B問題、diff <font color="blue">1911</font>)
 
 　
-<h2 id="素因数分解によるLCM計算">732. 素因数分解によるLCM計算</h2>
+<h2 id="素因数分解によるLCM計算">739. 素因数分解によるLCM計算</h2>
 
 ### 難易度統計
 
@@ -28457,7 +28677,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3250">No.3250 最小公倍数</a> (yukicoder contest 480 (Gemini Tester) (2025-08-29) - C問題、diff <font color="yellowgreen">2253</font>)
 
 　
-<h2 id="区間一次式max・min更新">733. 区間一次式max・min更新</h2>
+<h2 id="区間一次式max・min更新">740. 区間一次式max・min更新</h2>
 
 ### 難易度統計
 
@@ -28480,7 +28700,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3116">No.3116 More and more teleporter</a> (CPCTF 2025 : PPC (2025-04-18) - J問題、diff <font color="blue">1745</font>)
 
 　
-<h2 id="2元集合族の選択関数の像の要素数最大化">734. 2元集合族の選択関数の像の要素数最大化</h2>
+<h2 id="2元集合族の選択関数の像の要素数最大化">741. 2元集合族の選択関数の像の要素数最大化</h2>
 
 ### 難易度統計
 
@@ -28501,7 +28721,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3024">No.3024 全単射的</a> (yukicoder contest 456 オムニバス (2025-02-14) - F問題、diff <font color="blue">1932</font>)
 
 　
-<h2 id="凸包計算">735. 凸包計算</h2>
+<h2 id="凸包計算">742. 凸包計算</h2>
 
 ### 難易度統計
 
@@ -28523,7 +28743,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3438">No.3438 [Cherry 8th Tune D] 競プロは向いてない</a> (yukicoder contest 491 Go on Back!! (2026-01-23) - F問題、diff <font color="yellowgreen">2343</font>)
 
 　
-<h2 id="merge-sort tree">736. merge-sort tree</h2>
+<h2 id="merge-sort tree">743. merge-sort tree</h2>
 
 ### 難易度統計
 
@@ -28544,7 +28764,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3078">No.3078 Difference Sum Query</a> (yukicoder contest 462 (2025-03-28) - E問題、diff <font color="blue">1942</font>)
 
 　
-<h2 id="冪単作用を前計算しベクトルのシフトに翻訳">737. 冪単作用を前計算しベクトルのシフトに翻訳</h2>
+<h2 id="冪単作用を前計算しベクトルのシフトに翻訳">744. 冪単作用を前計算しベクトルのシフトに翻訳</h2>
 
 ### 難易度統計
 
@@ -28565,7 +28785,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3507">No.3507 RangeSum RangeUpdate RangeSqrt</a> (CPCTF 2026: PPC (2026-04-17) - K問題、diff <font color="blue">1947</font>)
 
 　
-<h2 id="ローリングハッシュを乗せる部分列DP">738. ローリングハッシュを乗せる部分列DP</h2>
+<h2 id="ローリングハッシュを乗せる部分列DP">745. ローリングハッシュを乗せる部分列DP</h2>
 
 ### 難易度統計
 
@@ -28586,7 +28806,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3566">No.3566 Subsequence Sum</a> (yukicoder contest 501 (2026-06-05) - B問題、diff <font color="blue">1957</font>)
 
 　
-<h2 id="正弦定理">739. 正弦定理</h2>
+<h2 id="正弦定理">746. 正弦定理</h2>
 
 ### 難易度統計
 
@@ -28607,7 +28827,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2555">No.2555 Intriguing Triangle</a> (Advent Calendar Contest 2023 (2023-12-01) - A問題、diff <font color="blue">1961</font>)
 
 　
-<h2 id="重さ0の辺で圧縮">740. 重さ0の辺で圧縮</h2>
+<h2 id="重さ0の辺で圧縮">747. 重さ0の辺で圧縮</h2>
 
 ### 難易度統計
 
@@ -28628,7 +28848,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3810">No.3810 Binary Shortest Path Query</a> (yukicoder contest 524 (2026-11-20) - C問題、diff <font color="blue">1969</font>)
 
 　
-<h2 id="メビウス関数計算">741. メビウス関数計算</h2>
+<h2 id="メビウス関数計算">748. メビウス関数計算</h2>
 
 ### 難易度統計
 
@@ -28674,7 +28894,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3414">No.3414 Aperiodic Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - U問題、diff <font color="orange">2658</font>)
 
 　
-<h2 id="グランディ数・NP配置計算">742. グランディ数・NP配置計算</h2>
+<h2 id="グランディ数・NP配置計算">749. グランディ数・NP配置計算</h2>
 
 ### 難易度統計
 
@@ -28711,7 +28931,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2398">No.2398 ヒドラ崩し</a> (yukicoder contest 399 (2023-07-28) - G問題、diff <font color="red">3178</font>)
 
 　
-<h2 id="ハミルトン路構築">743. ハミルトン路構築</h2>
+<h2 id="ハミルトン路構築">750. ハミルトン路構築</h2>
 
 ### 難易度統計
 
@@ -28740,7 +28960,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2085">No.2085 Directed Complete Graph</a> (単発出題、diffデータなし)
 
 　
-<h2 id="ポテンシャルの最大値を経路長に持つグラフの構築">744. ポテンシャルの最大値を経路長に持つグラフの構築</h2>
+<h2 id="ポテンシャルの最大値を経路長に持つグラフの構築">751. ポテンシャルの最大値を経路長に持つグラフの構築</h2>
 
 ### 難易度統計
 
@@ -28761,7 +28981,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3506">No.3506 All Distance is Square Number</a> (CPCTF 2026: PPC (2026-04-17) - J問題、diff <font color="blue">1986</font>)
 
 　
-<h2 id="奇数の累積和と平方数の関係">745. 奇数の累積和と平方数の関係</h2>
+<h2 id="奇数の累積和と平方数の関係">752. 奇数の累積和と平方数の関係</h2>
 
 ### 難易度統計
 
@@ -28782,7 +29002,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3506">No.3506 All Distance is Square Number</a> (CPCTF 2026: PPC (2026-04-17) - J問題、diff <font color="blue">1986</font>)
 
 　
-<h2 id="フロー">746. フロー</h2>
+<h2 id="フロー">753. フロー</h2>
 
 ### 難易度統計
 
@@ -28811,7 +29031,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3201">No.3201 Corporate Synergy</a> (yukicoder contest 473 第1回 生成AI作問コンテスト (2025-07-11) - G問題、diff <font color="blue">1855</font>)
 
 　
-<h2 id="経路復元">747. 経路復元</h2>
+<h2 id="経路復元">754. 経路復元</h2>
 
 ### 難易度統計
 
@@ -28840,7 +29060,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2411">No.2411 Reverse Directions</a> (yukicoder contest 401 (2023-08-11) - E問題、diff <font color="yellowgreen">2068</font>)
 
 　
-<h2 id="トライ木">748. トライ木</h2>
+<h2 id="トライ木">755. トライ木</h2>
 
 ### 難易度統計
 
@@ -28863,7 +29083,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3667">No.3667 Prefix Count Queries</a> (単発出題、diffデータなし)
 
 　
-<h2 id="接頭辞判定">749. 接頭辞判定</h2>
+<h2 id="接頭辞判定">756. 接頭辞判定</h2>
 
 ### 難易度統計
 
@@ -28886,7 +29106,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3667">No.3667 Prefix Count Queries</a> (単発出題、diffデータなし)
 
 　
-<h2 id="平方根のfloorの種類数による計算量評価">750. 平方根のfloorの種類数による計算量評価</h2>
+<h2 id="平方根のfloorの種類数による計算量評価">757. 平方根のfloorの種類数による計算量評価</h2>
 
 ### 難易度統計
 
@@ -28907,7 +29127,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3102">No.3102 floor sqrt xor</a> (yukicoder contest 464 (2025-04-11) - D問題、diff <font color="yellowgreen">2002</font>)
 
 　
-<h2 id="平方根のfloorの値で纏め上げ">751. 平方根のfloorの値で纏め上げ</h2>
+<h2 id="平方根のfloorの値で纏め上げ">758. 平方根のfloorの値で纏め上げ</h2>
 
 ### 難易度統計
 
@@ -28928,7 +29148,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3102">No.3102 floor sqrt xor</a> (yukicoder contest 464 (2025-04-11) - D問題、diff <font color="yellowgreen">2002</font>)
 
 　
-<h2 id="焼きなまし法">752. 焼きなまし法</h2>
+<h2 id="焼きなまし法">759. 焼きなまし法</h2>
 
 ### 難易度統計
 
@@ -28949,7 +29169,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2652">No.2652 [Cherry 6th Tune N] Δρονε χιρχλινγ</a> (yukicoder contest 418 (Re: start!) (2024-02-23) - F問題、diff <font color="yellowgreen">2004</font>)
 
 　
-<h2 id="フィボナッチ数列">753. フィボナッチ数列</h2>
+<h2 id="フィボナッチ数列">760. フィボナッチ数列</h2>
 
 ### 難易度統計
 
@@ -28971,7 +29191,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3228">No.3228 Very Large Fibonacci Sum</a> (yukicoder contest 477 線形代数コンテスト (2025-08-08) - E問題、diff <font color="deepskyblue">1539</font>)
 
 　
-<h2 id="フィボナッチ数列の累積和計算">754. フィボナッチ数列の累積和計算</h2>
+<h2 id="フィボナッチ数列の累積和計算">761. フィボナッチ数列の累積和計算</h2>
 
 ### 難易度統計
 
@@ -28993,7 +29213,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3228">No.3228 Very Large Fibonacci Sum</a> (yukicoder contest 477 線形代数コンテスト (2025-08-08) - E問題、diff <font color="deepskyblue">1539</font>)
 
 　
-<h2 id="三角形分割">755. 三角形分割</h2>
+<h2 id="三角形分割">762. 三角形分割</h2>
 
 ### 難易度統計
 
@@ -29018,7 +29238,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3032">No.3032 ホモトピー入門</a> (yukicoder contest 457 (2025-02-21) - F問題、diff <font color="yellowgreen">2257</font>)
 
 　
-<h2 id="素因数分解によるオイラー関数計算">756. 素因数分解によるオイラー関数計算</h2>
+<h2 id="素因数分解によるオイラー関数計算">763. 素因数分解によるオイラー関数計算</h2>
 
 ### 難易度統計
 
@@ -29039,7 +29259,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2829">No.2829 GCD Divination</a> (yukicoder contest 439 (2024-08-02) - C問題、diff <font color="yellowgreen">2025</font>)
 
 　
-<h2 id="最大二部マッチング">757. 最大二部マッチング</h2>
+<h2 id="最大二部マッチング">764. 最大二部マッチング</h2>
 
 ### 難易度統計
 
@@ -29063,7 +29283,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3868">No.3868 [Cherry Anniversary 6] 30本の並木道を彩る五色の櫻</a> (Advent Calendar Contest 2026 (2026-12-01) - J問題、diffデータなし)
 
 　
-<h2 id="累積和・グリッド上のDPを経路数え上げに翻訳">758. 累積和・グリッド上のDPを経路数え上げに翻訳</h2>
+<h2 id="累積和・グリッド上のDPを経路数え上げに翻訳">765. 累積和・グリッド上のDPを経路数え上げに翻訳</h2>
 
 ### 難易度統計
 
@@ -29086,7 +29306,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2966">No.2966 Simple Plus Minus Problem</a> (yukicoder contest 453 (2024-11-16) - G問題、diff <font color="yellowgreen">2130</font>)
 
 　
-<h2 id="十分大きな法で計算">759. 十分大きな法で計算</h2>
+<h2 id="十分大きな法で計算">766. 十分大きな法で計算</h2>
 
 ### 難易度統計
 
@@ -29123,7 +29343,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2207">No.2207 pCr検査</a> (yukicoder contest 375 (2023-02-03) - G問題、diff <font color="orange">2567</font>)
 
 　
-<h2 id="トライ木上のDFS">760. トライ木上のDFS</h2>
+<h2 id="トライ木上のDFS">767. トライ木上のDFS</h2>
 
 ### 難易度統計
 
@@ -29144,7 +29364,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3626">No.3626 Not a Prefix</a> (yukicoder contest 509 (2026-08-14) - E問題、diff <font color="yellowgreen">2034</font>)
 
 　
-<h2 id="指定要素数の選択可能性を要素数計算に帰着">761. 指定要素数の選択可能性を要素数計算に帰着</h2>
+<h2 id="指定要素数の選択可能性を要素数計算に帰着">768. 指定要素数の選択可能性を要素数計算に帰着</h2>
 
 ### 難易度統計
 
@@ -29165,7 +29385,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3626">No.3626 Not a Prefix</a> (yukicoder contest 509 (2026-08-14) - E問題、diff <font color="yellowgreen">2034</font>)
 
 　
-<h2 id="接頭辞・接尾辞の指定された文字列計数">762. 接頭辞・接尾辞の指定された文字列計数</h2>
+<h2 id="接頭辞・接尾辞の指定された文字列計数">769. 接頭辞・接尾辞の指定された文字列計数</h2>
 
 ### 難易度統計
 
@@ -29187,7 +29407,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3667">No.3667 Prefix Count Queries</a> (単発出題、diffデータなし)
 
 　
-<h2 id="平方数の積への分解を用いた平方数判定">763. 平方数の積への分解を用いた平方数判定</h2>
+<h2 id="平方数の積への分解を用いた平方数判定">770. 平方数の積への分解を用いた平方数判定</h2>
 
 ### 難易度統計
 
@@ -29208,7 +29428,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2074">No.2074 Product is Square ?</a> (yukicoder contest 360 (2022-09-16) - E問題、diff <font color="yellowgreen">2047</font>)
 
 　
-<h2 id="最小費用流計算">764. 最小費用流計算</h2>
+<h2 id="最小費用流計算">771. 最小費用流計算</h2>
 
 ### 難易度統計
 
@@ -29229,7 +29449,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2604">No.2604 Initial Motion</a> (yukicoder contest 414 (2024-01-12) - F問題、diff <font color="yellowgreen">2048</font>)
 
 　
-<h2 id="多次元価値ナップサック最適化">765. 多次元価値ナップサック最適化</h2>
+<h2 id="多次元価値ナップサック最適化">772. 多次元価値ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -29250,7 +29470,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3550">No.3550 Another Rurumaru Function Problem</a> (yukicoder contest 500 (2026-05-22) - D問題、diff <font color="yellowgreen">2053</font>)
 
 　
-<h2 id="レベル祖先計算">766. レベル祖先計算</h2>
+<h2 id="レベル祖先計算">773. レベル祖先計算</h2>
 
 ### 難易度統計
 
@@ -29271,7 +29491,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2337">No.2337 Equidistant</a> (yukicoder contest 391 (2023-06-02) - D問題、diff <font color="yellowgreen">2056</font>)
 
 　
-<h2 id="弾性衝突を通過に翻訳して位置関係から復元">767. 弾性衝突を通過に翻訳して位置関係から復元</h2>
+<h2 id="弾性衝突を通過に翻訳して位置関係から復元">774. 弾性衝突を通過に翻訳して位置関係から復元</h2>
 
 ### 難易度統計
 
@@ -29292,7 +29512,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2482">No.2482 Sandglasses</a> (yukicoder contest 405 技術室奥プログラミングコンテスト#7 Day1 (2023-09-22) - D問題、diff <font color="yellowgreen">2056</font>)
 
 　
-<h2 id="円の弦による非交差分割計算">768. 円の弦による非交差分割計算</h2>
+<h2 id="円の弦による非交差分割計算">775. 円の弦による非交差分割計算</h2>
 
 ### 難易度統計
 
@@ -29313,7 +29533,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3137">No.3137 Non-Intersect Chord Triangle Game</a> (yukicoder contest 466 オムニバスコンテスト (2025-05-02) - F問題、diff <font color="yellowgreen">2066</font>)
 
 　
-<h2 id="四角形を三角形２つや対角線２本に翻訳">769. 四角形を三角形２つや対角線２本に翻訳</h2>
+<h2 id="四角形を三角形２つや対角線２本に翻訳">776. 四角形を三角形２つや対角線２本に翻訳</h2>
 
 ### 難易度統計
 
@@ -29335,7 +29555,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2769">No.2769 Number of Rhombi</a> (yukicoder contest 431 (2024-05-31) - E問題、diff <font color="yellowgreen">2003</font>)
 
 　
-<h2 id="行列累乗">770. 行列累乗</h2>
+<h2 id="行列累乗">777. 行列累乗</h2>
 
 ### 難易度統計
 
@@ -29396,7 +29616,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3495">No.3495 ２変数半二項展開</a> (yukicoder contest 496 (2026-04-03) - H問題、diff <font color="orange">2610</font>)
 
 　
-<h2 id="描画可能性を実際に描画して判定">771. 描画可能性を実際に描画して判定</h2>
+<h2 id="描画可能性を実際に描画して判定">778. 描画可能性を実際に描画して判定</h2>
 
 ### 難易度統計
 
@@ -29418,7 +29638,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2641">No.2641 draw X</a> (traP 作問ハッカソンコンテスト 002(day2) (2024-02-19) - E問題、diff <font color="yellowgreen">2158</font>)
 
 　
-<h2 id="枝刈り">772. 枝刈り</h2>
+<h2 id="枝刈り">779. 枝刈り</h2>
 
 ### 難易度統計
 
@@ -29449,7 +29669,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2909">No.2909 Imaginary Summer</a> (単発出題、diffデータなし)
 
 　
-<h2 id="分割数計算">773. 分割数計算</h2>
+<h2 id="分割数計算">780. 分割数計算</h2>
 
 ### 難易度統計
 
@@ -29471,7 +29691,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2944">No.2944 Sigma Partition Problem</a> (yukicoder contest 450 (2024-10-18) - H問題、diff <font color="yellowgreen">2081</font>)
 
 　
-<h2 id="二分木に翻訳">774. 二分木に翻訳</h2>
+<h2 id="二分木に翻訳">781. 二分木に翻訳</h2>
 
 ### 難易度統計
 
@@ -29493,7 +29713,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2977">No.2977 Kth Xor Pair</a> (Advent Calendar Contest 2024 (2024-12-01) - A問題、diff <font color="blue">1928</font>)
 
 　
-<h2 id="重心計算">775. 重心計算</h2>
+<h2 id="重心計算">782. 重心計算</h2>
 
 ### 難易度統計
 
@@ -29514,7 +29734,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3042">No.3042 拡大コピー</a> (yukicoder contest 458 (2025-02-28) - H問題、diff <font color="yellowgreen">2113</font>)
 
 　
-<h2 id="木の彩色コスト最小化">776. 木の彩色コスト最小化</h2>
+<h2 id="木の彩色コスト最小化">783. 木の彩色コスト最小化</h2>
 
 ### 難易度統計
 
@@ -29535,7 +29755,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3514">No.3514 Majority Driven Tree</a> (yukicoder contest 497 聖光学院プログラミングコンテスト2026 day1 (2026-04-24) - D問題、diff <font color="yellowgreen">2115</font>)
 
 　
-<h2 id="オイラーの定理">777. オイラーの定理</h2>
+<h2 id="オイラーの定理">784. オイラーの定理</h2>
 
 ### 難易度統計
 
@@ -29565,7 +29785,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2193">No.2193 メガの下１桁</a> (yukicoder contest 373 (2023-01-13) - J問題、diff <font color="orange">2749</font>)
 
 　
-<h2 id="共通の経路に小さな経路を追加する構築">778. 共通の経路に小さな経路を追加する構築</h2>
+<h2 id="共通の経路に小さな経路を追加する構築">785. 共通の経路に小さな経路を追加する構築</h2>
 
 ### 難易度統計
 
@@ -29587,7 +29807,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3731">No.3731 Kaleidoscope</a> (グリッド構築24題 (2026-09-19) - K問題、diff <font color="yellowgreen">2248</font>)
 
 　
-<h2 id="解法場合分け全探索">779. 解法場合分け全探索</h2>
+<h2 id="解法場合分け全探索">786. 解法場合分け全探索</h2>
 
 ### 難易度統計
 
@@ -29609,7 +29829,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2519">No.2519 Coins in Array</a> (yukicoder contest 410 (2023-10-27) - E問題、diff <font color="yellowgreen">2069</font>)
 
 　
-<h2 id="合成数を法とする二項係数計算">780. 合成数を法とする二項係数計算</h2>
+<h2 id="合成数を法とする二項係数計算">787. 合成数を法とする二項係数計算</h2>
 
 ### 難易度統計
 
@@ -29638,7 +29858,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2120">No.2120 場合の数の下８桁</a> (yukicoder contest 367 (2022-11-04) - D問題、diff <font color="blue">1940</font>)
 
 　
-<h2 id="オイラーグラフ判定">781. オイラーグラフ判定</h2>
+<h2 id="オイラーグラフ判定">788. オイラーグラフ判定</h2>
 
 ### 難易度統計
 
@@ -29659,7 +29879,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2403">No.2403 "Eight" Bridges of Koenigsberg</a> (yukicoder contest 400 (2023-08-04) - E問題、diff <font color="yellowgreen">2123</font>)
 
 　
-<h2 id="分割方法数え上げ">782. 分割方法数え上げ</h2>
+<h2 id="分割方法数え上げ">789. 分割方法数え上げ</h2>
 
 ### 難易度統計
 
@@ -29681,7 +29901,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2846">No.2846 Birthday Cake</a> (yukicoder contest 441 (2024-08-23) - E問題、diff <font color="yellowgreen">2116</font>)
 
 　
-<h2 id="双対セグメント木">783. 双対セグメント木</h2>
+<h2 id="双対セグメント木">790. 双対セグメント木</h2>
 
 ### 難易度統計
 
@@ -29717,7 +29937,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2162">No.2162 Copy and Paste 2</a> (Advent Calendar Contest 2022 (2022-12-01) - M問題、diff <font color="red">2903</font>)
 
 　
-<h2 id="高階累積和">784. 高階累積和</h2>
+<h2 id="高階累積和">791. 高階累積和</h2>
 
 ### 難易度統計
 
@@ -29739,7 +29959,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2966">No.2966 Simple Plus Minus Problem</a> (yukicoder contest 453 (2024-11-16) - G問題、diff <font color="yellowgreen">2130</font>)
 
 　
-<h2 id="カタランの三角形計算">785. カタランの三角形計算</h2>
+<h2 id="カタランの三角形計算">792. カタランの三角形計算</h2>
 
 ### 難易度統計
 
@@ -29760,7 +29980,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2754">No.2754 Cumulate and Drop</a> (yukicoder contest 429 (2024-05-10) - F問題、diff <font color="yellowgreen">2141</font>)
 
 　
-<h2 id="乗法群の有限生成部分群の構造に注目">786. 乗法群の有限生成部分群の構造に注目</h2>
+<h2 id="乗法群の有限生成部分群の構造に注目">793. 乗法群の有限生成部分群の構造に注目</h2>
 
 ### 難易度統計
 
@@ -29781,7 +30001,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3572">No.3572 Number of special equations</a> (yukicoder contest 502 (2026-06-19) - A問題、diff <font color="yellowgreen">2146</font>)
 
 　
-<h2 id="長さ・回数の総和計算や数え上げクエリを1の多重総和計算や1の範囲加算に翻訳">787. 長さ・回数の総和計算や数え上げクエリを1の多重総和計算や1の範囲加算に翻訳</h2>
+<h2 id="長さ・回数の総和計算や数え上げクエリを1の多重総和計算や1の範囲加算に翻訳">794. 長さ・回数の総和計算や数え上げクエリを1の多重総和計算や1の範囲加算に翻訳</h2>
 
 ### 難易度統計
 
@@ -29814,7 +30034,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3405">No.3405 Engineering University of Tree</a> (Advent Calendar Contest 2025 (2025-12-01) - L問題、diff <font color="orange">2706</font>)
 
 　
-<h2 id="ローリングハッシュ">788. ローリングハッシュ</h2>
+<h2 id="ローリングハッシュ">795. ローリングハッシュ</h2>
 
 ### 難易度統計
 
@@ -29858,7 +30078,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2162">No.2162 Copy and Paste 2</a> (Advent Calendar Contest 2022 (2022-12-01) - M問題、diff <font color="red">2903</font>)
 
 　
-<h2 id="sorted multiset">789. sorted multiset</h2>
+<h2 id="sorted multiset">796. sorted multiset</h2>
 
 ### 難易度統計
 
@@ -29879,7 +30099,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3147">No.3147 Parentheses Modification and Rotation (RM Ver.)	</a> (yukicoder contest 467 (2025-05-16) - H問題、diff <font color="yellowgreen">2154</font>)
 
 　
-<h2 id="ナップサック割り当て数え上げ">790. ナップサック割り当て数え上げ</h2>
+<h2 id="ナップサック割り当て数え上げ">797. ナップサック割り当て数え上げ</h2>
 
 ### 難易度統計
 
@@ -29923,7 +30143,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2062">No.2062 Sum of Subset mod 999630629</a> (yukicoder contest 358 (2022-08-26) - G問題、diff <font color="orange">2553</font>)
 
 　
-<h2 id="商のfloorの分子を止める列挙">791. 商のfloorの分子を止める列挙</h2>
+<h2 id="商のfloorの分子を止める列挙">798. 商のfloorの分子を止める列挙</h2>
 
 ### 難易度統計
 
@@ -29944,7 +30164,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3581">No.3581 分数対称差更新区間計数取得</a> (yukicoder contest 503 (2026-07-03) - F問題、diff <font color="yellowgreen">2160</font>)
 
 　
-<h2 id="ワープを高々一度だけ使う最短経路長計算">792. ワープを高々一度だけ使う最短経路長計算</h2>
+<h2 id="ワープを高々一度だけ使う最短経路長計算">799. ワープを高々一度だけ使う最短経路長計算</h2>
 
 ### 難易度統計
 
@@ -29966,7 +30186,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3810">No.3810 Binary Shortest Path Query</a> (yukicoder contest 524 (2026-11-20) - C問題、diff <font color="blue">1969</font>)
 
 　
-<h2 id="Greeneの定理">793. Greeneの定理</h2>
+<h2 id="Greeneの定理">800. Greeneの定理</h2>
 
 ### 難易度統計
 
@@ -29987,7 +30207,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3746">No.3746 Swap and LIS</a> (yukicoder contest 515 (2026-09-25) - A問題、diff <font color="yellowgreen">2161</font>)
 
 　
-<h2 id="ロビンソン・シェンステッド・クヌース対応">794. ロビンソン・シェンステッド・クヌース対応</h2>
+<h2 id="ロビンソン・シェンステッド・クヌース対応">801. ロビンソン・シェンステッド・クヌース対応</h2>
 
 ### 難易度統計
 
@@ -30008,7 +30228,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3746">No.3746 Swap and LIS</a> (yukicoder contest 515 (2026-09-25) - A問題、diff <font color="yellowgreen">2161</font>)
 
 　
-<h2 id="ロビンソン・シェンステッド対応">795. ロビンソン・シェンステッド対応</h2>
+<h2 id="ロビンソン・シェンステッド対応">802. ロビンソン・シェンステッド対応</h2>
 
 ### 難易度統計
 
@@ -30029,7 +30249,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3746">No.3746 Swap and LIS</a> (yukicoder contest 515 (2026-09-25) - A問題、diff <font color="yellowgreen">2161</font>)
 
 　
-<h2 id="最長排他的単調増加部分列長計算">796. 最長排他的単調増加部分列長計算</h2>
+<h2 id="最長排他的単調増加部分列長計算">803. 最長排他的単調増加部分列長計算</h2>
 
 ### 難易度統計
 
@@ -30050,7 +30270,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3746">No.3746 Swap and LIS</a> (yukicoder contest 515 (2026-09-25) - A問題、diff <font color="yellowgreen">2161</font>)
 
 　
-<h2 id="max・min・絶対値のソートによる一次式への翻訳">797. max・min・絶対値のソートによる一次式への翻訳</h2>
+<h2 id="max・min・絶対値のソートによる一次式への翻訳">804. max・min・絶対値のソートによる一次式への翻訳</h2>
 
 ### 難易度統計
 
@@ -30071,7 +30291,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2718">No.2718 Best Consonance</a> (yukicoder contest 426 (2024-04-05) - E問題、diff <font color="yellowgreen">2161</font>)
 
 　
-<h2 id="緩和による構築">798. 緩和による構築</h2>
+<h2 id="緩和による構築">805. 緩和による構築</h2>
 
 ### 難易度統計
 
@@ -30092,7 +30312,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3629">No.3629 Maximize Subsequense Mex</a> (yukicoder contest 509 (2026-08-14) - H問題、diff <font color="yellowgreen">2162</font>)
 
 　
-<h2 id="文字の置換反復を文字数の累積和に帰着">799. 文字の置換反復を文字数の累積和に帰着</h2>
+<h2 id="文字の置換反復を文字数の累積和に帰着">806. 文字の置換反復を文字数の累積和に帰着</h2>
 
 ### 難易度統計
 
@@ -30114,7 +30334,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3317">No.3317 ワロングアンサーロングアンサーンスワロンガー</a> (第2回 岩井星人アンソロジープログラミングコンテスト Div.1 (2025-10-31) - B問題、diff <font color="yellowgreen">2133</font>)
 
 　
-<h2 id="三項間漸化式の求解">800. 三項間漸化式の求解</h2>
+<h2 id="三項間漸化式の求解">807. 三項間漸化式の求解</h2>
 
 ### 難易度統計
 
@@ -30139,7 +30359,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2122">No.2122 黄金比で擬似乱数生成</a> (yukicoder contest 367 (2022-11-04) - F問題、diff <font color="orange">2556</font>)
 
 　
-<h2 id="探索・求解アルゴリズムによる構築">801. 探索・求解アルゴリズムによる構築</h2>
+<h2 id="探索・求解アルゴリズムによる構築">808. 探索・求解アルゴリズムによる構築</h2>
 
 ### 難易度統計
 
@@ -30172,7 +30392,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2985">No.2985 May Count Induced C4 Subgraphs</a> (Advent Calendar Contest 2024 (2024-12-01) - I問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="シミュレーションミラー戦略">802. シミュレーションミラー戦略</h2>
+<h2 id="シミュレーションミラー戦略">809. シミュレーションミラー戦略</h2>
 
 ### 難易度統計
 
@@ -30193,7 +30413,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2631">No.2631 Rectangle Grid Game</a> (traP 作問ハッカソンコンテスト 002(day1) (2024-02-16) - D問題、diff <font color="yellowgreen">2176</font>)
 
 　
-<h2 id="三角形の細分で与えられる平面グラフの構成復元">803. 三角形の細分で与えられる平面グラフの構成復元</h2>
+<h2 id="三角形の細分で与えられる平面グラフの構成復元">810. 三角形の細分で与えられる平面グラフの構成復元</h2>
 
 ### 難易度統計
 
@@ -30214,7 +30434,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3552">No.3552 Triangular Coloring</a> (yukicoder contest 500 (2026-05-22) - F問題、diff <font color="yellowgreen">2178</font>)
 
 　
-<h2 id="モノイド演算に関する区間更新">804. モノイド演算に関する区間更新</h2>
+<h2 id="モノイド演算に関する区間更新">811. モノイド演算に関する区間更新</h2>
 
 ### 難易度統計
 
@@ -30237,7 +30457,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2933">No.2933 Range ROT Query</a> (yukicoder contest 第3回緑以下コンテスト エキストラ (2024-10-12) - C問題、diffデータなし)
 
 　
-<h2 id="区間乗算更新">805. 区間乗算更新</h2>
+<h2 id="区間乗算更新">812. 区間乗算更新</h2>
 
 ### 難易度統計
 
@@ -30260,7 +30480,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2933">No.2933 Range ROT Query</a> (yukicoder contest 第3回緑以下コンテスト エキストラ (2024-10-12) - C問題、diffデータなし)
 
 　
-<h2 id="コーシー・フロベニウスの補題">806. コーシー・フロベニウスの補題</h2>
+<h2 id="コーシー・フロベニウスの補題">813. コーシー・フロベニウスの補題</h2>
 
 ### 難易度統計
 
@@ -30281,7 +30501,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2383">No.2383 Naphthol</a> (yukicoder contest 397(群論コンテスト) (2023-07-14) - E問題、diff <font color="yellowgreen">2183</font>)
 
 　
-<h2 id="二面体群の構造に注目">807. 二面体群の構造に注目</h2>
+<h2 id="二面体群の構造に注目">814. 二面体群の構造に注目</h2>
 
 ### 難易度統計
 
@@ -30302,7 +30522,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2383">No.2383 Naphthol</a> (yukicoder contest 397(群論コンテスト) (2023-07-14) - E問題、diff <font color="yellowgreen">2183</font>)
 
 　
-<h2 id="剰余・ハッシュによる確率的判定">808. 剰余・ハッシュによる確率的判定</h2>
+<h2 id="剰余・ハッシュによる確率的判定">815. 剰余・ハッシュによる確率的判定</h2>
 
 ### 難易度統計
 
@@ -30339,7 +30559,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2207">No.2207 pCr検査</a> (yukicoder contest 375 (2023-02-03) - G問題、diff <font color="orange">2567</font>)
 
 　
-<h2 id="部分列DP">809. 部分列DP</h2>
+<h2 id="部分列DP">816. 部分列DP</h2>
 
 ### 難易度統計
 
@@ -30361,7 +30581,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3566">No.3566 Subsequence Sum</a> (yukicoder contest 501 (2026-06-05) - B問題、diff <font color="blue">1957</font>)
 
 　
-<h2 id="ニム和">810. ニム和</h2>
+<h2 id="ニム和">817. ニム和</h2>
 
 ### 難易度統計
 
@@ -30404,7 +30624,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2398">No.2398 ヒドラ崩し</a> (yukicoder contest 399 (2023-07-28) - G問題、diff <font color="red">3178</font>)
 
 　
-<h2 id="操作回数を奇閉路で調整">811. 操作回数を奇閉路で調整</h2>
+<h2 id="操作回数を奇閉路で調整">818. 操作回数を奇閉路で調整</h2>
 
 ### 難易度統計
 
@@ -30426,7 +30646,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3508">No.3508 OR Mapping</a> (CPCTF 2026: PPC (2026-04-17) - L問題、diff <font color="yellowgreen">2065</font>)
 
 　
-<h2 id="非単射関数の値で纏め上げ">812. 非単射関数の値で纏め上げ</h2>
+<h2 id="非単射関数の値で纏め上げ">819. 非単射関数の値で纏め上げ</h2>
 
 ### 難易度統計
 
@@ -30463,7 +30683,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2979">No.2979 直角三角形の個数</a> (Advent Calendar Contest 2024 (2024-12-01) - C問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="最適遷移を自己写像に翻訳">813. 最適遷移を自己写像に翻訳</h2>
+<h2 id="最適遷移を自己写像に翻訳">820. 最適遷移を自己写像に翻訳</h2>
 
 ### 難易度統計
 
@@ -30486,7 +30706,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3305">No.3305 Shift Sort</a> (yukicoder contest MMA Contest 020 (2025-10-05) - L問題、diff <font color="yellowgreen">2324</font>)
 
 　
-<h2 id="互いに素に帰着">814. 互いに素に帰着</h2>
+<h2 id="互いに素に帰着">821. 互いに素に帰着</h2>
 
 ### 難易度統計
 
@@ -30516,7 +30736,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2066">No.2066 Simple Math !</a> (yukicoder contest 359 (2022-09-02) - D問題、diff <font color="orange">2648</font>)
 
 　
-<h2 id="ユークリッドの互除法による逆元計算">815. ユークリッドの互除法による逆元計算</h2>
+<h2 id="ユークリッドの互除法による逆元計算">822. ユークリッドの互除法による逆元計算</h2>
 
 ### 難易度統計
 
@@ -30539,7 +30759,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3529">No.3529 2p Teleportations</a> (yukicoder contest 聖光学院プログラミングコンテスト2026 day2 (2026-05-04) - D問題、diff <font color="yellowgreen">2285</font>)
 
 　
-<h2 id="商のfloorの分子を止める総和計算">816. 商のfloorの分子を止める総和計算</h2>
+<h2 id="商のfloorの分子を止める総和計算">823. 商のfloorの分子を止める総和計算</h2>
 
 ### 難易度統計
 
@@ -30569,7 +30789,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2979">No.2979 直角三角形の個数</a> (Advent Calendar Contest 2024 (2024-12-01) - C問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="商のfloorの値ごとに纏め上げ">817. 商のfloorの値ごとに纏め上げ</h2>
+<h2 id="商のfloorの値ごとに纏め上げ">824. 商のfloorの値ごとに纏め上げ</h2>
 
 ### 難易度統計
 
@@ -30606,7 +30826,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2979">No.2979 直角三角形の個数</a> (Advent Calendar Contest 2024 (2024-12-01) - C問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="関数のグラフ形状の変化イベント走査による差分計算">818. 関数のグラフ形状の変化イベント走査による差分計算</h2>
+<h2 id="関数のグラフ形状の変化イベント走査による差分計算">825. 関数のグラフ形状の変化イベント走査による差分計算</h2>
 
 ### 難易度統計
 
@@ -30628,7 +30848,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3292">No.3292 World Map Distance</a> (yukicoder contest 485 (2025-10-03) - G問題、diff <font color="yellowgreen">2170</font>)
 
 　
-<h2 id="グラフの分割を塗り分けに帰着">819. グラフの分割を塗り分けに帰着</h2>
+<h2 id="グラフの分割を塗り分けに帰着">826. グラフの分割を塗り分けに帰着</h2>
 
 ### 難易度統計
 
@@ -30649,7 +30869,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3563">No.3563 No T-Junctions in Kyoto</a> (KCPC新歓杯2026 (2026-05-29) - I問題、diff <font color="yellowgreen">2211</font>)
 
 　
-<h2 id="複数底の位取り記法表示">820. 複数底の位取り記法表示</h2>
+<h2 id="複数底の位取り記法表示">827. 複数底の位取り記法表示</h2>
 
 ### 難易度統計
 
@@ -30687,7 +30907,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2396">No.2396 等差二項展開</a> (yukicoder contest 399 (2023-07-28) - E問題、diff <font color="orange">2719</font>)
 
 　
-<h2 id="フビニの定理">821. フビニの定理</h2>
+<h2 id="フビニの定理">828. フビニの定理</h2>
 
 ### 難易度統計
 
@@ -30712,7 +30932,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2582">No.2582 Random Average^K</a> (Advent Calendar Contest 2023 (2023-12-01) - J問題、diff <font color="orange">2401</font>)
 
 　
-<h2 id="重複選択可ナップサック割り当て数え上げ">822. 重複選択可ナップサック割り当て数え上げ</h2>
+<h2 id="重複選択可ナップサック割り当て数え上げ">829. 重複選択可ナップサック割り当て数え上げ</h2>
 
 ### 難易度統計
 
@@ -30735,7 +30955,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2846">No.2846 Birthday Cake</a> (yukicoder contest 441 (2024-08-23) - E問題、diff <font color="yellowgreen">2116</font>)
 
 　
-<h2 id="自由加群">823. 自由加群</h2>
+<h2 id="自由加群">830. 自由加群</h2>
 
 ### 難易度統計
 
@@ -30760,7 +30980,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2273">No.2273 一点乗除区間積</a> (yukicoder contest 384 (2023-04-14) - G問題、diff <font color="orange">2708</font>)
 
 　
-<h2 id="遷移先の集合を相手に選択させるゲームの勝敗判定">824. 遷移先の集合を相手に選択させるゲームの勝敗判定</h2>
+<h2 id="遷移先の集合を相手に選択させるゲームの勝敗判定">831. 遷移先の集合を相手に選択させるゲームの勝敗判定</h2>
 
 ### 難易度統計
 
@@ -30781,7 +31001,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3586">No.3586 Divide and Be Conquered</a> (yukicoder contest 504 (2026-07-10) - C問題、diff <font color="yellowgreen">2231</font>)
 
 　
-<h2 id="カタラン数の畳み込み計算">825. カタラン数の畳み込み計算</h2>
+<h2 id="カタラン数の畳み込み計算">832. カタラン数の畳み込み計算</h2>
 
 ### 難易度統計
 
@@ -30802,7 +31022,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3146">No.3146 RE: Parentheses Counting</a> (yukicoder contest 467 (2025-05-16) - G問題、diff <font color="yellowgreen">2236</font>)
 
 　
-<h2 id="二項係数の総和計算">826. 二項係数の総和計算</h2>
+<h2 id="二項係数の総和計算">833. 二項係数の総和計算</h2>
 
 ### 難易度統計
 
@@ -30823,7 +31043,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3146">No.3146 RE: Parentheses Counting</a> (yukicoder contest 467 (2025-05-16) - G問題、diff <font color="yellowgreen">2236</font>)
 
 　
-<h2 id="累積XOR">827. 累積XOR</h2>
+<h2 id="累積XOR">834. 累積XOR</h2>
 
 ### 難易度統計
 
@@ -30844,7 +31064,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3117">No.3117 Reversible Tile</a> (CPCTF 2025 : PPC (2025-04-18) - K問題、diff <font color="yellowgreen">2236</font>)
 
 　
-<h2 id="コスト変化をコスト上限変化に翻訳">828. コスト変化をコスト上限変化に翻訳</h2>
+<h2 id="コスト変化をコスト上限変化に翻訳">835. コスト変化をコスト上限変化に翻訳</h2>
 
 ### 難易度統計
 
@@ -30865,7 +31085,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3077">No.3077 Goodstuff Deck Builder(Hard)</a> (yukicoder contest 462 (2025-03-28) - D問題、diff <font color="yellowgreen">2246</font>)
 
 　
-<h2 id="降下不可能関係を同値関係に翻訳">829. 降下不可能関係を同値関係に翻訳</h2>
+<h2 id="降下不可能関係を同値関係に翻訳">836. 降下不可能関係を同値関係に翻訳</h2>
 
 ### 難易度統計
 
@@ -30886,7 +31106,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3718">No.3718 XOR Escape</a> (yukicoder contest 514 (2026-09-18) - E問題、diff <font color="yellowgreen">2248</font>)
 
 　
-<h2 id="整列順序集合の降下列長最大化">830. 整列順序集合の降下列長最大化</h2>
+<h2 id="整列順序集合の降下列長最大化">837. 整列順序集合の降下列長最大化</h2>
 
 ### 難易度統計
 
@@ -30907,7 +31127,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3718">No.3718 XOR Escape</a> (yukicoder contest 514 (2026-09-18) - E問題、diff <font color="yellowgreen">2248</font>)
 
 　
-<h2 id="木の最短経路長の総和計算">831. 木の最短経路長の総和計算</h2>
+<h2 id="木の最短経路長の総和計算">838. 木の最短経路長の総和計算</h2>
 
 ### 難易度統計
 
@@ -30936,7 +31156,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2129">No.2129 Perfect Binary Tree...?</a> (yukicoder contest 368 (2022-11-18) - F問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="最終手番の任意性">832. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#最終手番の任意性">最終手番の任意性</a></h2>
+<h2 id="最終手番の任意性">839. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#最終手番の任意性">最終手番の任意性</a></h2>
 
 ### 難易度統計
 
@@ -30960,7 +31180,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3845">No.3845 eval("G4M3")</a> (Advent Calendar Contest 2026 (2026-12-01) - C問題、diffデータなし)
 
 　
-<h2 id="投票可能性判定を各候補者の得票数上限と総和の条件に帰着">833. 投票可能性判定を各候補者の得票数上限と総和の条件に帰着</h2>
+<h2 id="投票可能性判定を各候補者の得票数上限と総和の条件に帰着">840. 投票可能性判定を各候補者の得票数上限と総和の条件に帰着</h2>
 
 ### 難易度統計
 
@@ -30981,7 +31201,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3538">No.3538 Not First Place</a> (yukicoder 499 contest (2026-05-08) - F問題、diff <font color="yellowgreen">2255</font>)
 
 　
-<h2 id="右手・左手系判定">834. 右手・左手系判定</h2>
+<h2 id="右手・左手系判定">841. 右手・左手系判定</h2>
 
 ### 難易度統計
 
@@ -31004,7 +31224,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3438">No.3438 [Cherry 8th Tune D] 競プロは向いてない</a> (yukicoder contest 491 Go on Back!! (2026-01-23) - F問題、diff <font color="yellowgreen">2343</font>)
 
 　
-<h2 id="区間max・min更新">835. 区間max・min更新</h2>
+<h2 id="区間max・min更新">842. 区間max・min更新</h2>
 
 ### 難易度統計
 
@@ -31042,7 +31262,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2162">No.2162 Copy and Paste 2</a> (Advent Calendar Contest 2022 (2022-12-01) - M問題、diff <font color="red">2903</font>)
 
 　
-<h2 id="DPのデータ構造高速化">836. DPのデータ構造高速化</h2>
+<h2 id="DPのデータ構造高速化">843. DPのデータ構造高速化</h2>
 
 ### 難易度統計
 
@@ -31097,7 +31317,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3583">No.3583 二部マッチング最適化</a> (yukicoder contest 503 (2026-07-03) - H問題、diff <font color="yellowgreen">2362</font>)
 
 　
-<h2 id="法B係数１変数一次方程式の求解">837. 法B係数１変数一次方程式の求解</h2>
+<h2 id="法B係数１変数一次方程式の求解">844. 法B係数１変数一次方程式の求解</h2>
 
 ### 難易度統計
 
@@ -31118,7 +31338,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3516">No.3516 Very Large Range Mod</a> (yukicoder contest 497 聖光学院プログラミングコンテスト2026 day1 (2026-04-24) - F問題、diff <font color="yellowgreen">2264</font>)
 
 　
-<h2 id="グラフのリアクティブによる特定">838. グラフのリアクティブによる特定</h2>
+<h2 id="グラフのリアクティブによる特定">845. グラフのリアクティブによる特定</h2>
 
 ### 難易度統計
 
@@ -31139,7 +31359,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3591">No.3591 I Love Graph</a> (yukicoder contest 505 (2026-07-17) - B問題、diff <font color="yellowgreen">2269</font>)
 
 　
-<h2 id="同値関係">839. 同値関係</h2>
+<h2 id="同値関係">846. 同値関係</h2>
 
 ### 難易度統計
 
@@ -31180,7 +31400,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2160">No.2160 みたりのDominator</a> (Advent Calendar Contest 2022 (2022-12-01) - K問題、diff <font color="darkgoldenrod ">3382</font>)
 
 　
-<h2 id="群論を用いた冪根の構築">840. 群論を用いた冪根の構築</h2>
+<h2 id="群論を用いた冪根の構築">847. 群論を用いた冪根の構築</h2>
 
 ### 難易度統計
 
@@ -31201,7 +31421,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3529">No.3529 2p Teleportations</a> (yukicoder contest 聖光学院プログラミングコンテスト2026 day2 (2026-05-04) - D問題、diff <font color="yellowgreen">2285</font>)
 
 　
-<h2 id="写像の冪根の構築">841. 写像の冪根の構築</h2>
+<h2 id="写像の冪根の構築">848. 写像の冪根の構築</h2>
 
 ### 難易度統計
 
@@ -31222,7 +31442,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3529">No.3529 2p Teleportations</a> (yukicoder contest 聖光学院プログラミングコンテスト2026 day2 (2026-05-04) - D問題、diff <font color="yellowgreen">2285</font>)
 
 　
-<h2 id="巡回置換の位数の種類数を用いた計算量評価">842. 巡回置換の位数の種類数を用いた計算量評価</h2>
+<h2 id="巡回置換の位数の種類数を用いた計算量評価">849. 巡回置換の位数の種類数を用いた計算量評価</h2>
 
 ### 難易度統計
 
@@ -31243,7 +31463,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3529">No.3529 2p Teleportations</a> (yukicoder contest 聖光学院プログラミングコンテスト2026 day2 (2026-05-04) - D問題、diff <font color="yellowgreen">2285</font>)
 
 　
-<h2 id="二項定理">843. 二項定理</h2>
+<h2 id="二項定理">850. 二項定理</h2>
 
 ### 難易度統計
 
@@ -31290,7 +31510,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2996">No.2996 Floor Sum</a> (Advent Calendar Contest 2024 (2024-12-01) - T問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="操作回数の偶奇ごとの最小値を頂点倍化で処理">844. 操作回数の偶奇ごとの最小値を頂点倍化で処理</h2>
+<h2 id="操作回数の偶奇ごとの最小値を頂点倍化で処理">851. 操作回数の偶奇ごとの最小値を頂点倍化で処理</h2>
 
 ### 難易度統計
 
@@ -31314,7 +31534,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3599">No.3599 Queen Moving Query</a> (yukicoder contest 506 裏・クイーンコンテスト (2026-07-24) - E問題、diff <font color="yellowgreen">2188</font>)
 
 　
-<h2 id="解法場合分け最短経路長計算">845. 解法場合分け最短経路長計算</h2>
+<h2 id="解法場合分け最短経路長計算">852. 解法場合分け最短経路長計算</h2>
 
 ### 難易度統計
 
@@ -31335,7 +31555,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2366">No.2366 登校</a> (yukicoder contest 395 (2023-06-30) - C問題、diff <font color="yellowgreen">2294</font>)
 
 　
-<h2 id="多次元コストナップサック割り当て数え上げ">846. 多次元コストナップサック割り当て数え上げ</h2>
+<h2 id="多次元コストナップサック割り当て数え上げ">853. 多次元コストナップサック割り当て数え上げ</h2>
 
 ### 難易度統計
 
@@ -31356,7 +31576,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2788">No.2788 4-33 Hard</a> (yukicoder contest 433 (2024-06-14) - H問題、diff <font color="yellowgreen">2297</font>)
 
 　
-<h2 id="グリッドのハミルトン閉路による一次元化">847. グリッドのハミルトン閉路による一次元化</h2>
+<h2 id="グリッドのハミルトン閉路による一次元化">854. グリッドのハミルトン閉路による一次元化</h2>
 
 ### 難易度統計
 
@@ -31377,7 +31597,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3732">No.3732 Labyrinth Maker</a> (グリッド構築24題 (2026-09-19) - L問題、diff <font color="yellowgreen">2301</font>)
 
 　
-<h2 id="複素共役による絶対値計算">848. 複素共役による絶対値計算</h2>
+<h2 id="複素共役による絶対値計算">855. 複素共役による絶対値計算</h2>
 
 ### 難易度統計
 
@@ -31398,7 +31618,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2651">No.2651 [Cherry 6th Tune B] $\mathbb{C}$omplex комбинат</a> (yukicoder contest 418 (Re: start!) (2024-02-23) - E問題、diff <font color="yellowgreen">2301</font>)
 
 　
-<h2 id="タイリング・LightsOut可能性判定を領域の細分による不変量計算に帰着">849. タイリング・LightsOut可能性判定を領域の細分による不変量計算に帰着</h2>
+<h2 id="タイリング・LightsOut可能性判定を領域の細分による不変量計算に帰着">856. タイリング・LightsOut可能性判定を領域の細分による不変量計算に帰着</h2>
 
 ### 難易度統計
 
@@ -31427,7 +31647,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2837">No.2837 Flip Triomino</a> (yukicoder contest 440 (2024-08-09) - C問題、diff <font color="yellowgreen">2099</font>)
 
 　
-<h2 id="鳩の巣原理">850. 鳩の巣原理</h2>
+<h2 id="鳩の巣原理">857. 鳩の巣原理</h2>
 
 ### 難易度統計
 
@@ -31469,7 +31689,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2998">No.2998 Rainbow Christmas Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - V問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="矩形max・min取得">851. 矩形max・min取得</h2>
+<h2 id="矩形max・min取得">858. 矩形max・min取得</h2>
 
 ### 難易度統計
 
@@ -31491,7 +31711,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2859">No.2859 Falling Balls</a> (yukicoder contest 442 (2024-08-25) - J問題、diff <font color="orange">2454</font>)
 
 　
-<h2 id="既存のアルゴリズムのコミュニケーション化">852. 既存のアルゴリズムのコミュニケーション化</h2>
+<h2 id="既存のアルゴリズムのコミュニケーション化">859. 既存のアルゴリズムのコミュニケーション化</h2>
 
 ### 難易度統計
 
@@ -31512,7 +31732,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3627">No.3627 Share the Median</a> (yukicoder contest 509 (2026-08-14) - F問題、diff <font color="yellowgreen">2312</font>)
 
 　
-<h2 id="整数のコミュニケーションによる特定">853. 整数のコミュニケーションによる特定</h2>
+<h2 id="整数のコミュニケーションによる特定">860. 整数のコミュニケーションによる特定</h2>
 
 ### 難易度統計
 
@@ -31533,7 +31753,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3627">No.3627 Share the Median</a> (yukicoder contest 509 (2026-08-14) - F問題、diff <font color="yellowgreen">2312</font>)
 
 　
-<h2 id="複数の多重部分集合の和集合のkth取得を個々のkth取得に帰着">854. 複数の多重部分集合の和集合のkth取得を個々のkth取得に帰着</h2>
+<h2 id="複数の多重部分集合の和集合のkth取得を個々のkth取得に帰着">861. 複数の多重部分集合の和集合のkth取得を個々のkth取得に帰着</h2>
 
 ### 難易度統計
 
@@ -31554,7 +31774,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3627">No.3627 Share the Median</a> (yukicoder contest 509 (2026-08-14) - F問題、diff <font color="yellowgreen">2312</font>)
 
 　
-<h2 id="ポテンシャル付きダイクストラ法">855. ポテンシャル付きダイクストラ法</h2>
+<h2 id="ポテンシャル付きダイクストラ法">862. ポテンシャル付きダイクストラ法</h2>
 
 ### 難易度統計
 
@@ -31575,7 +31795,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2915">No.2915 辺更新価値最大化</a> (yukicoder contest 449 (2024-10-04) - F問題、diff <font color="yellowgreen">2321</font>)
 
 　
-<h2 id="加法定理">856. 加法定理</h2>
+<h2 id="加法定理">863. 加法定理</h2>
 
 ### 難易度統計
 
@@ -31601,7 +31821,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3404">No.3404 形式群法則</a> (Advent Calendar Contest 2025 (2025-12-01) - K問題、diff <font color="red">2813</font>)
 
 　
-<h2 id="操作回数を閉路で調整">857. 操作回数を閉路で調整</h2>
+<h2 id="操作回数を閉路で調整">864. 操作回数を閉路で調整</h2>
 
 ### 難易度統計
 
@@ -31624,7 +31844,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3564">No.3564 Awkward Timing</a> (KCPC新歓杯2026 (2026-05-29) - J問題、diff <font color="orange">2635</font>)
 
 　
-<h2 id="オイラーの規準">858. オイラーの規準</h2>
+<h2 id="オイラーの規準">865. オイラーの規準</h2>
 
 ### 難易度統計
 
@@ -31654,7 +31874,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2192">No.2192 平方数の下１４桁</a> (yukicoder contest 373 (2023-01-13) - I問題、diff <font color="red">3117</font>)
 
 　
-<h2 id="シュトルツ・チェザロの定理">859. シュトルツ・チェザロの定理</h2>
+<h2 id="シュトルツ・チェザロの定理">866. シュトルツ・チェザロの定理</h2>
 
 ### 難易度統計
 
@@ -31675,7 +31895,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2586">No.2586 Yet Another Sugoroku Problem</a> (Advent Calendar Contest 2023 (2023-12-01) - N問題、diff <font color="yellowgreen">2348</font>)
 
 　
-<h2 id="移動回数の期待値を距離で割った値の極限計算を平均移動速度に帰着">860. 移動回数の期待値を距離で割った値の極限計算を平均移動速度に帰着</h2>
+<h2 id="移動回数の期待値を距離で割った値の極限計算を平均移動速度に帰着">867. 移動回数の期待値を距離で割った値の極限計算を平均移動速度に帰着</h2>
 
 ### 難易度統計
 
@@ -31696,7 +31916,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2586">No.2586 Yet Another Sugoroku Problem</a> (Advent Calendar Contest 2023 (2023-12-01) - N問題、diff <font color="yellowgreen">2348</font>)
 
 　
-<h2 id="小数型の許容誤差付き二分探索・二分法">861. 小数型の許容誤差付き二分探索・二分法</h2>
+<h2 id="小数型の許容誤差付き二分探索・二分法">868. 小数型の許容誤差付き二分探索・二分法</h2>
 
 ### 難易度統計
 
@@ -31721,7 +31941,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2831">No.2831 Cos Bomb Crasher</a> (yukicoder contest 439 (2024-08-02) - E問題、diff <font color="red">3143</font>)
 
 　
-<h2 id="個数上限１複数ナップサック最適化">862. 個数上限１複数ナップサック最適化</h2>
+<h2 id="個数上限１複数ナップサック最適化">869. 個数上限１複数ナップサック最適化</h2>
 
 ### 難易度統計
 
@@ -31742,7 +31962,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2422">No.2422 regisys?</a> (MMA Contest 016 (2023-08-12) - I問題、diff <font color="yellowgreen">2353</font>)
 
 　
-<h2 id="余因子展開">863. 余因子展開</h2>
+<h2 id="余因子展開">870. 余因子展開</h2>
 
 ### 難易度統計
 
@@ -31764,7 +31984,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2445">No.2445 奇行列式</a> (yukicoder contest 402 (2023-08-25) - E問題、diff <font color="yellowgreen">2365</font>)
 
 　
-<h2 id="全方位木DP">864. 全方位木DP</h2>
+<h2 id="全方位木DP">871. 全方位木DP</h2>
 
 ### 難易度統計
 
@@ -31796,7 +32016,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3206">No.3206 う　し　た　ウ　ニ　木　あ　く　ん　笑</a> (yukicoder contest 474 (2025-07-18) - D問題、diff <font color="blue">1774</font>)
 
 　
-<h2 id="二元一次方程式と配列の合成の解の数え上げ">865. 二元一次方程式と配列の合成の解の数え上げ</h2>
+<h2 id="二元一次方程式と配列の合成の解の数え上げ">872. 二元一次方程式と配列の合成の解の数え上げ</h2>
 
 ### 難易度統計
 
@@ -31817,7 +32037,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3257">No.3257 +|+</a> (yukicoder contest  481（菁々祭プログラミングコンテスト2025） (2025-09-05) - F問題、diff <font color="yellowgreen">2364</font>)
 
 　
-<h2 id="選択肢の分割・纏め上げ・追加で良いケースに帰着">866. 選択肢の分割・纏め上げ・追加で良いケースに帰着</h2>
+<h2 id="選択肢の分割・纏め上げ・追加で良いケースに帰着">873. 選択肢の分割・纏め上げ・追加で良いケースに帰着</h2>
 
 ### 難易度統計
 
@@ -31856,7 +32076,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2987">No.2987 Colorful University of Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - K問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="単純路の深さ優先探索">867. 単純路の深さ優先探索</h2>
+<h2 id="単純路の深さ優先探索">874. 単純路の深さ優先探索</h2>
 
 ### 難易度統計
 
@@ -31878,7 +32098,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3606">No.3606 Ice Grid Game</a> (yukicoder contest 507 オムニバス (2026-07-31) - D問題、diff <font color="blue">1954</font>)
 
 　
-<h2 id="解法場合分け素数を法とする逆元計算">868. 解法場合分け素数を法とする逆元計算</h2>
+<h2 id="解法場合分け素数を法とする逆元計算">875. 解法場合分け素数を法とする逆元計算</h2>
 
 ### 難易度統計
 
@@ -31899,7 +32119,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2127">No.2127 Mod, Sum, Sum, Mod</a> (yukicoder contest 368 (2022-11-18) - D問題、diff <font color="yellowgreen">2393</font>)
 
 　
-<h2 id="二項係数・順列の第１引数を渡る総和計算">869. 二項係数・順列の第１引数を渡る総和計算</h2>
+<h2 id="二項係数・順列の第１引数を渡る総和計算">876. 二項係数・順列の第１引数を渡る総和計算</h2>
 
 ### 難易度統計
 
@@ -31920,7 +32140,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2898">No.2898 Update Max</a> (yukicoder contest 447 オムニバス (2024-09-20) - E問題、diff <font color="yellowgreen">2397</font>)
 
 　
-<h2 id="選択回数上限付き重複選択可ナップサック割り当て数え上げ">870. 選択回数上限付き重複選択可ナップサック割り当て数え上げ</h2>
+<h2 id="選択回数上限付き重複選択可ナップサック割り当て数え上げ">877. 選択回数上限付き重複選択可ナップサック割り当て数え上げ</h2>
 
 ### 難易度統計
 
@@ -31941,7 +32161,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2378">No.2378 Cards and Subsequences</a> (yukicoder contest 396 (Asakatsu Presents 2) (2023-07-07) - H問題、diff <font color="orange">2411</font>)
 
 　
-<h2 id="複数価値ナップサック割り当て数え上げ">871. 複数価値ナップサック割り当て数え上げ</h2>
+<h2 id="複数価値ナップサック割り当て数え上げ">878. 複数価値ナップサック割り当て数え上げ</h2>
 
 ### 難易度統計
 
@@ -31962,7 +32182,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2378">No.2378 Cards and Subsequences</a> (yukicoder contest 396 (Asakatsu Presents 2) (2023-07-07) - H問題、diff <font color="orange">2411</font>)
 
 　
-<h2 id="区間をsorted setで管理">872. 区間をsorted setで管理</h2>
+<h2 id="区間をsorted setで管理">879. 区間をsorted setで管理</h2>
 
 ### 難易度統計
 
@@ -31985,7 +32205,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3854">No.3854 Range Update after Range Frequency</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - H問題、diffデータなし)
 
 　
-<h2 id="外接円計算">873. 外接円計算</h2>
+<h2 id="外接円計算">880. 外接円計算</h2>
 
 ### 難易度統計
 
@@ -32006,7 +32226,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2602">No.2602 Real Collider</a> (yukicoder contest 414 (2024-01-12) - D問題、diff <font color="orange">2419</font>)
 
 　
-<h2 id="有理数の比較におけるオーバーフロー回避">874. 有理数の比較におけるオーバーフロー回避</h2>
+<h2 id="有理数の比較におけるオーバーフロー回避">881. 有理数の比較におけるオーバーフロー回避</h2>
 
 ### 難易度統計
 
@@ -32027,7 +32247,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2602">No.2602 Real Collider</a> (yukicoder contest 414 (2024-01-12) - D問題、diff <font color="orange">2419</font>)
 
 　
-<h2 id="完全二部マッチング">875. 完全二部マッチング</h2>
+<h2 id="完全二部マッチング">882. 完全二部マッチング</h2>
 
 ### 難易度統計
 
@@ -32049,7 +32269,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3868">No.3868 [Cherry Anniversary 6] 30本の並木道を彩る五色の櫻</a> (Advent Calendar Contest 2026 (2026-12-01) - J問題、diffデータなし)
 
 　
-<h2 id="相対運動に翻訳">876. 相対運動に翻訳</h2>
+<h2 id="相対運動に翻訳">883. 相対運動に翻訳</h2>
 
 ### 難易度統計
 
@@ -32070,7 +32290,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2687">No.2687 所により大雨</a> (yukicoder contest 422 (第１回 競技プログラミング講習会作問企画コンテスト) (2024-03-20) - I問題、diff <font color="orange">2438</font>)
 
 　
-<h2 id="平方剰余の相互法則・補充法則">877. 平方剰余の相互法則・補充法則</h2>
+<h2 id="平方剰余の相互法則・補充法則">884. 平方剰余の相互法則・補充法則</h2>
 
 ### 難易度統計
 
@@ -32099,7 +32319,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2192">No.2192 平方数の下１４桁</a> (yukicoder contest 373 (2023-01-13) - I問題、diff <font color="red">3117</font>)
 
 　
-<h2 id="矩形max・min更新">878. 矩形max・min更新</h2>
+<h2 id="矩形max・min更新">885. 矩形max・min更新</h2>
 
 ### 難易度統計
 
@@ -32120,7 +32340,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3369">No.3369 Find MyakuMyaku</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - H問題、diff <font color="orange">2449</font>)
 
 　
-<h2 id="ラグランジュ補間">879. ラグランジュ補間</h2>
+<h2 id="ラグランジュ補間">886. ラグランジュ補間</h2>
 
 ### 難易度統計
 
@@ -32145,7 +32365,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3033">No.3033 エルハートの数え上げ</a> (yukicoder contest 457 (2025-02-21) - G問題、diff <font color="yellowgreen">2373</font>)
 
 　
-<h2 id="deque">880. deque</h2>
+<h2 id="deque">887. deque</h2>
 
 ### 難易度統計
 
@@ -32166,7 +32386,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3565">No.3565 Take from Excluded</a> (yukicoder contest 501 (2026-06-05) - A問題、diff <font color="orange">2453</font>)
 
 　
-<h2 id="dequeの累積和">881. dequeの累積和</h2>
+<h2 id="dequeの累積和">888. dequeの累積和</h2>
 
 ### 難易度統計
 
@@ -32187,7 +32407,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3565">No.3565 Take from Excluded</a> (yukicoder contest 501 (2026-06-05) - A問題、diff <font color="orange">2453</font>)
 
 　
-<h2 id="構築を写像の像の構築と逆像の復元に翻訳">882. 構築を写像の像の構築と逆像の復元に翻訳</h2>
+<h2 id="構築を写像の像の構築と逆像の復元に翻訳">889. 構築を写像の像の構築と逆像の復元に翻訳</h2>
 
 ### 難易度統計
 
@@ -32208,7 +32428,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3567">No.3567 Modulo Grid</a> (yukicoder contest 501 (2026-06-05) - C問題、diff <font color="orange">2453</font>)
 
 　
-<h2 id="最大・最小区間削除">883. 最大・最小区間削除</h2>
+<h2 id="最大・最小区間削除">890. 最大・最小区間削除</h2>
 
 ### 難易度統計
 
@@ -32229,7 +32449,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3565">No.3565 Take from Excluded</a> (yukicoder contest 501 (2026-06-05) - A問題、diff <font color="orange">2453</font>)
 
 　
-<h2 id="最大・最小区間取得">884. 最大・最小区間取得</h2>
+<h2 id="最大・最小区間取得">891. 最大・最小区間取得</h2>
 
 ### 難易度統計
 
@@ -32250,7 +32470,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3565">No.3565 Take from Excluded</a> (yukicoder contest 501 (2026-06-05) - A問題、diff <font color="orange">2453</font>)
 
 　
-<h2 id="巡回シフト更新">885. 巡回シフト更新</h2>
+<h2 id="巡回シフト更新">892. 巡回シフト更新</h2>
 
 ### 難易度統計
 
@@ -32271,7 +32491,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3565">No.3565 Take from Excluded</a> (yukicoder contest 501 (2026-06-05) - A問題、diff <font color="orange">2453</font>)
 
 　
-<h2 id="補集合への置き換えを区間族の偶奇の入れ替えに帰着">886. 補集合への置き換えを区間族の偶奇の入れ替えに帰着</h2>
+<h2 id="補集合への置き換えを区間族の偶奇の入れ替えに帰着">893. 補集合への置き換えを区間族の偶奇の入れ替えに帰着</h2>
 
 ### 難易度統計
 
@@ -32292,7 +32512,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3565">No.3565 Take from Excluded</a> (yukicoder contest 501 (2026-06-05) - A問題、diff <font color="orange">2453</font>)
 
 　
-<h2 id="全域木計算">887. 全域木計算</h2>
+<h2 id="全域木計算">894. 全域木計算</h2>
 
 ### 難易度統計
 
@@ -32328,7 +32548,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2998">No.2998 Rainbow Christmas Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - V問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="コミュニケーションによる特定">888. コミュニケーションによる特定</h2>
+<h2 id="コミュニケーションによる特定">895. コミュニケーションによる特定</h2>
 
 ### 難易度統計
 
@@ -32350,7 +32570,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3627">No.3627 Share the Median</a> (yukicoder contest 509 (2026-08-14) - F問題、diff <font color="yellowgreen">2312</font>)
 
 　
-<h2 id="コミュニケーション問題">889. コミュニケーション問題</h2>
+<h2 id="コミュニケーション問題">896. コミュニケーション問題</h2>
 
 ### 難易度統計
 
@@ -32372,7 +32592,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3627">No.3627 Share the Median</a> (yukicoder contest 509 (2026-08-14) - F問題、diff <font color="yellowgreen">2312</font>)
 
 　
-<h2 id="最短経路計算">890. 最短経路計算</h2>
+<h2 id="最短経路計算">897. 最短経路計算</h2>
 
 ### 難易度統計
 
@@ -32394,7 +32614,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3561">No.3561 Collect KCPC</a> (KCPC新歓杯2026 (2026-05-29) - G問題、diff <font color="orange">2635</font>)
 
 　
-<h2 id="フィボナッチ数列法B周期計算">891. フィボナッチ数列法B周期計算</h2>
+<h2 id="フィボナッチ数列法B周期計算">898. フィボナッチ数列法B周期計算</h2>
 
 ### 難易度統計
 
@@ -32415,7 +32635,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2989">No.2989 Fibonacci Prize</a> (Advent Calendar Contest 2024 (2024-12-01) - M問題、diff <font color="orange">2478</font>)
 
 　
-<h2 id="剰余を商のfloorに翻訳">892. 剰余を商のfloorに翻訳</h2>
+<h2 id="剰余を商のfloorに翻訳">899. 剰余を商のfloorに翻訳</h2>
 
 ### 難易度統計
 
@@ -32447,7 +32667,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3398">No.3398 Accuracy of Integer Division Approximate Function 2</a> (Advent Calendar Contest 2025 (2025-12-01) - E問題、diff <font color="darkgoldenrod ">3477</font>)
 
 　
-<h2 id="関数値の総和計算を移動値の総和計算に帰着">893. 関数値の総和計算を移動値の総和計算に帰着</h2>
+<h2 id="関数値の総和計算を移動値の総和計算に帰着">900. 関数値の総和計算を移動値の総和計算に帰着</h2>
 
 ### 難易度統計
 
@@ -32468,7 +32688,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3628">No.3628 Sum of Superfibonacci Numbers</a> (yukicoder contest 509 (2026-08-14) - G問題、diff <font color="orange">2505</font>)
 
 　
-<h2 id="$1$の原始根計算">894. $1$の原始根計算</h2>
+<h2 id="$1$の原始根計算">901. $1$の原始根計算</h2>
 
 ### 難易度統計
 
@@ -32490,7 +32710,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2933">No.2933 Range ROT Query</a> (yukicoder contest 第3回緑以下コンテスト エキストラ (2024-10-12) - C問題、diffデータなし)
 
 　
-<h2 id="遺伝的記法">895. 遺伝的記法</h2>
+<h2 id="遺伝的記法">902. 遺伝的記法</h2>
 
 ### 難易度統計
 
@@ -32525,7 +32745,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2397">No.2397 ω冪</a> (yukicoder contest 399 (2023-07-28) - F問題、diff <font color="red">3178</font>)
 
 　
-<h2 id="積の和典型">896. 積の和典型</h2>
+<h2 id="積の和典型">903. 積の和典型</h2>
 
 ### 難易度統計
 
@@ -32546,7 +32766,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3826">No.3826 PRiSM Net</a> (TSG LIVE! 17 プログラミングコンテスト (2026-11-22) - F問題、diff <font color="orange">2530</font>)
 
 　
-<h2 id="双対グラフ">897. 双対グラフ</h2>
+<h2 id="双対グラフ">904. 双対グラフ</h2>
 
 ### 難易度統計
 
@@ -32567,7 +32787,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3826">No.3826 PRiSM Net</a> (TSG LIVE! 17 プログラミングコンテスト (2026-11-22) - F問題、diff <font color="orange">2530</font>)
 
 　
-<h2 id="２配列の区間長が等しい区間和の最大化">898. ２配列の区間長が等しい区間和の最大化</h2>
+<h2 id="２配列の区間長が等しい区間和の最大化">905. ２配列の区間長が等しい区間和の最大化</h2>
 
 ### 難易度統計
 
@@ -32588,7 +32808,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3605">No.3605 Grand Cross</a> (yukicoder contest 507 オムニバス (2026-07-31) - C問題、diff <font color="orange">2563</font>)
 
 　
-<h2 id="コンプリートガチャの期待値計算">899. コンプリートガチャの期待値計算</h2>
+<h2 id="コンプリートガチャの期待値計算">906. コンプリートガチャの期待値計算</h2>
 
 ### 難易度統計
 
@@ -32609,7 +32829,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3376">No.3376 Rectangle in Circle</a> (yukicoder contest 489 (2025-11-21) - E問題、diff <font color="orange">2603</font>)
 
 　
-<h2 id="操作回数の期待値をサブゴールで分割">900. 操作回数の期待値をサブゴールで分割</h2>
+<h2 id="操作回数の期待値をサブゴールで分割">907. 操作回数の期待値をサブゴールで分割</h2>
 
 ### 難易度統計
 
@@ -32630,7 +32850,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3376">No.3376 Rectangle in Circle</a> (yukicoder contest 489 (2025-11-21) - E問題、diff <font color="orange">2603</font>)
 
 　
-<h2 id="和集合の要素数計算">901. 和集合の要素数計算</h2>
+<h2 id="和集合の要素数計算">908. 和集合の要素数計算</h2>
 
 ### 難易度統計
 
@@ -32651,7 +32871,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3517">No.3517 Snake Kunekune Graph</a> (yukicoder contest 497 聖光学院プログラミングコンテスト2026 day1 (2026-04-24) - G問題、diff <font color="orange">2604</font>)
 
 　
-<h2 id="共分散計算">902. 共分散計算</h2>
+<h2 id="共分散計算">909. 共分散計算</h2>
 
 ### 難易度統計
 
@@ -32672,7 +32892,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3366">No.3366 Reversible Tile:Revival</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - E問題、diff <font color="orange">2604</font>)
 
 　
-<h2 id="二乗の期待値計算">903. 二乗の期待値計算</h2>
+<h2 id="二乗の期待値計算">910. 二乗の期待値計算</h2>
 
 ### 難易度統計
 
@@ -32693,7 +32913,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3366">No.3366 Reversible Tile:Revival</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - E問題、diff <font color="orange">2604</font>)
 
 　
-<h2 id="分散計算">904. 分散計算</h2>
+<h2 id="分散計算">911. 分散計算</h2>
 
 ### 難易度統計
 
@@ -32714,7 +32934,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3366">No.3366 Reversible Tile:Revival</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day2 (2025-11-17) - E問題、diff <font color="orange">2604</font>)
 
 　
-<h2 id="ワイルドカードの値を変数化">905. ワイルドカードの値を変数化</h2>
+<h2 id="ワイルドカードの値を変数化">912. ワイルドカードの値を変数化</h2>
 
 ### 難易度統計
 
@@ -32737,36 +32957,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3408">No.3408 1215 Segments</a> (Advent Calendar Contest 2025 (2025-12-01) - O問題、diff <font color="red">2872</font>)
 
 　
-<h2 id="連立一次不等式の充足可能性判定">906. 連立一次不等式の充足可能性判定</h2>
-
-### 難易度統計
-
-「連立一次不等式の充足可能性判定」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
-- 全体: ★3／diff <font color="orange">2632</font>
-- 2026年: ★3／diff <font color="orange">2499</font>
-- 2025年: ★データなし／diffデータなし
-- 2024年: ★3／diff <font color="orange">2765</font>
-- 2023年: ★データなし／diffデータなし
-- 2022年: ★データなし／diffデータなし
-
-### レベル別問題一覧
-
-「連立一次不等式の充足可能性判定」を主たる解法に含む問題のレベルごとの一覧です。
-
-##### ★★☆
-
-- <a href="https://yukicoder.me/problems/no/3560">No.3560 Giant Salamander</a> (KCPC新歓杯2026 (2026-05-29) - F問題、diff <font color="orange">2499</font>)
-
-##### ★★★
-
-- <a href="https://yukicoder.me/problems/no/2643">No.2643 Many Range Sums Problems</a> (traP 作問ハッカソンコンテスト 002(day2) (2024-02-19) - G問題、diff <font color="orange">2765</font>)
-
-##### ★★★☆
-
-- <a href="https://yukicoder.me/problems/no/3582">No.3582 部分和不等式</a> (yukicoder contest 503 (2026-07-03) - G問題、diffデータなし)
-
-　
-<h2 id="ケチ表現">907. ケチ表現</h2>
+<h2 id="ケチ表現">913. ケチ表現</h2>
 
 ### 難易度統計
 
@@ -32787,7 +32978,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3562">No.3562 Communicate Sorted Vector</a> (KCPC新歓杯2026 (2026-05-29) - H問題、diff <font color="orange">2635</font>)
 
 　
-<h2 id="位取り記法計算">908. 位取り記法計算</h2>
+<h2 id="位取り記法計算">914. 位取り記法計算</h2>
 
 ### 難易度統計
 
@@ -32808,7 +32999,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3562">No.3562 Communicate Sorted Vector</a> (KCPC新歓杯2026 (2026-05-29) - H問題、diff <font color="orange">2635</font>)
 
 　
-<h2 id="選択ごとの最短経路長並列計算">909. 選択ごとの最短経路長並列計算</h2>
+<h2 id="選択ごとの最短経路長並列計算">915. 選択ごとの最短経路長並列計算</h2>
 
 ### 難易度統計
 
@@ -32829,7 +33020,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3561">No.3561 Collect KCPC</a> (KCPC新歓杯2026 (2026-05-29) - G問題、diff <font color="orange">2635</font>)
 
 　
-<h2 id="全順序集合を数え上げで非負整数に翻訳">910. 全順序集合を数え上げで非負整数に翻訳</h2>
+<h2 id="全順序集合を数え上げで非負整数に翻訳">916. 全順序集合を数え上げで非負整数に翻訳</h2>
 
 ### 難易度統計
 
@@ -32850,7 +33041,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3562">No.3562 Communicate Sorted Vector</a> (KCPC新歓杯2026 (2026-05-29) - H問題、diff <font color="orange">2635</font>)
 
 　
-<h2 id="同色のスタンプを区別するスタンプラリー最適化">911. 同色のスタンプを区別するスタンプラリー最適化</h2>
+<h2 id="同色のスタンプを区別するスタンプラリー最適化">917. 同色のスタンプを区別するスタンプラリー最適化</h2>
 
 ### 難易度統計
 
@@ -32871,7 +33062,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3561">No.3561 Collect KCPC</a> (KCPC新歓杯2026 (2026-05-29) - G問題、diff <font color="orange">2635</font>)
 
 　
-<h2 id="配列のコミュニケーションによる特定">912. 配列のコミュニケーションによる特定</h2>
+<h2 id="配列のコミュニケーションによる特定">918. 配列のコミュニケーションによる特定</h2>
 
 ### 難易度統計
 
@@ -32892,7 +33083,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3562">No.3562 Communicate Sorted Vector</a> (KCPC新歓杯2026 (2026-05-29) - H問題、diff <font color="orange">2635</font>)
 
 　
-<h2 id="最大有向部分森計算">913. 最大有向部分森計算</h2>
+<h2 id="最大有向部分森計算">919. 最大有向部分森計算</h2>
 
 ### 難易度統計
 
@@ -32913,7 +33104,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3781">No.3781 Erase One, Gain from the Other</a> (yukicoder contest 520 (2026-10-30) - C問題、diff <font color="orange">2645</font>)
 
 　
-<h2 id="ゾブリストハッシュ">914. ゾブリストハッシュ</h2>
+<h2 id="ゾブリストハッシュ">920. ゾブリストハッシュ</h2>
 
 ### 難易度統計
 
@@ -32935,7 +33126,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3410">No.3410 Happiest Art</a> (Advent Calendar Contest 2025 (2025-12-01) - Q問題、diff <font color="orange">2706</font>)
 
 　
-<h2 id="辞書順最小01部分列計算">915. 辞書順最小01部分列計算</h2>
+<h2 id="辞書順最小01部分列計算">921. 辞書順最小01部分列計算</h2>
 
 ### 難易度統計
 
@@ -32956,7 +33147,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3138">No.3138 Minimum Bracket Subsequence</a> (yukicoder contest 466 オムニバスコンテスト (2025-05-02) - G問題、diff <font color="orange">2666</font>)
 
 　
-<h2 id="質問する配列の摂動による差分計算">916. 質問する配列の摂動による差分計算</h2>
+<h2 id="質問する配列の摂動による差分計算">922. 質問する配列の摂動による差分計算</h2>
 
 ### 難易度統計
 
@@ -32977,7 +33168,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3811">No.3811 Mid Filter</a> (yukicoder contest 524 (2026-11-20) - D問題、diff <font color="orange">2740</font>)
 
 　
-<h2 id="有理数を分母の上限以下の各正整数倍のfloorから計算">917. 有理数を分母の上限以下の各正整数倍のfloorから計算</h2>
+<h2 id="有理数を分母の上限以下の各正整数倍のfloorから計算">923. 有理数を分母の上限以下の各正整数倍のfloorから計算</h2>
 
 ### 難易度統計
 
@@ -32998,7 +33189,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3186">No.3186 Big Order</a> (yukicoder contest 471 (2025-06-20) - D問題、diff <font color="orange">2753</font>)
 
 　
-<h2 id="再帰良いケースに帰着">918. 再帰良いケースに帰着</h2>
+<h2 id="再帰良いケースに帰着">924. 再帰良いケースに帰着</h2>
 
 ### 難易度統計
 
@@ -33019,7 +33210,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2900">No.2900 Star Divine</a> (yukicoder contest 447 オムニバス (2024-09-20) - G問題、diff <font color="orange">2799</font>)
 
 　
-<h2 id="連結部分集合列挙">919. 連結部分集合列挙</h2>
+<h2 id="連結部分集合列挙">925. 連結部分集合列挙</h2>
 
 ### 難易度統計
 
@@ -33040,7 +33231,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2983">No.2983 Christmas Color Grid (Advent Calender ver.)</a> (Advent Calendar Contest 2024 (2024-12-01) - G問題、diff <font color="orange">2799</font>)
 
 　
-<h2 id="違反解のポテンシャル総和を削減する変形">920. 違反解のポテンシャル総和を削減する変形</h2>
+<h2 id="違反解のポテンシャル総和を削減する変形">926. 違反解のポテンシャル総和を削減する変形</h2>
 
 ### 難易度統計
 
@@ -33061,7 +33252,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3730">No.3730 Jagged Minesweeper</a> (グリッド構築24題 (2026-09-19) - J問題、diff <font color="red">2800</font>)
 
 　
-<h2 id="付値と合同式による平方剰余判定">921. 付値と合同式による平方剰余判定</h2>
+<h2 id="付値と合同式による平方剰余判定">927. 付値と合同式による平方剰余判定</h2>
 
 ### 難易度統計
 
@@ -33090,7 +33281,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2192">No.2192 平方数の下１４桁</a> (yukicoder contest 373 (2023-01-13) - I問題、diff <font color="red">3117</font>)
 
 　
-<h2 id="kth最遠点計算">922. kth最遠点計算</h2>
+<h2 id="kth最遠点計算">928. kth最遠点計算</h2>
 
 ### 難易度統計
 
@@ -33111,7 +33302,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3346">No.3346 Tree to DAG</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - G問題、diff <font color="red">2867</font>)
 
 　
-<h2 id="桁が疎な整数型">923. 桁が疎な整数型</h2>
+<h2 id="桁が疎な整数型">929. 桁が疎な整数型</h2>
 
 ### 難易度統計
 
@@ -33132,7 +33323,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3346">No.3346 Tree to DAG</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - G問題、diff <font color="red">2867</font>)
 
 　
-<h2 id="木の中心計算">924. 木の中心計算</h2>
+<h2 id="木の中心計算">930. 木の中心計算</h2>
 
 ### 難易度統計
 
@@ -33153,7 +33344,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3272">No.3272 Separate Contractions</a> (yukicoder contest 482 (2025-09-12) - F問題、diff <font color="red">2868</font>)
 
 　
-<h2 id="ワイルドカードの位置を決め打ってワイルドカードの値を特定">925. ワイルドカードの位置を決め打ってワイルドカードの値を特定</h2>
+<h2 id="ワイルドカードの位置を決め打ってワイルドカードの値を特定">931. ワイルドカードの位置を決め打ってワイルドカードの値を特定</h2>
 
 ### 難易度統計
 
@@ -33174,7 +33365,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3408">No.3408 1215 Segments</a> (Advent Calendar Contest 2025 (2025-12-01) - O問題、diff <font color="red">2872</font>)
 
 　
-<h2 id="フロベニウス準同型">926. フロベニウス準同型</h2>
+<h2 id="フロベニウス準同型">932. フロベニウス準同型</h2>
 
 ### 難易度統計
 
@@ -33195,7 +33386,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2994">No.2994 べき内積</a> (Advent Calendar Contest 2024 (2024-12-01) - R問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="線分の接触判定">927. 線分の接触判定</h2>
+<h2 id="線分の接触判定">933. 線分の接触判定</h2>
 
 ### 難易度統計
 
@@ -33216,7 +33407,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3008">No.3008 ワンオペ警備員</a> (yukicoder contest 455 (2025-01-17) - G問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="辺彩色を二部マッチングに翻訳">928. 辺彩色を二部マッチングに翻訳</h2>
+<h2 id="辺彩色を二部マッチングに翻訳">934. 辺彩色を二部マッチングに翻訳</h2>
 
 ### 難易度統計
 
@@ -33238,7 +33429,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3868">No.3868 [Cherry Anniversary 6] 30本の並木道を彩る五色の櫻</a> (Advent Calendar Contest 2026 (2026-12-01) - J問題、diffデータなし)
 
 　
-<h2 id="再帰端から確定">929. 再帰端から確定</h2>
+<h2 id="再帰端から確定">935. 再帰端から確定</h2>
 
 ### 難易度統計
 
@@ -33259,7 +33450,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3271">No.3271 PQ Dot Product</a> (yukicoder contest 482 (2025-09-12) - E問題、diff <font color="red">2992</font>)
 
 　
-<h2 id="頂点が多重集合で重み付けられたグラフの辺彩色を頂点と色の二部マッチングに翻訳">930. 頂点が多重集合で重み付けられたグラフの辺彩色を頂点と色の二部マッチングに翻訳</h2>
+<h2 id="頂点が多重集合で重み付けられたグラフの辺彩色を頂点と色の二部マッチングに翻訳">936. 頂点が多重集合で重み付けられたグラフの辺彩色を頂点と色の二部マッチングに翻訳</h2>
 
 ### 難易度統計
 
@@ -33280,7 +33471,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3270">No.3270 No Coprime Cycles</a> (yukicoder contest 482 (2025-09-12) - D問題、diff <font color="red">2992</font>)
 
 　
-<h2 id="閉路の削除を全域木計算に帰着">931. 閉路の削除を全域木計算に帰着</h2>
+<h2 id="閉路の削除を全域木計算に帰着">937. 閉路の削除を全域木計算に帰着</h2>
 
 ### 難易度統計
 
@@ -33301,7 +33492,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3270">No.3270 No Coprime Cycles</a> (yukicoder contest 482 (2025-09-12) - D問題、diff <font color="red">2992</font>)
 
 　
-<h2 id="オイラーツアー">932. オイラーツアー</h2>
+<h2 id="オイラーツアー">938. オイラーツアー</h2>
 
 ### 難易度統計
 
@@ -33323,7 +33514,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3442">No.3442 Good Vertex Connectivity</a> (yukicoder contest 492 (2026-02-06) - C問題、diffデータなし)
 
 　
-<h2 id="sortred set">933. sortred set</h2>
+<h2 id="sortred set">939. sortred set</h2>
 
 ### 難易度統計
 
@@ -33344,7 +33535,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3348">No.3348 Tree Balance</a> (yukicoder contest 作問ハッカソンコンテスト 003 Day1 (2025-11-13) - I問題、diff <font color="darkgoldenrod ">3219</font>)
 
 　
-<h2 id="数え上げのモノイド化">934. 数え上げのモノイド化</h2>
+<h2 id="数え上げのモノイド化">940. 数え上げのモノイド化</h2>
 
 ### 難易度統計
 
@@ -33366,7 +33557,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3853">No.3853 Unique Letters between Equal Letters</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - G問題、diffデータなし)
 
 　
-<h2 id="に注目">935. に注目</h2>
+<h2 id="に注目">941. に注目</h2>
 
 ### 難易度統計
 
@@ -33387,7 +33578,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3878">No.3878 Game on Centipede-like Graph</a> (yukicoder contest 527 (2026-12-11) - H問題、diffデータなし)
 
 　
-<h2 id="オイラーツアーによる最近共通祖先計算">936. オイラーツアーによる最近共通祖先計算</h2>
+<h2 id="オイラーツアーによる最近共通祖先計算">942. オイラーツアーによる最近共通祖先計算</h2>
 
 ### 難易度統計
 
@@ -33408,7 +33599,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3442">No.3442 Good Vertex Connectivity</a> (yukicoder contest 492 (2026-02-06) - C問題、diffデータなし)
 
 　
-<h2 id="ケイリーの公式">937. ケイリーの公式</h2>
+<h2 id="ケイリーの公式">943. ケイリーの公式</h2>
 
 ### 難易度統計
 
@@ -33429,7 +33620,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3443">No.3443 Sum of (Tree Distances)^K 1</a> (yukicoder contest 492 (2026-02-06) - D問題、diffデータなし)
 
 　
-<h2 id="プリューファーコード">938. プリューファーコード</h2>
+<h2 id="プリューファーコード">944. プリューファーコード</h2>
 
 ### 難易度統計
 
@@ -33450,7 +33641,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3443">No.3443 Sum of (Tree Distances)^K 1</a> (yukicoder contest 492 (2026-02-06) - D問題、diffデータなし)
 
 　
-<h2 id="ローラー作戦による特定">939. ローラー作戦による特定</h2>
+<h2 id="ローラー作戦による特定">945. ローラー作戦による特定</h2>
 
 ### 難易度統計
 
@@ -33471,7 +33662,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3878">No.3878 Game on Centipede-like Graph</a> (yukicoder contest 527 (2026-12-11) - H問題、diffデータなし)
 
 　
-<h2 id="区間計数取得">940. 区間計数取得</h2>
+<h2 id="区間計数取得">946. 区間計数取得</h2>
 
 ### 難易度統計
 
@@ -33492,7 +33683,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3854">No.3854 Range Update after Range Frequency</a> (yukicoder contest 526 作問ハッカソンコンテスト 004 Day2 (2026-12-04) - H問題、diffデータなし)
 
 　
-<h2 id="集合族の最大・最小要素の最大・最小値取得">941. 集合族の最大・最小要素の最大・最小値取得</h2>
+<h2 id="集合族の最大・最小要素の最大・最小値取得">947. 集合族の最大・最小要素の最大・最小値取得</h2>
 
 ### 難易度統計
 
@@ -33513,7 +33704,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3877">No.3877 World Dai Happy</a> (yukicoder contest 527 (2026-12-11) - G問題、diffデータなし)
 
 　
-<h2 id="先手の初手の遷移先を初期局面に翻訳し先後入れ替えに帰着">942. 先手の初手の遷移先を初期局面に翻訳し先後入れ替えに帰着</h2>
+<h2 id="先手の初手の遷移先を初期局面に翻訳し先後入れ替えに帰着">948. 先手の初手の遷移先を初期局面に翻訳し先後入れ替えに帰着</h2>
 
 ### 難易度統計
 
@@ -33534,7 +33725,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3836">No.3836 Draft Nim</a> (yukicoder contest 525 作問ハッカソンコンテスト 004 Day1 (2026-11-27) - H問題、diffデータなし)
 
 　
-<h2 id="木の数え上げ">943. 木の数え上げ</h2>
+<h2 id="木の数え上げ">949. 木の数え上げ</h2>
 
 ### 難易度統計
 
@@ -33555,7 +33746,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3443">No.3443 Sum of (Tree Distances)^K 1</a> (yukicoder contest 492 (2026-02-06) - D問題、diffデータなし)
 
 　
-<h2 id="木の二部グラフ性">944. 木の二部グラフ性</h2>
+<h2 id="木の二部グラフ性">950. 木の二部グラフ性</h2>
 
 ### 難易度統計
 
@@ -33576,7 +33767,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3878">No.3878 Game on Centipede-like Graph</a> (yukicoder contest 527 (2026-12-11) - H問題、diffデータなし)
 
 　
-<h2 id="木の部分集合の連結包計算">945. 木の部分集合の連結包計算</h2>
+<h2 id="木の部分集合の連結包計算">951. 木の部分集合の連結包計算</h2>
 
 ### 難易度統計
 
@@ -33597,7 +33788,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3442">No.3442 Good Vertex Connectivity</a> (yukicoder contest 492 (2026-02-06) - C問題、diffデータなし)
 
 　
-<h2 id="隣接辺の塗り分けを二部マッチングによる排他的被覆に翻訳">946. 隣接辺の塗り分けを二部マッチングによる排他的被覆に翻訳</h2>
+<h2 id="隣接辺の塗り分けを二部マッチングによる排他的被覆に翻訳">952. 隣接辺の塗り分けを二部マッチングによる排他的被覆に翻訳</h2>
 
 ### 難易度統計
 
@@ -33618,7 +33809,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3868">No.3868 [Cherry Anniversary 6] 30本の並木道を彩る五色の櫻</a> (Advent Calendar Contest 2026 (2026-12-01) - J問題、diffデータなし)
 
 　
-<h2 id="グラフの辺・頂点のリアクティブによる特定">947. グラフの辺・頂点のリアクティブによる特定</h2>
+<h2 id="グラフの辺・頂点のリアクティブによる特定">953. グラフの辺・頂点のリアクティブによる特定</h2>
 
 ### 難易度統計
 
@@ -33639,7 +33830,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3237">No.3237 Find the Treasure!</a> (yukicoder contest 478 オムニバス (2025-08-15) - F問題、diffデータなし)
 
 　
-<h2 id="指定言語のコーディング">948. 指定言語のコーディング</h2>
+<h2 id="指定言語のコーディング">954. 指定言語のコーディング</h2>
 
 ### 難易度統計
 
@@ -33660,7 +33851,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3278">No.3278 Avoid Division</a> (yukicoder contest  483（オムニバス） (2025-09-19) - E問題、diffデータなし)
 
 　
-<h2 id="周期性判定を長さの素因数に帰着">949. 周期性判定を長さの素因数に帰着</h2>
+<h2 id="周期性判定を長さの素因数に帰着">955. 周期性判定を長さの素因数に帰着</h2>
 
 ### 難易度統計
 
@@ -33681,7 +33872,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3001">No.3001 ヘビ文字列</a> (単発出題、diffデータなし)
 
 　
-<h2 id="集合の変化イベントを時系列順ではなく要素ごとに管理">950. 集合の変化イベントを時系列順ではなく要素ごとに管理</h2>
+<h2 id="集合の変化イベントを時系列順ではなく要素ごとに管理">956. 集合の変化イベントを時系列順ではなく要素ごとに管理</h2>
 
 ### 難易度統計
 
@@ -33702,7 +33893,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3238">No.3238 Shadow</a> (yukicoder contest 478 オムニバス (2025-08-15) - G問題、diffデータなし)
 
 　
-<h2 id="素数逆数和を用いた計算量評価">951. 素数逆数和を用いた計算量評価</h2>
+<h2 id="素数逆数和を用いた計算量評価">957. 素数逆数和を用いた計算量評価</h2>
 
 ### 難易度統計
 
@@ -33723,7 +33914,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3001">No.3001 ヘビ文字列</a> (単発出題、diffデータなし)
 
 　
-<h2 id="木の頂点の深さによる彩色">952. 木の頂点の深さによる彩色</h2>
+<h2 id="木の頂点の深さによる彩色">958. 木の頂点の深さによる彩色</h2>
 
 ### 難易度統計
 
@@ -33744,7 +33935,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3237">No.3237 Find the Treasure!</a> (yukicoder contest 478 オムニバス (2025-08-15) - F問題、diffデータなし)
 
 　
-<h2 id="$1$の原始根を用いた文字種シフトの実装">953. $1$の原始根を用いた文字種シフトの実装</h2>
+<h2 id="$1$の原始根を用いた文字種シフトの実装">959. $1$の原始根を用いた文字種シフトの実装</h2>
 
 ### 難易度統計
 
@@ -33765,7 +33956,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2933">No.2933 Range ROT Query</a> (yukicoder contest 第3回緑以下コンテスト エキストラ (2024-10-12) - C問題、diffデータなし)
 
 　
-<h2 id="解法場合分け指定序数の値の計算を指定始切片数え上げに帰着">954. 解法場合分け指定序数の値の計算を指定始切片数え上げに帰着</h2>
+<h2 id="解法場合分け指定序数の値の計算を指定始切片数え上げに帰着">960. 解法場合分け指定序数の値の計算を指定始切片数え上げに帰着</h2>
 
 ### 難易度統計
 
@@ -33786,7 +33977,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2934">No.2934 Digit Sum</a> (yukicoder contest 第3回緑以下コンテスト エキストラ (2024-10-12) - D問題、diffデータなし)
 
 　
-<h2 id="部分列の二項関係をデータ構造で管理">955. 部分列の二項関係をデータ構造で管理</h2>
+<h2 id="部分列の二項関係をデータ構造で管理">961. 部分列の二項関係をデータ構造で管理</h2>
 
 ### 難易度統計
 
@@ -33807,7 +33998,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2933">No.2933 Range ROT Query</a> (yukicoder contest 第3回緑以下コンテスト エキストラ (2024-10-12) - C問題、diffデータなし)
 
 　
-<h2 id="タイリングによるミラー戦略">956. タイリングによるミラー戦略</h2>
+<h2 id="タイリングによるミラー戦略">962. タイリングによるミラー戦略</h2>
 
 ### 難易度統計
 
@@ -33828,7 +34019,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2476">No.2476 Knight Game</a> (Japan Alumni Group Summer Camp 2023 Day 2 (2023-09-17) - J問題、diffデータなし)
 
 　
-<h2 id="辺を頂点とするグラフに翻訳">957. 辺を頂点とするグラフに翻訳</h2>
+<h2 id="辺を頂点とするグラフに翻訳">963. 辺を頂点とするグラフに翻訳</h2>
 
 ### 難易度統計
 
@@ -33849,7 +34040,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2477">No.2477 Drifting</a> (Japan Alumni Group Summer Camp 2023 Day 2 (2023-09-17) - K問題、diffデータなし)
 
 　
-<h2 id="操作・遷移をモノイド演算に翻訳">958. 操作・遷移をモノイド演算に翻訳</h2>
+<h2 id="操作・遷移をモノイド演算に翻訳">964. 操作・遷移をモノイド演算に翻訳</h2>
 
 ### 難易度統計
 
@@ -33895,7 +34086,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2995">No.2995 The Ruler Sequence Concatenation</a> (Advent Calendar Contest 2024 (2024-12-01) - S問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="合成数を法とする逆元計算">959. 合成数を法とする逆元計算</h2>
+<h2 id="合成数を法とする逆元計算">965. 合成数を法とする逆元計算</h2>
 
 ### 難易度統計
 
@@ -33933,7 +34124,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="線形代数">960. 線形代数</h2>
+<h2 id="線形代数">966. 線形代数</h2>
 
 ### 難易度統計
 
@@ -34025,7 +34216,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2589">No.2589 Prepare Integers</a> (Advent Calendar Contest 2023 (2023-12-01) - Q問題、diff <font color="darkgoldenrod ">3503</font>)
 
 　
-<h2 id="既出を検索">961. 既出を検索</h2>
+<h2 id="既出を検索">967. 既出を検索</h2>
 
 ### 難易度統計
 
@@ -34075,7 +34266,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2985">No.2985 May Count Induced C4 Subgraphs</a> (Advent Calendar Contest 2024 (2024-12-01) - I問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="二次拡大">962. 二次拡大</h2>
+<h2 id="二次拡大">968. 二次拡大</h2>
 
 ### 難易度統計
 
@@ -34104,7 +34295,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3170">No.3170 [Cherry 7th Tune KY] Even if you could say "See you ..."</a> (yukicoder contest 468 Desire for Approval ~Ash blown by the draft leads to the door to a new beginning~ (2025-05-30) - H問題、diff <font color="orange">2620</font>)
 
 　
-<h2 id="全域木を用いたポテンシャル計算">963. 全域木を用いたポテンシャル計算</h2>
+<h2 id="全域木を用いたポテンシャル計算">969. 全域木を用いたポテンシャル計算</h2>
 
 ### 難易度統計
 
@@ -34131,7 +34322,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3426">No.3426 Mod K Graph Increments (Hard)</a> (yukicoder contest YNUCPC Contest 2 (2026-01-11) - H問題、diff <font color="yellowgreen">2054</font>)
 
 　
-<h2 id="カタラン数計算">964. カタラン数計算</h2>
+<h2 id="カタラン数計算">970. カタラン数計算</h2>
 
 ### 難易度統計
 
@@ -34157,7 +34348,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2133">No.2133 Take it easy!</a> (yukicoder contest 369 (2022-11-25) - D問題、diff <font color="orange">2649</font>)
 
 　
-<h2 id="bitset高速化">965. bitset高速化</h2>
+<h2 id="bitset高速化">971. bitset高速化</h2>
 
 ### 難易度統計
 
@@ -34193,7 +34384,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3034">No.3034 コーエン-マコーレー抽象単体複体</a> (yukicoder contest 457 (2025-02-21) - H問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="bit演算による$64$並列">966. bit演算による$64$並列</h2>
+<h2 id="bit演算による$64$並列">972. bit演算による$64$並列</h2>
 
 ### 難易度統計
 
@@ -34232,7 +34423,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3034">No.3034 コーエン-マコーレー抽象単体複体</a> (yukicoder contest 457 (2025-02-21) - H問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="内積の畳み込み計算">967. 内積の畳み込み計算</h2>
+<h2 id="内積の畳み込み計算">973. 内積の畳み込み計算</h2>
 
 ### 難易度統計
 
@@ -34259,7 +34450,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2129">No.2129 Perfect Binary Tree...?</a> (yukicoder contest 368 (2022-11-18) - F問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="バケット分割による２解法の結合">968. バケット分割による２解法の結合</h2>
+<h2 id="バケット分割による２解法の結合">974. バケット分割による２解法の結合</h2>
 
 ### 難易度統計
 
@@ -34296,7 +34487,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2979">No.2979 直角三角形の個数</a> (Advent Calendar Contest 2024 (2024-12-01) - C問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="convex hull trick">969. convex hull trick</h2>
+<h2 id="convex hull trick">975. convex hull trick</h2>
 
 ### 難易度統計
 
@@ -34323,7 +34514,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2495">No.2495 Three Sets</a> (yukicoder contest 407 (2023-10-06) - D問題、diff <font color="orange">2421</font>)
 
 　
-<h2 id="一次式の族の最大・最小値取得">970. 一次式の族の最大・最小値取得</h2>
+<h2 id="一次式の族の最大・最小値取得">976. 一次式の族の最大・最小値取得</h2>
 
 ### 難易度統計
 
@@ -34350,7 +34541,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2495">No.2495 Three Sets</a> (yukicoder contest 407 (2023-10-06) - D問題、diff <font color="orange">2421</font>)
 
 　
-<h2 id="最長共通接頭辞計算">971. 最長共通接頭辞計算</h2>
+<h2 id="最長共通接頭辞計算">977. 最長共通接頭辞計算</h2>
 
 ### 難易度統計
 
@@ -34379,7 +34570,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2162">No.2162 Copy and Paste 2</a> (Advent Calendar Contest 2022 (2022-12-01) - M問題、diff <font color="red">2903</font>)
 
 　
-<h2 id="slope trick">972. slope trick</h2>
+<h2 id="slope trick">978. slope trick</h2>
 
 ### 難易度統計
 
@@ -34408,7 +34599,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2974">No.2974 関数の芽</a> (yukicoder contest 454 (2024-11-29) - F問題、diff <font color="red">3030</font>)
 
 　
-<h2 id="因数分解による素因数分解・付値計算の分割統治">973. 因数分解による素因数分解・付値計算の分割統治</h2>
+<h2 id="因数分解による素因数分解・付値計算の分割統治">979. 因数分解による素因数分解・付値計算の分割統治</h2>
 
 ### 難易度統計
 
@@ -34433,7 +34624,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="部分和の差を補部分和の差に翻訳">974. 部分和の差を補部分和の差に翻訳</h2>
+<h2 id="部分和の差を補部分和の差に翻訳">980. 部分和の差を補部分和の差に翻訳</h2>
 
 ### 難易度統計
 
@@ -34458,7 +34649,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2918">No.2918 Divide Applicants Fairly</a> (単発出題、diffデータなし)
 
 　
-<h2 id="最小カット計算">975. 最小カット計算</h2>
+<h2 id="最小カット計算">981. 最小カット計算</h2>
 
 ### 難易度統計
 
@@ -34483,7 +34674,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3201">No.3201 Corporate Synergy</a> (yukicoder contest 473 第1回 生成AI作問コンテスト (2025-07-11) - G問題、diff <font color="blue">1855</font>)
 
 　
-<h2 id="最大流計算">976. 最大流計算</h2>
+<h2 id="最大流計算">982. 最大流計算</h2>
 
 ### 難易度統計
 
@@ -34508,7 +34699,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3201">No.3201 Corporate Synergy</a> (yukicoder contest 473 第1回 生成AI作問コンテスト (2025-07-11) - G問題、diff <font color="blue">1855</font>)
 
 　
-<h2 id="最大流最小カット定理">977. 最大流最小カット定理</h2>
+<h2 id="最大流最小カット定理">983. 最大流最小カット定理</h2>
 
 ### 難易度統計
 
@@ -34533,7 +34724,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3201">No.3201 Corporate Synergy</a> (yukicoder contest 473 第1回 生成AI作問コンテスト (2025-07-11) - G問題、diff <font color="blue">1855</font>)
 
 　
-<h2 id="クエリ先読みによる連結リストの成分順前計算">978. クエリ先読みによる連結リストの成分順前計算</h2>
+<h2 id="クエリ先読みによる連結リストの成分順前計算">984. クエリ先読みによる連結リストの成分順前計算</h2>
 
 ### 難易度統計
 
@@ -34558,7 +34749,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3494">No.3494 一点挿入区間和取得</a> (yukicoder contest 496 (2026-04-03) - G問題、diff <font color="yellowgreen">2083</font>)
 
 　
-<h2 id="kd木">979. kd木</h2>
+<h2 id="kd木">985. kd木</h2>
 
 ### 難易度統計
 
@@ -34583,7 +34774,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2909">No.2909 Imaginary Summer</a> (単発出題、diffデータなし)
 
 　
-<h2 id="四分木">980. 四分木</h2>
+<h2 id="四分木">986. 四分木</h2>
 
 ### 難易度統計
 
@@ -34608,7 +34799,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2909">No.2909 Imaginary Summer</a> (単発出題、diffデータなし)
 
 　
-<h2 id="Moのアルゴリズム">981. Moのアルゴリズム</h2>
+<h2 id="Moのアルゴリズム">987. Moのアルゴリズム</h2>
 
 ### 難易度統計
 
@@ -34633,7 +34824,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2206">No.2206 Popcount Sum 2</a> (yukicoder contest 375 (2023-02-03) - F問題、diff <font color="yellowgreen">2381</font>)
 
 　
-<h2 id="非自明な行列累乗">982. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#非自明な行列累乗">非自明な行列累乗</a></h2>
+<h2 id="非自明な行列累乗">988. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#非自明な行列累乗">非自明な行列累乗</a></h2>
 
 ### 難易度統計
 
@@ -34686,7 +34877,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3495">No.3495 ２変数半二項展開</a> (yukicoder contest 496 (2026-04-03) - H問題、diff <font color="orange">2610</font>)
 
 　
-<h2 id="倍数メビウス変換">983. 倍数メビウス変換</h2>
+<h2 id="倍数メビウス変換">989. 倍数メビウス変換</h2>
 
 ### 難易度統計
 
@@ -34711,7 +34902,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2979">No.2979 直角三角形の個数</a> (Advent Calendar Contest 2024 (2024-12-01) - C問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="最大・最小要素削除更新">984. 最大・最小要素削除更新</h2>
+<h2 id="最大・最小要素削除更新">990. 最大・最小要素削除更新</h2>
 
 ### 難易度統計
 
@@ -34736,7 +34927,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3148">No.3148 Min-Cost Destruction of Parentheses</a> (yukicoder contest 467 (2025-05-16) - I問題、diff <font color="orange">2565</font>)
 
 　
-<h2 id="法B係数連立一次方程式の解の構築">985. 法B係数連立一次方程式の解の構築</h2>
+<h2 id="法B係数連立一次方程式の解の構築">991. 法B係数連立一次方程式の解の構築</h2>
 
 ### 難易度統計
 
@@ -34766,7 +34957,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2985">No.2985 May Count Induced C4 Subgraphs</a> (Advent Calendar Contest 2024 (2024-12-01) - I問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="マージ">986. マージ</h2>
+<h2 id="マージ">992. マージ</h2>
 
 ### 難易度統計
 
@@ -34837,7 +35028,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2166">No.2166 Paint and Fill</a> (Advent Calendar Contest 2022 (2022-12-01) - S問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="並列二分探索">987. 並列二分探索</h2>
+<h2 id="並列二分探索">993. 並列二分探索</h2>
 
 ### 難易度統計
 
@@ -34862,7 +35053,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3314">No.3314 Library Rearrangement</a> (yukicoder contest 486 オムニバス (2025-10-24) - G問題、diff <font color="orange">2506</font>)
 
 　
-<h2 id="ラグランジュの定理">988. ラグランジュの定理</h2>
+<h2 id="ラグランジュの定理">994. ラグランジュの定理</h2>
 
 ### 難易度統計
 
@@ -34887,7 +35078,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2122">No.2122 黄金比で擬似乱数生成</a> (yukicoder contest 367 (2022-11-04) - F問題、diff <font color="orange">2556</font>)
 
 　
-<h2 id="ゼータ変換">989. ゼータ変換</h2>
+<h2 id="ゼータ変換">995. ゼータ変換</h2>
 
 ### 難易度統計
 
@@ -34924,7 +35115,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2578">No.2578 Jewelry Store</a> (Advent Calendar Contest 2023 (2023-12-01) - F問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="２配列の積・比の比較を対角成分の比・積のソートに帰着">990. ２配列の積・比の比較を対角成分の比・積のソートに帰着</h2>
+<h2 id="２配列の積・比の比較を対角成分の比・積のソートに帰着">996. ２配列の積・比の比較を対角成分の比・積のソートに帰着</h2>
 
 ### 難易度統計
 
@@ -34949,13 +35140,13 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3148">No.3148 Min-Cost Destruction of Parentheses</a> (yukicoder contest 467 (2025-05-16) - I問題、diff <font color="orange">2565</font>)
 
 　
-<h2 id="桁DP">991. 桁DP</h2>
+<h2 id="桁DP">997. 桁DP</h2>
 
 ### 難易度統計
 
 「桁DP」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
 - 全体: ★3.2／diff <font color="yellowgreen">2373</font>
-- 2026年: ★3／diff <font color="orange">2505</font>
+- 2026年: ★3.5／diff <font color="orange">2505</font>
 - 2025年: ★3／diff <font color="blue">1910</font>
 - 2024年: ★2.8／diff <font color="blue">1870</font>
 - 2023年: ★3.5／diff <font color="orange">2791</font>
@@ -34987,6 +35178,10 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2487">No.2487 Multiple of M</a> (yukicoder contest 406 技術室奥プログラミングコンテスト#7 Day2 (2023-09-29) - B問題、diff <font color="orange">2587</font>)
 - <a href="https://yukicoder.me/problems/no/3136">No.3136 F,B in FizzBuzzString16</a> (yukicoder contest 466 オムニバスコンテスト (2025-05-02) - E問題、diff <font color="orange">2666</font>)
 
+##### ★★★★
+
+- <a href="https://yukicoder.me/problems/no/3884">No.3884 連立部分和充足問題</a> (Advent Calendar Contest 2026 (2026-12-01) - Q問題、diffデータなし)
+
 ##### ★★★★☆
 
 - <a href="https://yukicoder.me/problems/no/2159">No.2159 Filling 4x4 array</a> (Advent Calendar Contest 2022 (2022-12-01) - J問題、diff <font color="darkgoldenrod ">3382</font>)
@@ -34996,7 +35191,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2589">No.2589 Prepare Integers</a> (Advent Calendar Contest 2023 (2023-12-01) - Q問題、diff <font color="darkgoldenrod ">3503</font>)
 
 　
-<h2 id="相加相乗平均による計算量評価">992. 相加相乗平均による計算量評価</h2>
+<h2 id="相加相乗平均による計算量評価">998. 相加相乗平均による計算量評価</h2>
 
 ### 難易度統計
 
@@ -35040,7 +35235,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3524">No.3524 二進範囲更新範囲和取得</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - G問題、diffデータなし)
 
 　
-<h2 id="平方分割">993. 平方分割</h2>
+<h2 id="平方分割">999. 平方分割</h2>
 
 ### 難易度統計
 
@@ -35086,7 +35281,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3524">No.3524 二進範囲更新範囲和取得</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - G問題、diffデータなし)
 
 　
-<h2 id="区間を中間で分割してマージ">994. 区間を中間で分割してマージ</h2>
+<h2 id="区間を中間で分割してマージ">1000. 区間を中間で分割してマージ</h2>
 
 ### 難易度統計
 
@@ -35124,7 +35319,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2215">No.2215 Slide Subset Sum</a> (yukicoder contest 376 (2023-02-10) - H問題、diff <font color="orange">2658</font>)
 
 　
-<h2 id="区間の部分列をわたる総和計算をモノイド演算に翻訳">995. 区間の部分列をわたる総和計算をモノイド演算に翻訳</h2>
+<h2 id="区間の部分列をわたる総和計算をモノイド演算に翻訳">1001. 区間の部分列をわたる総和計算をモノイド演算に翻訳</h2>
 
 ### 難易度統計
 
@@ -35153,7 +35348,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3202">No.3202 Periodic Alternating Subsequence</a> (yukicoder contest 473 第1回 生成AI作問コンテスト (2025-07-11) - H問題、diff <font color="yellowgreen">2399</font>)
 
 　
-<h2 id="集合族による帰属関係で類別">996. 集合族による帰属関係で類別</h2>
+<h2 id="集合族による帰属関係で類別">1002. 集合族による帰属関係で類別</h2>
 
 ### 難易度統計
 
@@ -35178,7 +35373,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2133">No.2133 Take it easy!</a> (yukicoder contest 369 (2022-11-25) - D問題、diff <font color="orange">2649</font>)
 
 　
-<h2 id="再帰的構造に沿った再帰">997. 再帰的構造に沿った再帰</h2>
+<h2 id="再帰的構造に沿った再帰">1003. 再帰的構造に沿った再帰</h2>
 
 ### 難易度統計
 
@@ -35235,7 +35430,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2398">No.2398 ヒドラ崩し</a> (yukicoder contest 399 (2023-07-28) - G問題、diff <font color="red">3178</font>)
 
 　
-<h2 id="整礎性">998. 整礎性</h2>
+<h2 id="整礎性">1004. 整礎性</h2>
 
 ### 難易度統計
 
@@ -35280,7 +35475,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2398">No.2398 ヒドラ崩し</a> (yukicoder contest 399 (2023-07-28) - G問題、diff <font color="red">3178</font>)
 
 　
-<h2 id="比の集合の対称性">999. 比の集合の対称性</h2>
+<h2 id="比の集合の対称性">1005. 比の集合の対称性</h2>
 
 ### 難易度統計
 
@@ -35305,7 +35500,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2262">No.2262 Fractions</a> (yukicoder contest 383 (2023-04-07) - D問題、diff <font color="red">3018</font>)
 
 　
-<h2 id="Garnerのアルゴリズム">1000. Garnerのアルゴリズム</h2>
+<h2 id="Garnerのアルゴリズム">1006. Garnerのアルゴリズム</h2>
 
 ### 難易度統計
 
@@ -35338,7 +35533,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2396">No.2396 等差二項展開</a> (yukicoder contest 399 (2023-07-28) - E問題、diff <font color="orange">2719</font>)
 
 　
-<h2 id="解と係数の関係">1001. 解と係数の関係</h2>
+<h2 id="解と係数の関係">1007. 解と係数の関係</h2>
 
 ### 難易度統計
 
@@ -35365,7 +35560,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3170">No.3170 [Cherry 7th Tune KY] Even if you could say "See you ..."</a> (yukicoder contest 468 Desire for Approval ~Ash blown by the draft leads to the door to a new beginning~ (2025-05-30) - H問題、diff <font color="orange">2620</font>)
 
 　
-<h2 id="剰余を取る前に符号や大小を計算">1002. 剰余を取る前に符号や大小を計算</h2>
+<h2 id="剰余を取る前に符号や大小を計算">1008. 剰余を取る前に符号や大小を計算</h2>
 
 ### 難易度統計
 
@@ -35399,7 +35594,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2448">No.2448 一次変換と面積</a> (yukicoder contest 402 (2023-08-25) - H問題、diff <font color="red">3185</font>)
 
 　
-<h2 id="第二種スターリング数計算">1003. 第二種スターリング数計算</h2>
+<h2 id="第二種スターリング数計算">1009. 第二種スターリング数計算</h2>
 
 ### 難易度統計
 
@@ -35424,7 +35619,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2083">No.2083 OR Subset</a> (yukicoder contest 361 (2022-09-25) - F問題、diff <font color="orange">2643</font>)
 
 　
-<h2 id="逆三角関数計算">1004. 逆三角関数計算</h2>
+<h2 id="逆三角関数計算">1010. 逆三角関数計算</h2>
 
 ### 難易度統計
 
@@ -35449,7 +35644,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3404">No.3404 形式群法則</a> (Advent Calendar Contest 2025 (2025-12-01) - K問題、diff <font color="red">2813</font>)
 
 　
-<h2 id="剰余の定理">1005. 剰余の定理</h2>
+<h2 id="剰余の定理">1011. 剰余の定理</h2>
 
 ### 難易度統計
 
@@ -35482,7 +35677,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2579">No.2579 Dice Sum Infinity (制約変更版)</a> (Advent Calendar Contest 2023 (2023-12-01) - G問題、diff <font color="red">3196</font>)
 
 　
-<h2 id="基底に帰着">1006. 基底に帰着</h2>
+<h2 id="基底に帰着">1012. 基底に帰着</h2>
 
 ### 難易度統計
 
@@ -35518,7 +35713,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3034">No.3034 コーエン-マコーレー抽象単体複体</a> (yukicoder contest 457 (2025-02-21) - H問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="高速ゼータ変換">1007. 高速ゼータ変換</h2>
+<h2 id="高速ゼータ変換">1013. 高速ゼータ変換</h2>
 
 ### 難易度統計
 
@@ -35547,7 +35742,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2578">No.2578 Jewelry Store</a> (Advent Calendar Contest 2023 (2023-12-01) - F問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="分枝限定法">1008. 分枝限定法</h2>
+<h2 id="分枝限定法">1014. 分枝限定法</h2>
 
 ### 難易度統計
 
@@ -35573,7 +35768,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2909">No.2909 Imaginary Summer</a> (単発出題、diffデータなし)
 
 　
-<h2 id="構文解析">1009. 構文解析</h2>
+<h2 id="構文解析">1015. 構文解析</h2>
 
 ### 難易度統計
 
@@ -35613,7 +35808,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2398">No.2398 ヒドラ崩し</a> (yukicoder contest 399 (2023-07-28) - G問題、diff <font color="red">3178</font>)
 
 　
-<h2 id="区間作用更新">1010. 区間作用更新</h2>
+<h2 id="区間作用更新">1016. 区間作用更新</h2>
 
 ### 難易度統計
 
@@ -35643,7 +35838,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3524">No.3524 二進範囲更新範囲和取得</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - G問題、diffデータなし)
 
 　
-<h2 id="任意mod畳み込み">1011. 任意mod畳み込み</h2>
+<h2 id="任意mod畳み込み">1017. 任意mod畳み込み</h2>
 
 ### 難易度統計
 
@@ -35669,7 +35864,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2396">No.2396 等差二項展開</a> (yukicoder contest 399 (2023-07-28) - E問題、diff <font color="orange">2719</font>)
 
 　
-<h2 id="等差数列の商のfloorの総和計算">1012. 等差数列の商のfloorの総和計算</h2>
+<h2 id="等差数列の商のfloorの総和計算">1018. 等差数列の商のfloorの総和計算</h2>
 
 ### 難易度統計
 
@@ -35702,7 +35897,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2996">No.2996 Floor Sum</a> (Advent Calendar Contest 2024 (2024-12-01) - T問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="商のfloorの分母を止める総和計算">1013. 商のfloorの分母を止める総和計算</h2>
+<h2 id="商のfloorの分母を止める総和計算">1019. 商のfloorの分母を止める総和計算</h2>
 
 ### 難易度統計
 
@@ -35736,7 +35931,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2996">No.2996 Floor Sum</a> (Advent Calendar Contest 2024 (2024-12-01) - T問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="遅延セグメント木">1014. 遅延セグメント木</h2>
+<h2 id="遅延セグメント木">1020. 遅延セグメント木</h2>
 
 ### 難易度統計
 
@@ -35773,7 +35968,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2163">No.2163 LCA Sum Query</a> (Advent Calendar Contest 2022 (2022-12-01) - N問題、diff <font color="darkgoldenrod ">3382</font>)
 
 　
-<h2 id="バケット分割">1015. バケット分割</h2>
+<h2 id="バケット分割">1021. バケット分割</h2>
 
 ### 難易度統計
 
@@ -35822,7 +36017,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2166">No.2166 Paint and Fill</a> (Advent Calendar Contest 2022 (2022-12-01) - S問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="分割統治法（狭義：devide-and-conquer）">1016. 分割統治法（狭義：devide-and-conquer）</h2>
+<h2 id="分割統治法（狭義：devide-and-conquer）">1022. 分割統治法（狭義：devide-and-conquer）</h2>
 
 ### 難易度統計
 
@@ -35882,7 +36077,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2166">No.2166 Paint and Fill</a> (Advent Calendar Contest 2022 (2022-12-01) - S問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="微分計算">1017. 微分計算</h2>
+<h2 id="微分計算">1023. 微分計算</h2>
 
 ### 難易度統計
 
@@ -35932,7 +36127,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2583">No.2583 Differential Equation (Enhanced version)</a> (Advent Calendar Contest 2023 (2023-12-01) - K問題、diff <font color="darkgoldenrod ">3316</font>)
 
 　
-<h2 id="OR畳み込み">1018. OR畳み込み</h2>
+<h2 id="OR畳み込み">1024. OR畳み込み</h2>
 
 ### 難易度統計
 
@@ -35962,7 +36157,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2578">No.2578 Jewelry Store</a> (Advent Calendar Contest 2023 (2023-12-01) - F問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="合成数を法とする数値を零と素因数の冪乗と可逆元に分解">1019. 合成数を法とする数値を零と素因数の冪乗と可逆元に分解</h2>
+<h2 id="合成数を法とする数値を零と素因数の冪乗と可逆元に分解">1025. 合成数を法とする数値を零と素因数の冪乗と可逆元に分解</h2>
 
 ### 難易度統計
 
@@ -36002,7 +36197,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="行列式と面積・体積の関係">1020. 行列式と面積・体積の関係</h2>
+<h2 id="行列式と面積・体積の関係">1026. 行列式と面積・体積の関係</h2>
 
 ### 難易度統計
 
@@ -36032,7 +36227,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2448">No.2448 一次変換と面積</a> (yukicoder contest 402 (2023-08-25) - H問題、diff <font color="red">3185</font>)
 
 　
-<h2 id="テイラー展開">1021. テイラー展開</h2>
+<h2 id="テイラー展開">1027. テイラー展開</h2>
 
 ### 難易度統計
 
@@ -36078,7 +36273,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="メビウスの反転公式">1022. メビウスの反転公式</h2>
+<h2 id="メビウスの反転公式">1028. メビウスの反転公式</h2>
 
 ### 難易度統計
 
@@ -36110,7 +36305,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3414">No.3414 Aperiodic Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - U問題、diff <font color="orange">2658</font>)
 
 　
-<h2 id="低次項の追加による線形化">1023. 低次項の追加による線形化</h2>
+<h2 id="低次項の追加による線形化">1029. 低次項の追加による線形化</h2>
 
 ### 難易度統計
 
@@ -36149,7 +36344,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2163">No.2163 LCA Sum Query</a> (Advent Calendar Contest 2022 (2022-12-01) - N問題、diff <font color="darkgoldenrod ">3382</font>)
 
 　
-<h2 id="グロタンディーク化">1024. グロタンディーク化</h2>
+<h2 id="グロタンディーク化">1030. グロタンディーク化</h2>
 
 ### 難易度統計
 
@@ -36183,7 +36378,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2990">No.2990 Interval XOR</a> (Advent Calendar Contest 2024 (2024-12-01) - N問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="行列式計算">1025. 行列式計算</h2>
+<h2 id="行列式計算">1031. 行列式計算</h2>
 
 ### 難易度統計
 
@@ -36225,7 +36420,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2556">No.2556 Increasing Matrix</a> (Advent Calendar Contest 2023 (2023-12-01) - B問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="一対一対応">1026. 一対一対応</h2>
+<h2 id="一対一対応">1032. 一対一対応</h2>
 
 ### 難易度統計
 
@@ -36263,7 +36458,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2398">No.2398 ヒドラ崩し</a> (yukicoder contest 399 (2023-07-28) - G問題、diff <font color="red">3178</font>)
 
 　
-<h2 id="準同型">1027. 準同型</h2>
+<h2 id="準同型">1033. 準同型</h2>
 
 ### 難易度統計
 
@@ -36365,7 +36560,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2166">No.2166 Paint and Fill</a> (Advent Calendar Contest 2022 (2022-12-01) - S問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="外積・サラスの公式による行列式計算">1028. 外積・サラスの公式による行列式計算</h2>
+<h2 id="外積・サラスの公式による行列式計算">1034. 外積・サラスの公式による行列式計算</h2>
 
 ### 難易度統計
 
@@ -36397,7 +36592,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3231">No.3231 2×2行列相似判定 ～hard～</a> (yukicoder contest 477 線形代数コンテスト (2025-08-08) - H問題、diff <font color="orange">2582</font>)
 
 　
-<h2 id="木の根の変更における頂点の高さと深さの関係">1029. 木の根の変更における頂点の高さと深さの関係</h2>
+<h2 id="木の根の変更における頂点の高さと深さの関係">1035. 木の根の変更における頂点の高さと深さの関係</h2>
 
 ### 難易度統計
 
@@ -36418,7 +36613,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3206">No.3206 う　し　た　ウ　ニ　木　あ　く　ん　笑</a> (yukicoder contest 474 (2025-07-18) - D問題、diff <font color="blue">1774</font>)
 
 　
-<h2 id="高速メビウス変換">1030. 高速メビウス変換</h2>
+<h2 id="高速メビウス変換">1036. 高速メビウス変換</h2>
 
 ### 難易度統計
 
@@ -36439,7 +36634,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3486">No.3486 Draw a Rainbow</a> (yukicoder contest 495 (2026-03-27) - F問題、diff <font color="yellowgreen">2026</font>)
 
 　
-<h2 id="トロピカル半環">1031. トロピカル半環</h2>
+<h2 id="トロピカル半環">1037. トロピカル半環</h2>
 
 ### 難易度統計
 
@@ -36460,7 +36655,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3230">No.3230 Mutual Corresponding System</a> (yukicoder contest 477 線形代数コンテスト (2025-08-08) - G問題、diff <font color="yellowgreen">2153</font>)
 
 　
-<h2 id="木の頂点の高さ計算">1032. 木の頂点の高さ計算</h2>
+<h2 id="木の頂点の高さ計算">1038. 木の頂点の高さ計算</h2>
 
 ### 難易度統計
 
@@ -36482,7 +36677,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3405">No.3405 Engineering University of Tree</a> (Advent Calendar Contest 2025 (2025-12-01) - L問題、diff <font color="orange">2706</font>)
 
 　
-<h2 id="回転数計算">1033. 回転数計算</h2>
+<h2 id="回転数計算">1039. 回転数計算</h2>
 
 ### 難易度統計
 
@@ -36503,7 +36698,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3032">No.3032 ホモトピー入門</a> (yukicoder contest 457 (2025-02-21) - F問題、diff <font color="yellowgreen">2257</font>)
 
 　
-<h2 id="勝利を押し付ける戦略">1034. 勝利を押し付ける戦略</h2>
+<h2 id="勝利を押し付ける戦略">1040. 勝利を押し付ける戦略</h2>
 
 ### 難易度統計
 
@@ -36524,7 +36719,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3090">No.3090 NimNim</a> (yukicoder contest 463 (2025-04-04) - H問題、diff <font color="yellowgreen">2288</font>)
 
 　
-<h2 id="基底計算">1035. 基底計算</h2>
+<h2 id="基底計算">1041. 基底計算</h2>
 
 ### 難易度統計
 
@@ -36559,7 +36754,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3034">No.3034 コーエン-マコーレー抽象単体複体</a> (yukicoder contest 457 (2025-02-21) - H問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="線グラフ">1036. 線グラフ</h2>
+<h2 id="線グラフ">1042. 線グラフ</h2>
 
 ### 難易度統計
 
@@ -36580,7 +36775,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3315">No.3315 FPS Game</a> (yukicoder contest 486 オムニバス (2025-10-24) - H問題、diff <font color="yellowgreen">2308</font>)
 
 　
-<h2 id="ベルトラン・チェビシェフの定理">1037. ベルトラン・チェビシェフの定理</h2>
+<h2 id="ベルトラン・チェビシェフの定理">1043. ベルトラン・チェビシェフの定理</h2>
 
 ### 難易度統計
 
@@ -36601,7 +36796,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2496">No.2496 LCM between Permutations</a> (yukicoder contest 407 (2023-10-06) - E問題、diff <font color="yellowgreen">2309</font>)
 
 　
-<h2 id="素数に注目する質問">1038. 素数に注目する質問</h2>
+<h2 id="素数に注目する質問">1044. 素数に注目する質問</h2>
 
 ### 難易度統計
 
@@ -36622,7 +36817,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2496">No.2496 LCM between Permutations</a> (yukicoder contest 407 (2023-10-06) - E問題、diff <font color="yellowgreen">2309</font>)
 
 　
-<h2 id="対角線に言及する質問">1039. 対角線に言及する質問</h2>
+<h2 id="対角線に言及する質問">1045. 対角線に言及する質問</h2>
 
 ### 難易度統計
 
@@ -36643,7 +36838,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2496">No.2496 LCM between Permutations</a> (yukicoder contest 407 (2023-10-06) - E問題、diff <font color="yellowgreen">2309</font>)
 
 　
-<h2 id="集合変数の充足可能性判定">1040. 集合変数の充足可能性判定</h2>
+<h2 id="集合変数の充足可能性判定">1046. 集合変数の充足可能性判定</h2>
 
 ### 難易度統計
 
@@ -36664,7 +36859,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2121">No.2121 帰属関係と充足可能性</a> (yukicoder contest 367 (2022-11-04) - E問題、diff <font color="yellowgreen">2326</font>)
 
 　
-<h2 id="強連結成分分解">1041. 強連結成分分解</h2>
+<h2 id="強連結成分分解">1047. 強連結成分分解</h2>
 
 ### 難易度統計
 
@@ -36693,7 +36888,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2160">No.2160 みたりのDominator</a> (Advent Calendar Contest 2022 (2022-12-01) - K問題、diff <font color="darkgoldenrod ">3382</font>)
 
 　
-<h2 id="線形空間の要素の数え上げを次元計算に帰着">1042. 線形空間の要素の数え上げを次元計算に帰着</h2>
+<h2 id="線形空間の要素の数え上げを次元計算に帰着">1048. 線形空間の要素の数え上げを次元計算に帰着</h2>
 
 ### 難易度統計
 
@@ -36722,7 +36917,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2274">No.2274 三角彩色</a> (yukicoder contest 384 (2023-04-14) - H問題、diff <font color="red">2880</font>)
 
 　
-<h2 id="エルハートの相互律">1043. エルハートの相互律</h2>
+<h2 id="エルハートの相互律">1049. エルハートの相互律</h2>
 
 ### 難易度統計
 
@@ -36743,7 +36938,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3033">No.3033 エルハートの数え上げ</a> (yukicoder contest 457 (2025-02-21) - G問題、diff <font color="yellowgreen">2373</font>)
 
 　
-<h2 id="エルハートの定理">1044. エルハートの定理</h2>
+<h2 id="エルハートの定理">1050. エルハートの定理</h2>
 
 ### 難易度統計
 
@@ -36764,7 +36959,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3033">No.3033 エルハートの数え上げ</a> (yukicoder contest 457 (2025-02-21) - G問題、diff <font color="yellowgreen">2373</font>)
 
 　
-<h2 id="凸集合の格子点数え上げ">1045. 凸集合の格子点数え上げ</h2>
+<h2 id="凸集合の格子点数え上げ">1051. 凸集合の格子点数え上げ</h2>
 
 ### 難易度統計
 
@@ -36785,7 +36980,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3033">No.3033 エルハートの数え上げ</a> (yukicoder contest 457 (2025-02-21) - G問題、diff <font color="yellowgreen">2373</font>)
 
 　
-<h2 id="連立一次不等式の解の数え上げ">1046. 連立一次不等式の解の数え上げ</h2>
+<h2 id="連立一次不等式の解の数え上げ">1052. 連立一次不等式の解の数え上げ</h2>
 
 ### 難易度統計
 
@@ -36806,7 +37001,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3033">No.3033 エルハートの数え上げ</a> (yukicoder contest 457 (2025-02-21) - G問題、diff <font color="yellowgreen">2373</font>)
 
 　
-<h2 id="二項係数の第２引数を渡る総和計算">1047. 二項係数の第２引数を渡る総和計算</h2>
+<h2 id="二項係数の第２引数を渡る総和計算">1053. 二項係数の第２引数を渡る総和計算</h2>
 
 ### 難易度統計
 
@@ -36827,7 +37022,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2206">No.2206 Popcount Sum 2</a> (yukicoder contest 375 (2023-02-03) - F問題、diff <font color="yellowgreen">2381</font>)
 
 　
-<h2 id="平均の指定された区間数え上げ">1048. 平均の指定された区間数え上げ</h2>
+<h2 id="平均の指定された区間数え上げ">1054. 平均の指定された区間数え上げ</h2>
 
 ### 難易度統計
 
@@ -36848,7 +37043,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2956">No.2956 Substitute with Average</a> (yukicoder contest 452 (2024-11-08) - D問題、diff <font color="yellowgreen">2386</font>)
 
 　
-<h2 id="非自明なトポロジカルソート">1049. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#非自明なトポロジカルソート">非自明なトポロジカルソート</a></h2>
+<h2 id="非自明なトポロジカルソート">1055. <a href="https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/#非自明なトポロジカルソート">非自明なトポロジカルソート</a></h2>
 
 ### 難易度統計
 
@@ -36881,7 +37076,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2160">No.2160 みたりのDominator</a> (Advent Calendar Contest 2022 (2022-12-01) - K問題、diff <font color="darkgoldenrod ">3382</font>)
 
 　
-<h2 id="代数拡大">1050. 代数拡大</h2>
+<h2 id="代数拡大">1056. 代数拡大</h2>
 
 ### 難易度統計
 
@@ -36912,7 +37107,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3495">No.3495 ２変数半二項展開</a> (yukicoder contest 496 (2026-04-03) - H問題、diff <font color="orange">2610</font>)
 
 　
-<h2 id="メビウス変換">1051. メビウス変換</h2>
+<h2 id="メビウス変換">1057. メビウス変換</h2>
 
 ### 難易度統計
 
@@ -36949,7 +37144,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3414">No.3414 Aperiodic Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - U問題、diff <font color="orange">2658</font>)
 
 　
-<h2 id="積分漸化式">1052. 積分漸化式</h2>
+<h2 id="積分漸化式">1058. 積分漸化式</h2>
 
 ### 難易度統計
 
@@ -36970,7 +37165,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2582">No.2582 Random Average^K</a> (Advent Calendar Contest 2023 (2023-12-01) - J問題、diff <font color="orange">2401</font>)
 
 　
-<h2 id="小さい法に帰着">1053. 小さい法に帰着</h2>
+<h2 id="小さい法に帰着">1059. 小さい法に帰着</h2>
 
 ### 難易度統計
 
@@ -36995,7 +37190,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2344">No.2344 (l+r)^2</a> (yukicoder contest 392 (2023-06-09) - B問題、diff <font color="orange">2768</font>)
 
 　
-<h2 id="掃き出し法による行列式計算">1054. 掃き出し法による行列式計算</h2>
+<h2 id="掃き出し法による行列式計算">1060. 掃き出し法による行列式計算</h2>
 
 ### 難易度統計
 
@@ -37016,7 +37211,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2727">No.2727 Tetrahedron Game</a> (yukicoder contest 427 (ゲーム問題コンテスト) (2024-04-12) - G問題、diff <font color="orange">2421</font>)
 
 　
-<h2 id="グラフの頂点の次数をバケット分割">1055. グラフの頂点の次数をバケット分割</h2>
+<h2 id="グラフの頂点の次数をバケット分割">1061. グラフの頂点の次数をバケット分割</h2>
 
 ### 難易度統計
 
@@ -37037,7 +37232,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3025">No.3025 Chocol∀te</a> (yukicoder contest 456 オムニバス (2025-02-14) - G問題、diff <font color="orange">2433</font>)
 
 　
-<h2 id="隣接頂点和取得">1056. 隣接頂点和取得</h2>
+<h2 id="隣接頂点和取得">1062. 隣接頂点和取得</h2>
 
 ### 難易度統計
 
@@ -37058,7 +37253,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3025">No.3025 Chocol∀te</a> (yukicoder contest 456 オムニバス (2025-02-14) - G問題、diff <font color="orange">2433</font>)
 
 　
-<h2 id="単調関数の像計算を階差の非零点の数え上げに帰着">1057. 単調関数の像計算を階差の非零点の数え上げに帰着</h2>
+<h2 id="単調関数の像計算を階差の非零点の数え上げに帰着">1063. 単調関数の像計算を階差の非零点の数え上げに帰着</h2>
 
 ### 難易度統計
 
@@ -37079,7 +37274,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2221">No.2221 Set X</a> (yukicoder contest 377 (2023-02-17) - F問題、diff <font color="orange">2471</font>)
 
 　
-<h2 id="更新クエリの区間による作用">1058. 更新クエリの区間による作用</h2>
+<h2 id="更新クエリの区間による作用">1064. 更新クエリの区間による作用</h2>
 
 ### 難易度統計
 
@@ -37100,7 +37295,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3314">No.3314 Library Rearrangement</a> (yukicoder contest 486 オムニバス (2025-10-24) - G問題、diff <font color="orange">2506</font>)
 
 　
-<h2 id="遅延セグメント木Beats">1059. 遅延セグメント木Beats</h2>
+<h2 id="遅延セグメント木Beats">1065. 遅延セグメント木Beats</h2>
 
 ### 難易度統計
 
@@ -37121,7 +37316,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3314">No.3314 Library Rearrangement</a> (yukicoder contest 486 オムニバス (2025-10-24) - G問題、diff <font color="orange">2506</font>)
 
 　
-<h2 id="行列の総和制約による次元削減">1060. 行列の総和制約による次元削減</h2>
+<h2 id="行列の総和制約による次元削減">1066. 行列の総和制約による次元削減</h2>
 
 ### 難易度統計
 
@@ -37146,7 +37341,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2159">No.2159 Filling 4x4 array</a> (Advent Calendar Contest 2022 (2022-12-01) - J問題、diff <font color="darkgoldenrod ">3382</font>)
 
 　
-<h2 id="疎な行列演算の計算結果書き出しによる高速化">1061. 疎な行列演算の計算結果書き出しによる高速化</h2>
+<h2 id="疎な行列演算の計算結果書き出しによる高速化">1067. 疎な行列演算の計算結果書き出しによる高速化</h2>
 
 ### 難易度統計
 
@@ -37175,7 +37370,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2396">No.2396 等差二項展開</a> (yukicoder contest 399 (2023-07-28) - E問題、diff <font color="orange">2719</font>)
 
 　
-<h2 id="括弧列のワイルドカードを左右から貪欲に開き・閉じ括弧に翻訳">1062. 括弧列のワイルドカードを左右から貪欲に開き・閉じ括弧に翻訳</h2>
+<h2 id="括弧列のワイルドカードを左右から貪欲に開き・閉じ括弧に翻訳">1068. 括弧列のワイルドカードを左右から貪欲に開き・閉じ括弧に翻訳</h2>
 
 ### 難易度統計
 
@@ -37196,7 +37391,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2106">No.2106 Wild Cacco</a> (yukicoder contest 365 (2022-10-21) - D問題、diff <font color="orange">2532</font>)
 
 　
-<h2 id="ナップサック割り当て可能性判定">1063. ナップサック割り当て可能性判定</h2>
+<h2 id="ナップサック割り当て可能性判定">1069. ナップサック割り当て可能性判定</h2>
 
 ### 難易度統計
 
@@ -37221,7 +37416,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2987">No.2987 Colorful University of Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - K問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="複数ナップサック割り当て可能性判定">1064. 複数ナップサック割り当て可能性判定</h2>
+<h2 id="複数ナップサック割り当て可能性判定">1070. 複数ナップサック割り当て可能性判定</h2>
 
 ### 難易度統計
 
@@ -37246,7 +37441,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2987">No.2987 Colorful University of Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - K問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="木の縮約における葉の連続削除をノードの縮約に翻訳">1065. 木の縮約における葉の連続削除をノードの縮約に翻訳</h2>
+<h2 id="木の縮約における葉の連続削除をノードの縮約に翻訳">1071. 木の縮約における葉の連続削除をノードの縮約に翻訳</h2>
 
 ### 難易度統計
 
@@ -37267,7 +37462,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3148">No.3148 Min-Cost Destruction of Parentheses</a> (yukicoder contest 467 (2025-05-16) - I問題、diff <font color="orange">2565</font>)
 
 　
-<h2 id="木の葉の削除更新">1066. 木の葉の削除更新</h2>
+<h2 id="木の葉の削除更新">1072. 木の葉の削除更新</h2>
 
 ### 難易度統計
 
@@ -37288,7 +37483,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3148">No.3148 Min-Cost Destruction of Parentheses</a> (yukicoder contest 467 (2025-05-16) - I問題、diff <font color="orange">2565</font>)
 
 　
-<h2 id="コーシー・グルサの積分公式">1067. コーシー・グルサの積分公式</h2>
+<h2 id="コーシー・グルサの積分公式">1073. コーシー・グルサの積分公式</h2>
 
 ### 難易度統計
 
@@ -37309,7 +37504,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2973">No.2973 シュニレルマン積分入門</a> (yukicoder contest 454 (2024-11-29) - E問題、diff <font color="orange">2567</font>)
 
 　
-<h2 id="木の縮約">1068. 木の縮約</h2>
+<h2 id="木の縮約">1074. 木の縮約</h2>
 
 ### 難易度統計
 
@@ -37339,7 +37534,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2595">No.2595 Parsing Challenge</a> (Advent Calendar Contest 2023 (2023-12-01) - W問題、diff <font color="darkgoldenrod ">3316</font>)
 
 　
-<h2 id="定義域の再帰的二等分による単調関数の計算">1069. 定義域の再帰的二等分による単調関数の計算</h2>
+<h2 id="定義域の再帰的二等分による単調関数の計算">1075. 定義域の再帰的二等分による単調関数の計算</h2>
 
 ### 難易度統計
 
@@ -37365,7 +37560,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2988">No.2988 Min-Plus Convolution Query</a> (Advent Calendar Contest 2024 (2024-12-01) - L問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="解法場合分けフロベニウス数に注目">1070. 解法場合分けフロベニウス数に注目</h2>
+<h2 id="解法場合分けフロベニウス数に注目">1076. 解法場合分けフロベニウス数に注目</h2>
 
 ### 難易度統計
 
@@ -37386,7 +37581,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2066">No.2066 Simple Math !</a> (yukicoder contest 359 (2022-09-02) - D問題、diff <font color="orange">2648</font>)
 
 　
-<h2 id="写像の構築">1071. 写像の構築</h2>
+<h2 id="写像の構築">1077. 写像の構築</h2>
 
 ### 難易度統計
 
@@ -37415,7 +37610,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3023">No.3023 Utility is Max?</a> (yukicoder contest 456 オムニバス (2025-02-14) - E問題、diff <font color="red">2833</font>)
 
 　
-<h2 id="リュカの定理">1072. リュカの定理</h2>
+<h2 id="リュカの定理">1078. リュカの定理</h2>
 
 ### 難易度統計
 
@@ -37440,7 +37635,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2344">No.2344 (l+r)^2</a> (yukicoder contest 392 (2023-06-09) - B問題、diff <font color="orange">2768</font>)
 
 　
-<h2 id="01列と根付き木の対応">1073. 01列と根付き木の対応</h2>
+<h2 id="01列と根付き木の対応">1079. 01列と根付き木の対応</h2>
 
 ### 難易度統計
 
@@ -37462,7 +37657,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3148">No.3148 Min-Cost Destruction of Parentheses</a> (yukicoder contest 467 (2025-05-16) - I問題、diff <font color="orange">2565</font>)
 
 　
-<h2 id="階数因数分解">1074. 階数因数分解</h2>
+<h2 id="階数因数分解">1080. 階数因数分解</h2>
 
 ### 難易度統計
 
@@ -37483,7 +37678,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2405">No.2405 Minimal Matrix Decomposition</a> (yukicoder contest 400 (2023-08-04) - G問題、diff <font color="orange">2741</font>)
 
 　
-<h2 id="suffix array">1075. suffix array</h2>
+<h2 id="suffix array">1081. suffix array</h2>
 
 ### 難易度統計
 
@@ -37504,7 +37699,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3188">No.3188 K-th Lexmin</a> (yukicoder contest 471 (2025-06-20) - F問題、diff <font color="orange">2753</font>)
 
 　
-<h2 id="彩色の構築">1076. 彩色の構築</h2>
+<h2 id="彩色の構築">1082. 彩色の構築</h2>
 
 ### 難易度統計
 
@@ -37541,7 +37736,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2987">No.2987 Colorful University of Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - K問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="三角関数計算">1077. 三角関数計算</h2>
+<h2 id="三角関数計算">1083. 三角関数計算</h2>
 
 ### 難易度統計
 
@@ -37567,7 +37762,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3404">No.3404 形式群法則</a> (Advent Calendar Contest 2025 (2025-12-01) - K問題、diff <font color="red">2813</font>)
 
 　
-<h2 id="2成分の大小のみ特定する質問による比較ソート">1078. 2成分の大小のみ特定する質問による比較ソート</h2>
+<h2 id="2成分の大小のみ特定する質問による比較ソート">1084. 2成分の大小のみ特定する質問による比較ソート</h2>
 
 ### 難易度統計
 
@@ -37588,7 +37783,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3592">No.3592 I Love LIS</a> (yukicoder contest 505 (2026-07-17) - C問題、diff <font color="red">2843</font>)
 
 　
-<h2 id="積とのGCDを剰余の積とのGCDに帰着">1079. 積とのGCDを剰余の積とのGCDに帰着</h2>
+<h2 id="積とのGCDを剰余の積とのGCDに帰着">1085. 積とのGCDを剰余の積とのGCDに帰着</h2>
 
 ### 難易度統計
 
@@ -37609,7 +37804,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3396">No.3396 ChRisTmas memory</a> (Advent Calendar Contest 2025 (2025-12-01) - C問題、diff <font color="red">2872</font>)
 
 　
-<h2 id="メモ化再帰の計算量を再帰深度で評価する考察">1080. メモ化再帰の計算量を再帰深度で評価する考察</h2>
+<h2 id="メモ化再帰の計算量を再帰深度で評価する考察">1086. メモ化再帰の計算量を再帰深度で評価する考察</h2>
 
 ### 難易度統計
 
@@ -37631,7 +37826,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2539">No.2539 スライムゲーム</a> (yukicoder contest 412 (2023-11-10) - G問題、diff <font color="red">3014</font>)
 
 　
-<h2 id="グラフ畳み込み">1081. グラフ畳み込み</h2>
+<h2 id="グラフ畳み込み">1087. グラフ畳み込み</h2>
 
 ### 難易度統計
 
@@ -37652,7 +37847,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2981">No.2981 Pack Tree into Grid</a> (Advent Calendar Contest 2024 (2024-12-01) - E問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="全単射の構築">1082. 全単射の構築</h2>
+<h2 id="全単射の構築">1088. 全単射の構築</h2>
 
 ### 難易度統計
 
@@ -37673,7 +37868,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2981">No.2981 Pack Tree into Grid</a> (Advent Calendar Contest 2024 (2024-12-01) - E問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="なもり先生グラフの最短経路長の総和計算">1083. なもり先生グラフの最短経路長の総和計算</h2>
+<h2 id="なもり先生グラフの最短経路長の総和計算">1089. なもり先生グラフの最短経路長の総和計算</h2>
 
 ### 難易度統計
 
@@ -37694,7 +37889,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2129">No.2129 Perfect Binary Tree...?</a> (yukicoder contest 368 (2022-11-18) - F問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="木の最短経路長の総和の群">1084. 木の最短経路長の総和の群</h2>
+<h2 id="木の最短経路長の総和の群">1090. 木の最短経路長の総和の群</h2>
 
 ### 難易度統計
 
@@ -37715,7 +37910,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2129">No.2129 Perfect Binary Tree...?</a> (yukicoder contest 368 (2022-11-18) - F問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="cyclic orderつき全方位木DP">1085. cyclic orderつき全方位木DP</h2>
+<h2 id="cyclic orderつき全方位木DP">1091. cyclic orderつき全方位木DP</h2>
 
 ### 難易度統計
 
@@ -37736,7 +37931,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2584">No.2584 The University of Tree</a> (Advent Calendar Contest 2023 (2023-12-01) - L問題、diff <font color="red">2960</font>)
 
 　
-<h2 id="functional completeness">1086. functional completeness</h2>
+<h2 id="functional completeness">1092. functional completeness</h2>
 
 ### 難易度統計
 
@@ -37757,7 +37952,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2540">No.2540 同値性判定</a> (yukicoder contest 412 (2023-11-10) - H問題、diff <font color="darkgoldenrod ">3217</font>)
 
 　
-<h2 id="真理値表">1087. 真理値表</h2>
+<h2 id="真理値表">1093. 真理値表</h2>
 
 ### 難易度統計
 
@@ -37778,7 +37973,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2540">No.2540 同値性判定</a> (yukicoder contest 412 (2023-11-10) - H問題、diff <font color="darkgoldenrod ">3217</font>)
 
 　
-<h2 id="リアクティブによる特定3401">1088. リアクティブによる特定3401</h2>
+<h2 id="リアクティブによる特定3401">1094. リアクティブによる特定3401</h2>
 
 ### 難易度統計
 
@@ -37799,7 +37994,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3400">No.3400 Nana's Plus Permutation Game (7 + 7) ÷ 7</a> (Advent Calendar Contest 2025 (2025-12-01) - G問題、diff <font color="darkgoldenrod ">3296</font>)
 
 　
-<h2 id="最短完全二部マッチング計算">1089. 最短完全二部マッチング計算</h2>
+<h2 id="最短完全二部マッチング計算">1095. 最短完全二部マッチング計算</h2>
 
 ### 難易度統計
 
@@ -37820,7 +38015,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2114">No.2114 01 Matching</a> (yukicoder contest 366 (2022-10-28) - F問題、diff <font color="darkgoldenrod ">3384</font>)
 
 　
-<h2 id="フーリエ・モツキン消去法">1090. フーリエ・モツキン消去法</h2>
+<h2 id="フーリエ・モツキン消去法">1096. フーリエ・モツキン消去法</h2>
 
 ### 難易度統計
 
@@ -37841,7 +38036,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3582">No.3582 部分和不等式</a> (yukicoder contest 503 (2026-07-03) - G問題、diffデータなし)
 
 　
-<h2 id="限量子除去">1091. 限量子除去</h2>
+<h2 id="限量子除去">1097. 限量子除去</h2>
 
 ### 難易度統計
 
@@ -37862,7 +38057,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3582">No.3582 部分和不等式</a> (yukicoder contest 503 (2026-07-03) - G問題、diffデータなし)
 
 　
-<h2 id="変数消去による次元削減">1092. 変数消去による次元削減</h2>
+<h2 id="変数消去による次元削減">1098. 変数消去による次元削減</h2>
 
 ### 難易度統計
 
@@ -37883,7 +38078,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3582">No.3582 部分和不等式</a> (yukicoder contest 503 (2026-07-03) - G問題、diffデータなし)
 
 　
-<h2 id="自由加群と平方分割によるメモリ削減">1093. 自由加群と平方分割によるメモリ削減</h2>
+<h2 id="自由加群と平方分割によるメモリ削減">1099. 自由加群と平方分割によるメモリ削減</h2>
 
 ### 難易度統計
 
@@ -37904,7 +38099,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3239">No.3239 Omnibus</a> (yukicoder contest 478 (2025-08-15) - H問題、diffデータなし)
 
 　
-<h2 id="動的セグメント木">1094. 動的セグメント木</h2>
+<h2 id="動的セグメント木">1100. 動的セグメント木</h2>
 
 ### 難易度統計
 
@@ -37925,7 +38120,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3239">No.3239 Omnibus</a> (yukicoder contest 478 (2025-08-15) - H問題、diffデータなし)
 
 　
-<h2 id="動的フェニック木">1095. 動的フェニック木</h2>
+<h2 id="動的フェニック木">1101. 動的フェニック木</h2>
 
 ### 難易度統計
 
@@ -37946,7 +38141,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3239">No.3239 Omnibus</a> (yukicoder contest 478 (2025-08-15) - H問題、diffデータなし)
 
 　
-<h2 id="平衡二分探索木">1096. 平衡二分探索木</h2>
+<h2 id="平衡二分探索木">1102. 平衡二分探索木</h2>
 
 ### 難易度統計
 
@@ -37967,7 +38162,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3239">No.3239 Omnibus</a> (yukicoder contest 478 (2025-08-15) - H問題、diffデータなし)
 
 　
-<h2 id="連想配列の区間和取得">1097. 連想配列の区間和取得</h2>
+<h2 id="連想配列の区間和取得">1103. 連想配列の区間和取得</h2>
 
 ### 難易度統計
 
@@ -37988,7 +38183,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3239">No.3239 Omnibus</a> (yukicoder contest 478 (2025-08-15) - H問題、diffデータなし)
 
 　
-<h2 id="総和の指定された部分列数え上げ">1098. 総和の指定された部分列数え上げ</h2>
+<h2 id="総和の指定された部分列数え上げ">1104. 総和の指定された部分列数え上げ</h2>
 
 ### 難易度統計
 
@@ -38017,7 +38212,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2062">No.2062 Sum of Subset mod 999630629</a> (yukicoder contest 358 (2022-08-26) - G問題、diff <font color="orange">2553</font>)
 
 　
-<h2 id="Polynomial Taylor shift">1099. Polynomial Taylor shift</h2>
+<h2 id="Polynomial Taylor shift">1105. Polynomial Taylor shift</h2>
 
 ### 難易度統計
 
@@ -38046,7 +38241,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2583">No.2583 Differential Equation (Enhanced version)</a> (Advent Calendar Contest 2023 (2023-12-01) - K問題、diff <font color="darkgoldenrod ">3316</font>)
 
 　
-<h2 id="約数メビウス変換">1100. 約数メビウス変換</h2>
+<h2 id="約数メビウス変換">1106. 約数メビウス変換</h2>
 
 ### 難易度統計
 
@@ -38074,7 +38269,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3414">No.3414 Aperiodic Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - U問題、diff <font color="orange">2658</font>)
 
 　
-<h2 id="階数計算">1101. 階数計算</h2>
+<h2 id="階数計算">1107. 階数計算</h2>
 
 ### 難易度統計
 
@@ -38114,7 +38309,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2985">No.2985 May Count Induced C4 Subgraphs</a> (Advent Calendar Contest 2024 (2024-12-01) - I問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="行列の簡約階段化">1102. 行列の簡約階段化</h2>
+<h2 id="行列の簡約階段化">1108. 行列の簡約階段化</h2>
 
 ### 難易度統計
 
@@ -38154,7 +38349,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2985">No.2985 May Count Induced C4 Subgraphs</a> (Advent Calendar Contest 2024 (2024-12-01) - I問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="約数ゼータ変換">1103. 約数ゼータ変換</h2>
+<h2 id="約数ゼータ変換">1109. 約数ゼータ変換</h2>
 
 ### 難易度統計
 
@@ -38180,7 +38375,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2578">No.2578 Jewelry Store</a> (Advent Calendar Contest 2023 (2023-12-01) - F問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="約数包除原理">1104. 約数包除原理</h2>
+<h2 id="約数包除原理">1110. 約数包除原理</h2>
 
 ### 難易度統計
 
@@ -38209,7 +38404,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3414">No.3414 Aperiodic Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - U問題、diff <font color="orange">2658</font>)
 
 　
-<h2 id="ゲルファント変換">1105. ゲルファント変換</h2>
+<h2 id="ゲルファント変換">1111. ゲルファント変換</h2>
 
 ### 難易度統計
 
@@ -38283,7 +38478,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2166">No.2166 Paint and Fill</a> (Advent Calendar Contest 2022 (2022-12-01) - S問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="掃き出し法">1106. 掃き出し法</h2>
+<h2 id="掃き出し法">1112. 掃き出し法</h2>
 
 ### 難易度統計
 
@@ -38331,7 +38526,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2589">No.2589 Prepare Integers</a> (Advent Calendar Contest 2023 (2023-12-01) - Q問題、diff <font color="darkgoldenrod ">3503</font>)
 
 　
-<h2 id="畳み込み">1107. 畳み込み</h2>
+<h2 id="畳み込み">1113. 畳み込み</h2>
 
 ### 難易度統計
 
@@ -38406,7 +38601,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2166">No.2166 Paint and Fill</a> (Advent Calendar Contest 2022 (2022-12-01) - S問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="行列の階段化">1108. 行列の階段化</h2>
+<h2 id="行列の階段化">1114. 行列の階段化</h2>
 
 ### 難易度統計
 
@@ -38446,7 +38641,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2589">No.2589 Prepare Integers</a> (Advent Calendar Contest 2023 (2023-12-01) - Q問題、diff <font color="darkgoldenrod ">3503</font>)
 
 　
-<h2 id="バケット分割による分割統治">1109. バケット分割による分割統治</h2>
+<h2 id="バケット分割による分割統治">1115. バケット分割による分割統治</h2>
 
 ### 難易度統計
 
@@ -38483,7 +38678,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2166">No.2166 Paint and Fill</a> (Advent Calendar Contest 2022 (2022-12-01) - S問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="有向辺反転">1110. 有向辺反転</h2>
+<h2 id="有向辺反転">1116. 有向辺反転</h2>
 
 ### 難易度統計
 
@@ -38508,7 +38703,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2160">No.2160 みたりのDominator</a> (Advent Calendar Contest 2022 (2022-12-01) - K問題、diff <font color="darkgoldenrod ">3382</font>)
 
 　
-<h2 id="指数と対数による冪乗・総乗計算">1111. 指数と対数による冪乗・総乗計算</h2>
+<h2 id="指数と対数による冪乗・総乗計算">1117. 指数と対数による冪乗・総乗計算</h2>
 
 ### 難易度統計
 
@@ -38539,7 +38734,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2062">No.2062 Sum of Subset mod 999630629</a> (yukicoder contest 358 (2022-08-26) - G問題、diff <font color="orange">2553</font>)
 
 　
-<h2 id="次元計算">1112. 次元計算</h2>
+<h2 id="次元計算">1118. 次元計算</h2>
 
 ### 難易度統計
 
@@ -38570,7 +38765,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3034">No.3034 コーエン-マコーレー抽象単体複体</a> (yukicoder contest 457 (2025-02-21) - H問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="monotone minima">1113. monotone minima</h2>
+<h2 id="monotone minima">1119. monotone minima</h2>
 
 ### 難易度統計
 
@@ -38595,7 +38790,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2988">No.2988 Min-Plus Convolution Query</a> (Advent Calendar Contest 2024 (2024-12-01) - L問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="２変数関数の１変数を固定した最大・最小値計算">1114. ２変数関数の１変数を固定した最大・最小値計算</h2>
+<h2 id="２変数関数の１変数を固定した最大・最小値計算">1120. ２変数関数の１変数を固定した最大・最小値計算</h2>
 
 ### 難易度統計
 
@@ -38620,7 +38815,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2988">No.2988 Min-Plus Convolution Query</a> (Advent Calendar Contest 2024 (2024-12-01) - L問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="floor_sum再帰">1115. floor_sum再帰</h2>
+<h2 id="floor_sum再帰">1121. floor_sum再帰</h2>
 
 ### 難易度統計
 
@@ -38654,7 +38849,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2996">No.2996 Floor Sum</a> (Advent Calendar Contest 2024 (2024-12-01) - T問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="最短二部マッチング計算">1116. 最短二部マッチング計算</h2>
+<h2 id="最短二部マッチング計算">1122. 最短二部マッチング計算</h2>
 
 ### 難易度統計
 
@@ -38679,7 +38874,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3583">No.3583 二部マッチング最適化</a> (yukicoder contest 503 (2026-07-03) - H問題、diff <font color="yellowgreen">2362</font>)
 
 　
-<h2 id="配列の成分のシフトを添え字のシフトに翻訳">1117. 配列の成分のシフトを添え字のシフトに翻訳</h2>
+<h2 id="配列の成分のシフトを添え字のシフトに翻訳">1123. 配列の成分のシフトを添え字のシフトに翻訳</h2>
 
 ### 難易度統計
 
@@ -38704,7 +38899,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3583">No.3583 二部マッチング最適化</a> (yukicoder contest 503 (2026-07-03) - H問題、diff <font color="yellowgreen">2362</font>)
 
 　
-<h2 id="等差数列の商のfloorを用いたモノイド演算計算">1118. 等差数列の商のfloorを用いたモノイド演算計算</h2>
+<h2 id="等差数列の商のfloorを用いたモノイド演算計算">1124. 等差数列の商のfloorを用いたモノイド演算計算</h2>
 
 ### 難易度統計
 
@@ -38729,7 +38924,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3398">No.3398 Accuracy of Integer Division Approximate Function 2</a> (Advent Calendar Contest 2025 (2025-12-01) - E問題、diff <font color="darkgoldenrod ">3477</font>)
 
 　
-<h2 id="等差数列の商のfloorを用いた最大値・最小値計算">1119. 等差数列の商のfloorを用いた最大値・最小値計算</h2>
+<h2 id="等差数列の商のfloorを用いた最大値・最小値計算">1125. 等差数列の商のfloorを用いた最大値・最小値計算</h2>
 
 ### 難易度統計
 
@@ -38754,7 +38949,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3398">No.3398 Accuracy of Integer Division Approximate Function 2</a> (Advent Calendar Contest 2025 (2025-12-01) - E問題、diff <font color="darkgoldenrod ">3477</font>)
 
 　
-<h2 id="非結合的マグマ演算に関する区間更新">1120. 非結合的マグマ演算に関する区間更新</h2>
+<h2 id="非結合的マグマ演算に関する区間更新">1126. 非結合的マグマ演算に関する区間更新</h2>
 
 ### 難易度統計
 
@@ -38779,7 +38974,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3524">No.3524 二進範囲更新範囲和取得</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - G問題、diffデータなし)
 
 　
-<h2 id="非結合的マグマ演算を自己写像に翻訳">1121. 非結合的マグマ演算を自己写像に翻訳</h2>
+<h2 id="非結合的マグマ演算を自己写像に翻訳">1127. 非結合的マグマ演算を自己写像に翻訳</h2>
 
 ### 難易度統計
 
@@ -38804,7 +38999,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3524">No.3524 二進範囲更新範囲和取得</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - G問題、diffデータなし)
 
 　
-<h2 id="次元定理">1122. 次元定理</h2>
+<h2 id="次元定理">1128. 次元定理</h2>
 
 ### 難易度統計
 
@@ -38831,7 +39026,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3034">No.3034 コーエン-マコーレー抽象単体複体</a> (yukicoder contest 457 (2025-02-21) - H問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="高速フーリエ変換">1123. 高速フーリエ変換</h2>
+<h2 id="高速フーリエ変換">1129. 高速フーリエ変換</h2>
 
 ### 難易度統計
 
@@ -38888,7 +39083,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2166">No.2166 Paint and Fill</a> (Advent Calendar Contest 2022 (2022-12-01) - S問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="疎な多項式の畳み込み">1124. 疎な多項式の畳み込み</h2>
+<h2 id="疎な多項式の畳み込み">1130. 疎な多項式の畳み込み</h2>
 
 ### 難易度統計
 
@@ -38917,7 +39112,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2062">No.2062 Sum of Subset mod 999630629</a> (yukicoder contest 358 (2022-08-26) - G問題、diff <font color="orange">2553</font>)
 
 　
-<h2 id="データ構造をマージする一般的なテク">1125. データ構造をマージする一般的なテク</h2>
+<h2 id="データ構造をマージする一般的なテク">1131. データ構造をマージする一般的なテク</h2>
 
 ### 難易度統計
 
@@ -38962,7 +39157,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2166">No.2166 Paint and Fill</a> (Advent Calendar Contest 2022 (2022-12-01) - S問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="半標準ヤングタブローに翻訳">1126. 半標準ヤングタブローに翻訳</h2>
+<h2 id="半標準ヤングタブローに翻訳">1132. 半標準ヤングタブローに翻訳</h2>
 
 ### 難易度統計
 
@@ -38987,7 +39182,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2556">No.2556 Increasing Matrix</a> (Advent Calendar Contest 2023 (2023-12-01) - B問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="XOR畳み込み">1127. XOR畳み込み</h2>
+<h2 id="XOR畳み込み">1133. XOR畳み込み</h2>
 
 ### 難易度統計
 
@@ -39012,7 +39207,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2990">No.2990 Interval XOR</a> (Advent Calendar Contest 2024 (2024-12-01) - N問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="最小多項式計算">1128. 最小多項式計算</h2>
+<h2 id="最小多項式計算">1134. 最小多項式計算</h2>
 
 ### 難易度統計
 
@@ -39033,7 +39228,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3231">No.3231 2×2行列相似判定 ～hard～</a> (yukicoder contest 477 線形代数コンテスト (2025-08-08) - H問題、diff <font color="orange">2582</font>)
 
 　
-<h2 id="単因子論">1129. 単因子論</h2>
+<h2 id="単因子論">1135. 単因子論</h2>
 
 ### 難易度統計
 
@@ -39054,7 +39249,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3231">No.3231 2×2行列相似判定 ～hard～</a> (yukicoder contest 477 線形代数コンテスト (2025-08-08) - H問題、diff <font color="orange">2582</font>)
 
 　
-<h2 id="01列とヤング図形の対応">1130. 01列とヤング図形の対応</h2>
+<h2 id="01列とヤング図形の対応">1136. 01列とヤング図形の対応</h2>
 
 ### 難易度統計
 
@@ -39079,7 +39274,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2149">No.2149 Vanitas Vanitatum</a> (Advent Calendar Contest 2022 (2022-12-01) - F問題、diff <font color="red">3086</font>)
 
 　
-<h2 id="01列と単調増加列・分割の対応">1131. 01列と単調増加列・分割の対応</h2>
+<h2 id="01列と単調増加列・分割の対応">1137. 01列と単調増加列・分割の対応</h2>
 
 ### 難易度統計
 
@@ -39104,7 +39299,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2149">No.2149 Vanitas Vanitatum</a> (Advent Calendar Contest 2022 (2022-12-01) - F問題、diff <font color="red">3086</font>)
 
 　
-<h2 id="冪乗との最大公約数の収束">1132. 冪乗との最大公約数の収束</h2>
+<h2 id="冪乗との最大公約数の収束">1138. 冪乗との最大公約数の収束</h2>
 
 ### 難易度統計
 
@@ -39129,7 +39324,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="離散対数問題">1133. 離散対数問題</h2>
+<h2 id="離散対数問題">1139. 離散対数問題</h2>
 
 ### 難易度統計
 
@@ -39150,7 +39345,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3170">No.3170 [Cherry 7th Tune KY] Even if you could say "See you ..."</a> (yukicoder contest 468 Desire for Approval ~Ash blown by the draft leads to the door to a new beginning~ (2025-05-30) - H問題、diff <font color="orange">2620</font>)
 
 　
-<h2 id="数列の冪乗和計算">1134. 数列の冪乗和計算</h2>
+<h2 id="数列の冪乗和計算">1140. 数列の冪乗和計算</h2>
 
 ### 難易度統計
 
@@ -39171,7 +39366,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3414">No.3414 Aperiodic Sequence</a> (Advent Calendar Contest 2025 (2025-12-01) - U問題、diff <font color="orange">2658</font>)
 
 　
-<h2 id="グランスキーの定理">1135. グランスキーの定理</h2>
+<h2 id="グランスキーの定理">1141. グランスキーの定理</h2>
 
 ### 難易度統計
 
@@ -39192,7 +39387,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2917">No.2917 二重木</a> (yukicoder contest 449 (2024-10-04) - H問題、diff <font color="orange">2660</font>)
 
 　
-<h2 id="ケーリーの公式">1136. ケーリーの公式</h2>
+<h2 id="ケーリーの公式">1142. ケーリーの公式</h2>
 
 ### 難易度統計
 
@@ -39213,7 +39408,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2917">No.2917 二重木</a> (yukicoder contest 449 (2024-10-04) - H問題、diff <font color="orange">2660</font>)
 
 　
-<h2 id="ラグランジュ・ビューアマンの公式">1137. ラグランジュ・ビューアマンの公式</h2>
+<h2 id="ラグランジュ・ビューアマンの公式">1143. ラグランジュ・ビューアマンの公式</h2>
 
 ### 難易度統計
 
@@ -39234,7 +39429,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2917">No.2917 二重木</a> (yukicoder contest 449 (2024-10-04) - H問題、diff <font color="orange">2660</font>)
 
 　
-<h2 id="ラグランジュの反転公式">1138. ラグランジュの反転公式</h2>
+<h2 id="ラグランジュの反転公式">1144. ラグランジュの反転公式</h2>
 
 ### 難易度統計
 
@@ -39255,7 +39450,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2917">No.2917 二重木</a> (yukicoder contest 449 (2024-10-04) - H問題、diff <font color="orange">2660</font>)
 
 　
-<h2 id="ランベルトの$W$関数">1139. ランベルトの$W$関数</h2>
+<h2 id="ランベルトの$W$関数">1145. ランベルトの$W$関数</h2>
 
 ### 難易度統計
 
@@ -39276,7 +39471,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2917">No.2917 二重木</a> (yukicoder contest 449 (2024-10-04) - H問題、diff <font color="orange">2660</font>)
 
 　
-<h2 id="形式冪級数の逆関数計算">1140. 形式冪級数の逆関数計算</h2>
+<h2 id="形式冪級数の逆関数計算">1146. 形式冪級数の逆関数計算</h2>
 
 ### 難易度統計
 
@@ -39297,7 +39492,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2917">No.2917 二重木</a> (yukicoder contest 449 (2024-10-04) - H問題、diff <font color="orange">2660</font>)
 
 　
-<h2 id="組合せ論的種">1141. 組合せ論的種</h2>
+<h2 id="組合せ論的種">1147. 組合せ論的種</h2>
 
 ### 難易度統計
 
@@ -39318,7 +39513,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2917">No.2917 二重木</a> (yukicoder contest 449 (2024-10-04) - H問題、diff <font color="orange">2660</font>)
 
 　
-<h2 id="Toeplitz行列">1142. Toeplitz行列</h2>
+<h2 id="Toeplitz行列">1148. Toeplitz行列</h2>
 
 ### 難易度統計
 
@@ -39339,7 +39534,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2396">No.2396 等差二項展開</a> (yukicoder contest 399 (2023-07-28) - E問題、diff <font color="orange">2719</font>)
 
 　
-<h2 id="ブレント・キュングの合成アルゴリズム">1143. ブレント・キュングの合成アルゴリズム</h2>
+<h2 id="ブレント・キュングの合成アルゴリズム">1149. ブレント・キュングの合成アルゴリズム</h2>
 
 ### 難易度統計
 
@@ -39361,7 +39556,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3404">No.3404 形式群法則</a> (Advent Calendar Contest 2025 (2025-12-01) - K問題、diff <font color="red">2813</font>)
 
 　
-<h2 id="カーマイケル関数">1144. カーマイケル関数</h2>
+<h2 id="カーマイケル関数">1150. カーマイケル関数</h2>
 
 ### 難易度統計
 
@@ -39382,7 +39577,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2193">No.2193 メガの下１桁</a> (yukicoder contest 373 (2023-01-13) - J問題、diff <font color="orange">2749</font>)
 
 　
-<h2 id="冪乗タワー計算">1145. 冪乗タワー計算</h2>
+<h2 id="冪乗タワー計算">1151. 冪乗タワー計算</h2>
 
 ### 難易度統計
 
@@ -39403,7 +39598,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2193">No.2193 メガの下１桁</a> (yukicoder contest 373 (2023-01-13) - J問題、diff <font color="orange">2749</font>)
 
 　
-<h2 id="操作ごとに倍化する量を用いた計算量評価">1146. 操作ごとに倍化する量を用いた計算量評価</h2>
+<h2 id="操作ごとに倍化する量を用いた計算量評価">1152. 操作ごとに倍化する量を用いた計算量評価</h2>
 
 ### 難易度統計
 
@@ -39447,7 +39642,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2166">No.2166 Paint and Fill</a> (Advent Calendar Contest 2022 (2022-12-01) - S問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="ホモロジー計算">1147. ホモロジー計算</h2>
+<h2 id="ホモロジー計算">1153. ホモロジー計算</h2>
 
 ### 難易度統計
 
@@ -39470,7 +39665,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3034">No.3034 コーエン-マコーレー抽象単体複体</a> (yukicoder contest 457 (2025-02-21) - H問題、diff <font color="red">2892</font>)
 
 　
-<h2 id="ジョルダン標準形">1148. ジョルダン標準形</h2>
+<h2 id="ジョルダン標準形">1154. ジョルダン標準形</h2>
 
 ### 難易度統計
 
@@ -39493,7 +39688,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3231">No.3231 2×2行列相似判定 ～hard～</a> (yukicoder contest 477 線形代数コンテスト (2025-08-08) - H問題、diff <font color="orange">2582</font>)
 
 　
-<h2 id="トレースに注目">1149. トレースに注目</h2>
+<h2 id="トレースに注目">1155. トレースに注目</h2>
 
 ### 難易度統計
 
@@ -39516,7 +39711,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3231">No.3231 2×2行列相似判定 ～hard～</a> (yukicoder contest 477 線形代数コンテスト (2025-08-08) - H問題、diff <font color="orange">2582</font>)
 
 　
-<h2 id="汎関数計算">1150. 汎関数計算</h2>
+<h2 id="汎関数計算">1156. 汎関数計算</h2>
 
 ### 難易度統計
 
@@ -39538,7 +39733,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3170">No.3170 [Cherry 7th Tune KY] Even if you could say "See you ..."</a> (yukicoder contest 468 Desire for Approval ~Ash blown by the draft leads to the door to a new beginning~ (2025-05-30) - H問題、diff <font color="orange">2620</font>)
 
 　
-<h2 id="ピタゴラス数数え上げ">1151. ピタゴラス数数え上げ</h2>
+<h2 id="ピタゴラス数数え上げ">1157. ピタゴラス数数え上げ</h2>
 
 ### 難易度統計
 
@@ -39559,7 +39754,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2979">No.2979 直角三角形の個数</a> (Advent Calendar Contest 2024 (2024-12-01) - C問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="解法場合分け凸集合の格子点数え上げ">1152. 解法場合分け凸集合の格子点数え上げ</h2>
+<h2 id="解法場合分け凸集合の格子点数え上げ">1158. 解法場合分け凸集合の格子点数え上げ</h2>
 
 ### 難易度統計
 
@@ -39580,7 +39775,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2979">No.2979 直角三角形の個数</a> (Advent Calendar Contest 2024 (2024-12-01) - C問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="奇数条件を緩和して$2$冪で包除">1153. 奇数条件を緩和して$2$冪で包除</h2>
+<h2 id="奇数条件を緩和して$2$冪で包除">1159. 奇数条件を緩和して$2$冪で包除</h2>
 
 ### 難易度統計
 
@@ -39601,7 +39796,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2979">No.2979 直角三角形の個数</a> (Advent Calendar Contest 2024 (2024-12-01) - C問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="原始ピタゴラス数木">1154. 原始ピタゴラス数木</h2>
+<h2 id="原始ピタゴラス数木">1160. 原始ピタゴラス数木</h2>
 
 ### 難易度統計
 
@@ -39622,7 +39817,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2979">No.2979 直角三角形の個数</a> (Advent Calendar Contest 2024 (2024-12-01) - C問題、diff <font color="red">2885</font>)
 
 　
-<h2 id="合成関数の微分法">1155. 合成関数の微分法</h2>
+<h2 id="合成関数の微分法">1161. 合成関数の微分法</h2>
 
 ### 難易度統計
 
@@ -39643,7 +39838,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2976">No.2976 高階多点評価</a> (yukicoder contest 454 (2024-11-29) - H問題、diff <font color="red">3030</font>)
 
 　
-<h2 id="第二種チェビシェフ多項式">1156. 第二種チェビシェフ多項式</h2>
+<h2 id="第二種チェビシェフ多項式">1162. 第二種チェビシェフ多項式</h2>
 
 ### 難易度統計
 
@@ -39664,7 +39859,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2976">No.2976 高階多点評価</a> (yukicoder contest 454 (2024-11-29) - H問題、diff <font color="red">3030</font>)
 
 　
-<h2 id="部分分数分解">1157. 部分分数分解</h2>
+<h2 id="部分分数分解">1163. 部分分数分解</h2>
 
 ### 難易度統計
 
@@ -39685,7 +39880,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2976">No.2976 高階多点評価</a> (yukicoder contest 454 (2024-11-29) - H問題、diff <font color="red">3030</font>)
 
 　
-<h2 id="順序数に翻訳">1158. 順序数に翻訳</h2>
+<h2 id="順序数に翻訳">1164. 順序数に翻訳</h2>
 
 ### 難易度統計
 
@@ -39716,7 +39911,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2398">No.2398 ヒドラ崩し</a> (yukicoder contest 399 (2023-07-28) - G問題、diff <font color="red">3178</font>)
 
 　
-<h2 id="シュミットの直交化法">1159. シュミットの直交化法</h2>
+<h2 id="シュミットの直交化法">1165. シュミットの直交化法</h2>
 
 ### 難易度統計
 
@@ -39737,7 +39932,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2447">No.2447 行列累乗根</a> (yukicoder contest 402 (2023-08-25) - G問題、diff <font color="red">3053</font>)
 
 　
-<h2 id="対角化">1160. 対角化</h2>
+<h2 id="対角化">1166. 対角化</h2>
 
 ### 難易度統計
 
@@ -39758,7 +39953,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2447">No.2447 行列累乗根</a> (yukicoder contest 402 (2023-08-25) - G問題、diff <font color="red">3053</font>)
 
 　
-<h2 id="立方根計算">1161. 立方根計算</h2>
+<h2 id="立方根計算">1167. 立方根計算</h2>
 
 ### 難易度統計
 
@@ -39779,7 +39974,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2447">No.2447 行列累乗根</a> (yukicoder contest 402 (2023-08-25) - G問題、diff <font color="red">3053</font>)
 
 　
-<h2 id="山登り法">1162. 山登り法</h2>
+<h2 id="山登り法">1168. 山登り法</h2>
 
 ### 難易度統計
 
@@ -39804,7 +39999,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2987">No.2987 Colorful University of Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - K問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="汎関数計算動的mod">1163. 汎関数計算動的mod</h2>
+<h2 id="汎関数計算動的mod">1169. 汎関数計算動的mod</h2>
 
 ### 難易度統計
 
@@ -39825,7 +40020,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2448">No.2448 一次変換と面積</a> (yukicoder contest 402 (2023-08-25) - H問題、diff <font color="red">3185</font>)
 
 　
-<h2 id="全域有向木計算">1164. 全域有向木計算</h2>
+<h2 id="全域有向木計算">1170. 全域有向木計算</h2>
 
 ### 難易度統計
 
@@ -39846,7 +40041,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2998">No.2998 Rainbow Christmas Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - V問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="虹色全域木計算">1165. 虹色全域木計算</h2>
+<h2 id="虹色全域木計算">1171. 虹色全域木計算</h2>
 
 ### 難易度統計
 
@@ -39867,7 +40062,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2998">No.2998 Rainbow Christmas Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - V問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="ポリアの壺">1166. ポリアの壺</h2>
+<h2 id="ポリアの壺">1172. ポリアの壺</h2>
 
 ### 難易度統計
 
@@ -39888,7 +40083,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3439">No.3439 [Cherry 8th Tune] どの頂点にいた頃に戻りたいのか?</a> (yukicoder contest 491 Go on Back!! (2026-01-23) - G問題、diffデータなし)
 
 　
-<h2 id="区間アフィン変換更新">1167. 区間アフィン変換更新</h2>
+<h2 id="区間アフィン変換更新">1173. 区間アフィン変換更新</h2>
 
 ### 難易度統計
 
@@ -39909,7 +40104,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3439">No.3439 [Cherry 8th Tune] どの頂点にいた頃に戻りたいのか?</a> (yukicoder contest 491 Go on Back!! (2026-01-23) - G問題、diffデータなし)
 
 　
-<h2 id="区間文字反転更新">1168. 区間文字反転更新</h2>
+<h2 id="区間文字反転更新">1174. 区間文字反転更新</h2>
 
 ### 難易度統計
 
@@ -39930,7 +40125,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3439">No.3439 [Cherry 8th Tune] どの頂点にいた頃に戻りたいのか?</a> (yukicoder contest 491 Go on Back!! (2026-01-23) - G問題、diffデータなし)
 
 　
-<h2 id="動的遅延セグメント木">1169. 動的遅延セグメント木</h2>
+<h2 id="動的遅延セグメント木">1175. 動的遅延セグメント木</h2>
 
 ### 難易度統計
 
@@ -39951,7 +40146,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3524">No.3524 二進範囲更新範囲和取得</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - G問題、diffデータなし)
 
 　
-<h2 id="演算の反復の分割統治">1170. 演算の反復の分割統治</h2>
+<h2 id="演算の反復の分割統治">1176. 演算の反復の分割統治</h2>
 
 ### 難易度統計
 
@@ -39990,7 +40185,32 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2166">No.2166 Paint and Fill</a> (Advent Calendar Contest 2022 (2022-12-01) - S問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="Bostan-Mori法">1171. Bostan-Mori法</h2>
+<h2 id="連立一次方程式の解の数え上げに関する桁DP">1177. 連立一次方程式の解の数え上げに関する桁DP</h2>
+
+### 難易度統計
+
+「連立一次方程式の解の数え上げに関する桁DP」を主たる解法に含む問題の難易度統計（コンテスト平均レベル／コンテスト平均difficulty）です。
+- 全体: ★4.2／diff <font color="darkgoldenrod ">3382</font>
+- 2026年: ★4／diffデータなし
+- 2025年: ★データなし／diffデータなし
+- 2024年: ★データなし／diffデータなし
+- 2023年: ★データなし／diffデータなし
+- 2022年: ★4.5／diff <font color="darkgoldenrod ">3382</font>
+
+### レベル別問題一覧
+
+「連立一次方程式の解の数え上げに関する桁DP」を主たる解法に含む問題のレベルごとの一覧です。
+
+##### ★★★★
+
+- <a href="https://yukicoder.me/problems/no/3884">No.3884 連立部分和充足問題</a> (Advent Calendar Contest 2026 (2026-12-01) - Q問題、diffデータなし)
+
+##### ★★★★☆
+
+- <a href="https://yukicoder.me/problems/no/2159">No.2159 Filling 4x4 array</a> (Advent Calendar Contest 2022 (2022-12-01) - J問題、diff <font color="darkgoldenrod ">3382</font>)
+
+　
+<h2 id="Bostan-Mori法">1178. Bostan-Mori法</h2>
 
 ### 難易度統計
 
@@ -40016,7 +40236,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2579">No.2579 Dice Sum Infinity (制約変更版)</a> (Advent Calendar Contest 2023 (2023-12-01) - G問題、diff <font color="red">3196</font>)
 
 　
-<h2 id="重軽分解">1172. 重軽分解</h2>
+<h2 id="重軽分解">1179. 重軽分解</h2>
 
 ### 難易度統計
 
@@ -40042,7 +40262,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2595">No.2595 Parsing Challenge</a> (Advent Calendar Contest 2023 (2023-12-01) - W問題、diff <font color="darkgoldenrod ">3316</font>)
 
 　
-<h2 id="巡回畳み込み">1173. 巡回畳み込み</h2>
+<h2 id="巡回畳み込み">1180. 巡回畳み込み</h2>
 
 ### 難易度統計
 
@@ -40067,7 +40287,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2579">No.2579 Dice Sum Infinity (制約変更版)</a> (Advent Calendar Contest 2023 (2023-12-01) - G問題、diff <font color="red">3196</font>)
 
 　
-<h2 id="COMPLETE法">1174. COMPLETE法</h2>
+<h2 id="COMPLETE法">1181. COMPLETE法</h2>
 
 ### 難易度統計
 
@@ -40088,7 +40308,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2985">No.2985 May Count Induced C4 Subgraphs</a> (Advent Calendar Contest 2024 (2024-12-01) - I問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="SMAWKアルゴリズム">1175. SMAWKアルゴリズム</h2>
+<h2 id="SMAWKアルゴリズム">1182. SMAWKアルゴリズム</h2>
 
 ### 難易度統計
 
@@ -40109,7 +40329,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2988">No.2988 Min-Plus Convolution Query</a> (Advent Calendar Contest 2024 (2024-12-01) - L問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="monge性">1176. monge性</h2>
+<h2 id="monge性">1183. monge性</h2>
 
 ### 難易度統計
 
@@ -40130,7 +40350,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2988">No.2988 Min-Plus Convolution Query</a> (Advent Calendar Contest 2024 (2024-12-01) - L問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="totally monotonic性">1177. totally monotonic性</h2>
+<h2 id="totally monotonic性">1184. totally monotonic性</h2>
 
 ### 難易度統計
 
@@ -40151,7 +40371,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2988">No.2988 Min-Plus Convolution Query</a> (Advent Calendar Contest 2024 (2024-12-01) - L問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="部分グラフ数え上げ">1178. 部分グラフ数え上げ</h2>
+<h2 id="部分グラフ数え上げ">1185. 部分グラフ数え上げ</h2>
 
 ### 難易度統計
 
@@ -40172,7 +40392,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2985">No.2985 May Count Induced C4 Subgraphs</a> (Advent Calendar Contest 2024 (2024-12-01) - I問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="誘導部分グラフ数え上げ">1179. 誘導部分グラフ数え上げ</h2>
+<h2 id="誘導部分グラフ数え上げ">1186. 誘導部分グラフ数え上げ</h2>
 
 ### 難易度統計
 
@@ -40193,7 +40413,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2985">No.2985 May Count Induced C4 Subgraphs</a> (Advent Calendar Contest 2024 (2024-12-01) - I問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="誘導部分グラフ数え上げを部分グラフ数え上げに帰着">1180. 誘導部分グラフ数え上げを部分グラフ数え上げに帰着</h2>
+<h2 id="誘導部分グラフ数え上げを部分グラフ数え上げに帰着">1187. 誘導部分グラフ数え上げを部分グラフ数え上げに帰着</h2>
 
 ### 難易度統計
 
@@ -40214,7 +40434,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2985">No.2985 May Count Induced C4 Subgraphs</a> (Advent Calendar Contest 2024 (2024-12-01) - I問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="高階微分計算">1181. 高階微分計算</h2>
+<h2 id="高階微分計算">1188. 高階微分計算</h2>
 
 ### 難易度統計
 
@@ -40239,7 +40459,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2583">No.2583 Differential Equation (Enhanced version)</a> (Advent Calendar Contest 2023 (2023-12-01) - K問題、diff <font color="darkgoldenrod ">3316</font>)
 
 　
-<h2 id="カントール標準形">1182. カントール標準形</h2>
+<h2 id="カントール標準形">1189. カントール標準形</h2>
 
 ### 難易度統計
 
@@ -40264,7 +40484,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2398">No.2398 ヒドラ崩し</a> (yukicoder contest 399 (2023-07-28) - G問題、diff <font color="red">3178</font>)
 
 　
-<h2 id="ファウルハーバーの公式">1183. ファウルハーバーの公式</h2>
+<h2 id="ファウルハーバーの公式">1190. ファウルハーバーの公式</h2>
 
 ### 難易度統計
 
@@ -40286,7 +40506,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2996">No.2996 Floor Sum</a> (Advent Calendar Contest 2024 (2024-12-01) - T問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="parallel tree contraction">1184. parallel tree contraction</h2>
+<h2 id="parallel tree contraction">1191. parallel tree contraction</h2>
 
 ### 難易度統計
 
@@ -40307,7 +40527,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2595">No.2595 Parsing Challenge</a> (Advent Calendar Contest 2023 (2023-12-01) - W問題、diff <font color="darkgoldenrod ">3316</font>)
 
 　
-<h2 id="演算の適用を一次式の合成に翻訳">1185. 演算の適用を一次式の合成に翻訳</h2>
+<h2 id="演算の適用を一次式の合成に翻訳">1192. 演算の適用を一次式の合成に翻訳</h2>
 
 ### 難易度統計
 
@@ -40328,7 +40548,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2595">No.2595 Parsing Challenge</a> (Advent Calendar Contest 2023 (2023-12-01) - W問題、diff <font color="darkgoldenrod ">3316</font>)
 
 　
-<h2 id="区間多項式和取得">1186. 区間多項式和取得</h2>
+<h2 id="区間多項式和取得">1193. 区間多項式和取得</h2>
 
 ### 難易度統計
 
@@ -40349,7 +40569,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2163">No.2163 LCA Sum Query</a> (Advent Calendar Contest 2022 (2022-12-01) - N問題、diff <font color="darkgoldenrod ">3382</font>)
 
 　
-<h2 id="フェルマーの素因数分解法">1187. フェルマーの素因数分解法</h2>
+<h2 id="フェルマーの素因数分解法">1194. フェルマーの素因数分解法</h2>
 
 ### 難易度統計
 
@@ -40370,7 +40590,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/3525">No.3525 擬奇平方数</a> (yukicoder contest 498 リアクティブコンテスト (2026-05-01) - H問題、diffデータなし)
 
 　
-<h2 id="$\epsilon N$論法">1188. $\epsilon N$論法</h2>
+<h2 id="$\epsilon N$論法">1195. $\epsilon N$論法</h2>
 
 ### 難易度統計
 
@@ -40391,7 +40611,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2993">No.2993 冪乗乗 mod 冪乗</a> (Advent Calendar Contest 2024 (2024-12-01) - Q問題、diffデータなし)
 
 　
-<h2 id="順序数表記">1189. 順序数表記</h2>
+<h2 id="順序数表記">1196. 順序数表記</h2>
 
 ### 難易度統計
 
@@ -40417,7 +40637,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2398">No.2398 ヒドラ崩し</a> (yukicoder contest 399 (2023-07-28) - G問題、diff <font color="red">3178</font>)
 
 　
-<h2 id="配列をセグ木状に分割して管理">1190. 配列をセグ木状に分割して管理</h2>
+<h2 id="配列をセグ木状に分割して管理">1197. 配列をセグ木状に分割して管理</h2>
 
 ### 難易度統計
 
@@ -40442,7 +40662,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2990">No.2990 Interval XOR</a> (Advent Calendar Contest 2024 (2024-12-01) - N問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="Lindstroem-Gessel-Viennotの補題">1191. Lindstroem-Gessel-Viennotの補題</h2>
+<h2 id="Lindstroem-Gessel-Viennotの補題">1198. Lindstroem-Gessel-Viennotの補題</h2>
 
 ### 難易度統計
 
@@ -40463,7 +40683,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2556">No.2556 Increasing Matrix</a> (Advent Calendar Contest 2023 (2023-12-01) - B問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="ファンデルモンドの行列式計算">1192. ファンデルモンドの行列式計算</h2>
+<h2 id="ファンデルモンドの行列式計算">1199. ファンデルモンドの行列式計算</h2>
 
 ### 難易度統計
 
@@ -40484,7 +40704,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2556">No.2556 Increasing Matrix</a> (Advent Calendar Contest 2023 (2023-12-01) - B問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="差積計算">1193. 差積計算</h2>
+<h2 id="差積計算">1200. 差積計算</h2>
 
 ### 難易度統計
 
@@ -40505,7 +40725,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2556">No.2556 Increasing Matrix</a> (Advent Calendar Contest 2023 (2023-12-01) - B問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="半標準ヤングタブローとGelfand-Tsetlinパターンの対応">1194. 半標準ヤングタブローとGelfand-Tsetlinパターンの対応</h2>
+<h2 id="半標準ヤングタブローとGelfand-Tsetlinパターンの対応">1201. 半標準ヤングタブローとGelfand-Tsetlinパターンの対応</h2>
 
 ### 難易度統計
 
@@ -40526,7 +40746,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2556">No.2556 Increasing Matrix</a> (Advent Calendar Contest 2023 (2023-12-01) - B問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="半標準ヤングタブローと非交差経路の対応">1195. 半標準ヤングタブローと非交差経路の対応</h2>
+<h2 id="半標準ヤングタブローと非交差経路の対応">1202. 半標準ヤングタブローと非交差経路の対応</h2>
 
 ### 難易度統計
 
@@ -40547,7 +40767,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2556">No.2556 Increasing Matrix</a> (Advent Calendar Contest 2023 (2023-12-01) - B問題、diff <font color="orange">2795</font>)
 
 　
-<h2 id="フック長公式">1196. フック長公式</h2>
+<h2 id="フック長公式">1203. フック長公式</h2>
 
 ### 難易度統計
 
@@ -40568,7 +40788,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2149">No.2149 Vanitas Vanitatum</a> (Advent Calendar Contest 2022 (2022-12-01) - F問題、diff <font color="red">3086</font>)
 
 　
-<h2 id="標準ヤングタブローに翻訳">1197. 標準ヤングタブローに翻訳</h2>
+<h2 id="標準ヤングタブローに翻訳">1204. 標準ヤングタブローに翻訳</h2>
 
 ### 難易度統計
 
@@ -40589,7 +40809,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2149">No.2149 Vanitas Vanitatum</a> (Advent Calendar Contest 2022 (2022-12-01) - F問題、diff <font color="red">3086</font>)
 
 　
-<h2 id="高速アダマール逆変換">1198. 高速アダマール逆変換</h2>
+<h2 id="高速アダマール逆変換">1205. 高速アダマール逆変換</h2>
 
 ### 難易度統計
 
@@ -40610,7 +40830,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2990">No.2990 Interval XOR</a> (Advent Calendar Contest 2024 (2024-12-01) - N問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="高速アダマール変換">1199. 高速アダマール変換</h2>
+<h2 id="高速アダマール変換">1206. 高速アダマール変換</h2>
 
 ### 難易度統計
 
@@ -40631,7 +40851,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2990">No.2990 Interval XOR</a> (Advent Calendar Contest 2024 (2024-12-01) - N問題、diff <font color="red">3115</font>)
 
 　
-<h2 id="多項式のユークリッドの互除法">1200. 多項式のユークリッドの互除法</h2>
+<h2 id="多項式のユークリッドの互除法">1207. 多項式のユークリッドの互除法</h2>
 
 ### 難易度統計
 
@@ -40652,7 +40872,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2579">No.2579 Dice Sum Infinity (制約変更版)</a> (Advent Calendar Contest 2023 (2023-12-01) - G問題、diff <font color="red">3196</font>)
 
 　
-<h2 id="多項式を法とする逆元計算">1201. 多項式を法とする逆元計算</h2>
+<h2 id="多項式を法とする逆元計算">1208. 多項式を法とする逆元計算</h2>
 
 ### 難易度統計
 
@@ -40673,7 +40893,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2579">No.2579 Dice Sum Infinity (制約変更版)</a> (Advent Calendar Contest 2023 (2023-12-01) - G問題、diff <font color="red">3196</font>)
 
 　
-<h2 id="最小辺彩色数計算">1202. 最小辺彩色数計算</h2>
+<h2 id="最小辺彩色数計算">1209. 最小辺彩色数計算</h2>
 
 ### 難易度統計
 
@@ -40694,7 +40914,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2987">No.2987 Colorful University of Tree</a> (Advent Calendar Contest 2024 (2024-12-01) - K問題、diff <font color="darkgoldenrod ">3309</font>)
 
 　
-<h2 id="一次分数変換">1203. 一次分数変換</h2>
+<h2 id="一次分数変換">1210. 一次分数変換</h2>
 
 ### 難易度統計
 
@@ -40715,7 +40935,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2583">No.2583 Differential Equation (Enhanced version)</a> (Advent Calendar Contest 2023 (2023-12-01) - K問題、diff <font color="darkgoldenrod ">3316</font>)
 
 　
-<h2 id="一次分数変換と対数関数による変数変換の合成">1204. 一次分数変換と対数関数による変数変換の合成</h2>
+<h2 id="一次分数変換と対数関数による変数変換の合成">1211. 一次分数変換と対数関数による変数変換の合成</h2>
 
 ### 難易度統計
 
@@ -40736,7 +40956,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2583">No.2583 Differential Equation (Enhanced version)</a> (Advent Calendar Contest 2023 (2023-12-01) - K問題、diff <font color="darkgoldenrod ">3316</font>)
 
 　
-<h2 id="指数関数による変数変換と一次分数変換の合成">1205. 指数関数による変数変換と一次分数変換の合成</h2>
+<h2 id="指数関数による変数変換と一次分数変換の合成">1212. 指数関数による変数変換と一次分数変換の合成</h2>
 
 ### 難易度統計
 
@@ -40757,7 +40977,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2583">No.2583 Differential Equation (Enhanced version)</a> (Advent Calendar Contest 2023 (2023-12-01) - K問題、diff <font color="darkgoldenrod ">3316</font>)
 
 　
-<h2 id="微分作用素を変数変換で簡易化">1206. 微分作用素を変数変換で簡易化</h2>
+<h2 id="微分作用素を変数変換で簡易化">1213. 微分作用素を変数変換で簡易化</h2>
 
 ### 難易度統計
 
@@ -40778,7 +40998,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2583">No.2583 Differential Equation (Enhanced version)</a> (Advent Calendar Contest 2023 (2023-12-01) - K問題、diff <font color="darkgoldenrod ">3316</font>)
 
 　
-<h2 id="部分積分">1207. 部分積分</h2>
+<h2 id="部分積分">1214. 部分積分</h2>
 
 ### 難易度統計
 
@@ -40799,7 +41019,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2583">No.2583 Differential Equation (Enhanced version)</a> (Advent Calendar Contest 2023 (2023-12-01) - K問題、diff <font color="darkgoldenrod ">3316</font>)
 
 　
-<h2 id="基本列">1208. 基本列</h2>
+<h2 id="基本列">1215. 基本列</h2>
 
 ### 難易度統計
 
@@ -40821,7 +41041,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2398">No.2398 ヒドラ崩し</a> (yukicoder contest 399 (2023-07-28) - G問題、diff <font color="red">3178</font>)
 
 　
-<h2 id="残余ネットワーク">1209. 残余ネットワーク</h2>
+<h2 id="残余ネットワーク">1216. 残余ネットワーク</h2>
 
 ### 難易度統計
 
@@ -40842,7 +41062,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2160">No.2160 みたりのDominator</a> (Advent Calendar Contest 2022 (2022-12-01) - K問題、diff <font color="darkgoldenrod ">3382</font>)
 
 　
-<h2 id="ヴェブレン関数">1210. ヴェブレン関数</h2>
+<h2 id="ヴェブレン関数">1217. ヴェブレン関数</h2>
 
 ### 難易度統計
 
@@ -40863,7 +41083,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2168">No.2168 双頭ヒドラゲーム</a> (Advent Calendar Contest 2022 (2022-12-01) - U問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="多点評価">1211. 多点評価</h2>
+<h2 id="多点評価">1218. 多点評価</h2>
 
 ### 難易度統計
 
@@ -40888,7 +41108,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2166">No.2166 Paint and Fill</a> (Advent Calendar Contest 2022 (2022-12-01) - S問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="P-再帰">1212. P-再帰</h2>
+<h2 id="P-再帰">1219. P-再帰</h2>
 
 ### 難易度統計
 
@@ -40909,7 +41129,7 @@ writer別の統計データは[こちら]({{ site.url }}/yukicoder-writer-statis
 - <a href="https://yukicoder.me/problems/no/2166">No.2166 Paint and Fill</a> (Advent Calendar Contest 2022 (2022-12-01) - S問題、diff <font color="darkgoldenrod ">3577</font>)
 
 　
-<h2 id="評価点シフト">1213. 評価点シフト</h2>
+<h2 id="評価点シフト">1220. 評価点シフト</h2>
 
 ### 難易度統計
 

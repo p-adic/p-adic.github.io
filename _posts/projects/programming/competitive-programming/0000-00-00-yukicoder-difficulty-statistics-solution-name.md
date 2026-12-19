@@ -2,7 +2,7 @@
 url: https://p-adic.github.io/yukicoder-difficulty-statistics-solution-name/
 layout: project
 title: yukicoder過去問解法別難易度統計の解法名ラベル解説
-date: 2026-12-12
+date: 2026-12-19
 excerpt: "yukicoderの過去問の解法別難易度統計ページに記載した解法名ラベルの解説です。"
 project: true
 parent: competitive-programming-project
@@ -463,8 +463,11 @@ $2$乗オーダーで処理できることが多く、括弧列を構文木に�
 - <a href="{{ site.url }}/yukicoder-difficulty-statistics#★1の64bit整数要求">★1の64bit整数要求</a>
 - <a href="{{ site.url }}/yukicoder-difficulty-statistics#★1の高校以上の数学知識要求">★1の高校以上の数学知識要求</a>
 - <a href="{{ site.url }}/yukicoder-difficulty-statistics#★1.5以下の高校２年生以上の数学知識要求">★1.5以下の高校２年生以上の数学知識要求</a>
-- <a href="{{ site.url }}/yukicoder-difficulty-statistics#★1.5以下の素数を法とする逆元計算">★1.5以下の素数を法とする逆元計算</a>
-- <a href="{{ site.url }}/yukicoder-difficulty-statistics#★1.5以下のアルゴリズム要求">★1.5以下のアルゴリズム要求</a>
+- <a href="{{ site.url }}/yukicoder-difficulty-statistics#★1.5以下の素数を法とする逆元計算要求">★1.5以下の素数を法とする逆元計算要求</a>
+- <a href="{{ site.url }}/yukicoder-difficulty-statistics#★1.5以下のユークリッドの互除法要求">★1.5以下のユークリッドの互除法要求</a>
+- <a href="{{ site.url }}/yukicoder-difficulty-statistics#★1.5以下の幅優先探索要求">★1.5以下の幅優先探索要求</a>
+- <a href="{{ site.url }}/yukicoder-difficulty-statistics#★1.5以下のエラトステネスの篩要求">★1.5以下のエラトステネスの篩要求</a>
+- <a href="{{ site.url }}/yukicoder-difficulty-statistics#★1.5以下の動的計画法要求">★1.5以下の動的計画法要求</a>
 - <a href="{{ site.url }}/yukicoder-difficulty-statistics#★2以下のnext_permutation要求">★2以下のnext_permutation要求</a>
 - <a href="{{ site.url }}/yukicoder-difficulty-statistics#★2以下の素数を法とする二項係数計算要求">★2以下の素数を法とする二項係数計算要求</a>
 - <a href="{{ site.url }}/yukicoder-difficulty-statistics#★2.5以下のワーシャル・フロイド法要求">★2.5以下のワーシャル・フロイド法要求</a>
@@ -475,9 +478,11 @@ $2$乗オーダーで処理できることが多く、括弧列を構文木に�
 
 がある。公開後に難易度投票結果に合わせて★の数が減った場合（2026/10/31以前に気付いた難易度修正のみ対応）や、作問者が意図的に上の難易度帯の典型を下の難易度でも出題しようとした時などに起こる。
 
-ただしヘルプで★3に挙げられている（応用的な）動的計画法と★3.5に挙げられている桁DPと★4に挙げられている行列冪乗と★4.5に挙げられている高速フーリエ変換はそれら想定の問題の多くがヘルプ非準拠であるためそれらは考慮しない。
+ただしヘルプで★3.5に挙げられている桁DPと★4に挙げられている行列冪乗と★4.5に挙げられている高速フーリエ変換はそれら想定の問題の多くがヘルプ非準拠であるためそれらは考慮しない。
 
-またヘルプで★2に挙げられている全探索は恐らく<a href="#非自明な全探索" class="tag">非自明なもの</a>を指していると思うが、どこまでを非自明な全探索とみなすかは人によるので考慮しない。
+またヘルプで★2に挙げられている全探索は恐らく<a href="#非自明な全探索" class="tag">非自明なもの</a>を指していると思うが、どこまでを非自明な全探索とみなすかは人によるので考慮しない。同様に★3に挙げられている応用的な動的計画法と★2に挙げられている基本的な動的計画法の区別は主観的であるため、ここではそれらを区別しない。
+
+基本的なアルゴリズムはヘルプで★2相当として記載されているが、何をもって基本的とするかは主観的であるためヘルプで例示されていない基本的なアルゴリズムを★1.5で要求しているものはヘルプ非準拠問題とせず参考までに<a href="{{ site.url }}/yukicoder-difficulty-statistics#★1.5以下のアルゴリズム要求">★1.5以下のアルゴリズム要求</a>のタグを付した。
 
 　
 {% assign solution = "難易度インフレ問題" %}
@@ -504,7 +509,9 @@ $2$乗オーダーで処理できることが多く、括弧列を構文木に�
 - [No.3178 free sort](https://yukicoder.me/problems/no/3178)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#素数を法とする二項係数計算">素数を法とする二項係数計算</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#階乗による多項係数計算">階乗による多項係数計算</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#階乗による二項係数計算">階乗による二項係数計算</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#階乗逆元計算">階乗逆元計算</a>が想定解
 - [No.3584 Camouflage Mole](https://yukicoder.me/problems/no/3178)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#素数を法とする二項係数計算">素数を法とする二項係数計算</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#階乗による二項係数計算">階乗による二項係数計算</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#階乗逆元計算">階乗逆元計算</a>が想定解（ただし1年より前まで遡ると★1.5の[No.3178 free sort](https://yukicoder.me/problems/no/3178)で出題済み）
 - [No.3656 Game Scores and Costs](https://yukicoder.me/problems/no/3656)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#優先度付きキュー">優先度付きキュー</a>が想定解
+- [No.3677 Global Checksum](https://yukicoder.me/problems/no/3677)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#高速入力">高速入力</a>が想定解
 - [No.3847 Triple Balls Removal](https://yukicoder.me/problems/no/3847)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#配列の構築後のランダム削除・挿入をスタックの構築で処理">配列の構築後のランダム削除・挿入をスタックの構築で処理</a>、<a href="{{ site.url }}/yukicoder-difficulty-statistics#スタック">スタック</a>が想定解（ただし1年より前まで遡ると★1.5の[No.2924 <===Super Spaceship String===>](https://yukicoder.me/problems/no/2924)で出題済み）
+- [No.3889 Mr. Bible (Easy Version)](https://yukicoder.me/problems/no/3889)：過去1年間同難易度帯以下で要求されなかった<a href="{{ site.url }}/yukicoder-difficulty-statistics#imos法">imos法</a>が想定解（ただし1年より前まで遡ると★1.5の[No.2879 Range Flip Queries](https://yukicoder.me/problems/no/2879)で出題済み）
 
 ##### ★★
 
