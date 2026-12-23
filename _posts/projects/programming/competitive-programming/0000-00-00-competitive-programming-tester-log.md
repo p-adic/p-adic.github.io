@@ -3,7 +3,7 @@ url: https://p-adic.github.io/competitive-programming-tester-log/
 layout: project
 title: 競技プログラミングtester問題一覧
 excerpt: "競技プログラミングでtesterを担当した問題の一覧です。"
-date: 2026-12-12
+date: 2026-12-23
 project: true
 parent: competitive-programming-project
 prev-child: yukicoder-difficulty-statistics-solution-name
@@ -12,11 +12,12 @@ class-name: 競技プログラミング
 tags: [競技プログラミング,プログラミング,数学]
 ---
 
-競技プログラミングでtesterを担当した問題リンクをまとめてみました。{{ page.date | date: '%Y/%m/%d' }}現在でtesterを引き受けた問題数は256問で、うち出題済みの問題は233問です。
+競技プログラミングでtesterを担当した問題リンクをまとめてみました。{{ page.date | date: '%Y/%m/%d' }}現在でtesterを引き受けた問題数は256問で、うち出題済みの問題は234問です。
 
 writerを担当した問題リンクは[こちら]({{ site.url }}/competitive-programming-problems/)です。
 
-## yukicoder通常問題（公開済み214問＋未公開22問＝236問）
+## yukicoder通常問題（公開済み215問＋未公開21問＝236問）
+- No.3902 [Hauptvermutung & 閉曲面の分類定理](https://yukicoder.me/problems/no/3902)
 - No.3878	[Game on Centipede-like Graph](https://yukicoder.me/problems/no/3878)
 - No.3877	[World Dai Happy](https://yukicoder.me/problems/no/3877)
 - No.3876	[Top Pop and Insert](https://yukicoder.me/problems/no/3876)
