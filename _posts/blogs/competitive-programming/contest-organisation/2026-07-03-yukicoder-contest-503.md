@@ -8,7 +8,7 @@ date: 2026-07-03
 num: 602
 parent: competitive-programming-contest
 prev-child: yukicoder-contest-reactive
-next-child: 
+next-child: Advent-Calendar-Contest-2026
 own: 単著
 blog: true
 tags: [競技プログラミング,数学]
