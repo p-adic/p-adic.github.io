@@ -3,13 +3,13 @@ url: https://p-adic.github.io/competitive-programming-tester-log/
 layout: project
 title: 競技プログラミングtester問題一覧
 excerpt: "競技プログラミングでtesterを担当した問題の一覧です。"
-date: 2026-12-23
+date: 2026-12-25
 project: true
 parent: competitive-programming-project
 prev-child: yukicoder-difficulty-statistics-solution-name
 next-child: 
 class-name: 競技プログラミング
-tags: [競技プログラミング,プログラミング,数学]
+tags: [競技プログラミング,数学]
 ---
 
 競技プログラミングでtesterを担当した問題リンクをまとめてみました。{{ page.date | date: '%Y/%m/%d' }}現在でtesterを引き受けた問題数は256問で、うち出題済みの問題は235問です。
