@@ -15,7 +15,7 @@ blog: true
 tags: [競技プログラミング,数学]
 ---
 
-[Advent Calendar Contest 2026](https://yukicoder.me/contests/634)にQ問題のwriter、Y,AA問題のtesterとして参加しました。
+[Advent Calendar Contest 2026](https://yukicoder.me/contests/634)にQ問題のwriter、Y,AB問題のtesterとして参加しました。
 
 アドベコンの目標は基本的に★3以下の解説公開前AC。★3.5以上を見てしまうと無理をしてしまうので、★3以下だけ見るように決めて無理せず頑張るつもりでした。
 
