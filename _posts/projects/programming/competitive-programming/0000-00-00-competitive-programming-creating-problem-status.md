@@ -9,7 +9,7 @@ parent: competitive-programming-project
 prev-child: competitive-programming-problems
 next-child: yukicoder-difficulty-statistics
 class-name: 競技プログラミング
-tags: [競技プログラミング,プログラミング,数学]
+tags: [競技プログラミング,数学]
 ---
 
 競技プログラミングの未公開問題の作問状況をまとめたページです。公開済み問題は[こちら]({{ site.url }}/competitive-programming-problems)をご覧ください。
