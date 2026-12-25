@@ -8,7 +8,7 @@ parent: competitive-programming-project
 prev-child: 
 next-child: competitive-programming-creating-problem-status
 class-name: 競技プログラミング
-tags: [競技プログラミング,プログラミング,数学]
+tags: [競技プログラミング,数学]
 difficulty-list: [★,★☆,★★,★★☆,★★★,★★★☆,★★★★,★★★★☆,★★★★★]
 ---
 
