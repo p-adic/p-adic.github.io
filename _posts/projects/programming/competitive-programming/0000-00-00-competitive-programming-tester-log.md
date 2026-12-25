@@ -12,11 +12,12 @@ class-name: 競技プログラミング
 tags: [競技プログラミング,プログラミング,数学]
 ---
 
-競技プログラミングでtesterを担当した問題リンクをまとめてみました。{{ page.date | date: '%Y/%m/%d' }}現在でtesterを引き受けた問題数は256問で、うち出題済みの問題は234問です。
+競技プログラミングでtesterを担当した問題リンクをまとめてみました。{{ page.date | date: '%Y/%m/%d' }}現在でtesterを引き受けた問題数は256問で、うち出題済みの問題は235問です。
 
 writerを担当した問題リンクは[こちら]({{ site.url }}/competitive-programming-problems/)です。
 
-## yukicoder通常問題（公開済み215問＋未公開21問＝236問）
+## yukicoder通常問題（公開済み216問＋未公開20問＝236問）
+- No.3905 [Wine](https://yukicoder.me/problems/no/3905)
 - No.3902 [Hauptvermutung & 閉曲面の分類定理](https://yukicoder.me/problems/no/3902)
 - No.3878	[Game on Centipede-like Graph](https://yukicoder.me/problems/no/3878)
 - No.3877	[World Dai Happy](https://yukicoder.me/problems/no/3877)
