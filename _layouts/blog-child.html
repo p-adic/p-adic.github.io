@@ -29,23 +29,44 @@ layout: compress
                         </a>
                     </span>
                     {% if page.prev-child != null %}
-                        <span style="padding : 10px">
-                            <a class="btn zoombtn" href="{{ site.url }}/{{ page.prev-child }}">
-                                前の記事
-                            </a>
-                        </span>
+                        {% capture prev-child-name %}/{{ page.prev-child }}/{% endcapture %}
+                        {% for post in site.posts %}
+                            {% if prev-child-name == post.url %}
+                                <p>
+                                    <span style="padding : 10px">
+                                        <a class="btn zoombtn" href="{{ site.url }}/{{ page.prev-child }}">
+                                            前の記事： {{ post.title }}
+                                        </a>
+                                    </span>
+                                </p>
+                            {% endif %}
+                        {% endfor %}
                     {% endif %}
-                    <span style="padding : 10px">
-                        <a class="btn zoombtn" href="{{ site.url }}/{{ page.parent }}">
-                            親記事
-                        </a>
-                    </span>
+                    {% capture parent-name %}/{{ page.parent }}/{% endcapture %}
+                    {% for post in site.posts %}
+                        {% if parent-name == post.url %}
+                            <p>
+                                <span style="padding : 10px">
+                                    <a class="btn zoombtn" href="{{ site.url }}/{{ page.parent }}">
+                                        親記事： {{ post.title }}
+                                    </a>
+                                </span>
+                            </p>
+                        {% endif %}
+                    {% endfor %}
                     {% if page.next-child != null %}
-                        <span style="padding : 10px">
-                            <a class="btn zoombtn" href="{{ site.url }}/{{ page.next-child }}">
-                                次の記事
-                            </a>
-                        </span>
+                        {% capture next-child-name %}/{{ page.next-child }}/{% endcapture %}
+                        {% for post in site.posts %}
+                            {% if next-child-name == post.url %}
+                                <p>
+                                    <span style="padding : 10px">
+                                        <a class="btn zoombtn" href="{{ site.url }}/{{ page.next-child }}">
+                                            次の記事: {{ post.title }}
+                                        </a>
+                                    </span>
+                                </p>
+                            {% endif %}
+                        {% endfor %}
                     {% endif %}
                     {% include social-links.html %}
                 </div>
@@ -57,23 +78,44 @@ layout: compress
                         </a>
                     </span>
                     {% if page.prev-child != null %}
-                        <span style="padding : 10px">
-                            <a class="btn zoombtn" href="{{ site.url }}/{{ page.prev-child }}">
-                                前の記事
-                            </a>
-                        </span>
+                        {% capture prev-child-name %}/{{ page.prev-child }}/{% endcapture %}
+                        {% for post in site.posts %}
+                            {% if prev-child-name == post.url %}
+                                <p>
+                                    <span style="padding : 10px">
+                                        <a class="btn zoombtn" href="{{ site.url }}/{{ page.prev-child }}">
+                                            前の記事： {{ post.title }}
+                                        </a>
+                                    </span>
+                                </p>
+                            {% endif %}
+                        {% endfor %}
                     {% endif %}
-                    <span style="padding : 10px">
-                        <a class="btn zoombtn" href="{{ site.url }}/{{ page.parent }}">
-                            親記事
-                        </a>
-                    </span>
+                    {% capture parent-name %}/{{ page.parent }}/{% endcapture %}
+                    {% for post in site.posts %}
+                        {% if parent-name == post.url %}
+                            <p>
+                                <span style="padding : 10px">
+                                    <a class="btn zoombtn" href="{{ site.url }}/{{ page.parent }}">
+                                        親記事： {{ post.title }}
+                                    </a>
+                                </span>
+                            </p>
+                        {% endif %}
+                    {% endfor %}
                     {% if page.next-child != null %}
-                        <span style="padding : 10px">
-                            <a class="btn zoombtn" href="{{ site.url }}/{{ page.next-child }}">
-                                次の記事
-                            </a>
-                        </span>
+                        {% capture next-child-name %}/{{ page.next-child }}/{% endcapture %}
+                        {% for post in site.posts %}
+                            {% if next-child-name == post.url %}
+                                <p>
+                                    <span style="padding : 10px">
+                                        <a class="btn zoombtn" href="{{ site.url }}/{{ page.next-child }}">
+                                            次の記事: {{ post.title }}
+                                        </a>
+                                    </span>
+                                </p>
+                            {% endif %}
+                        {% endfor %}
                     {% endif %}
                     {% include social-links.html %}
                 </div>
